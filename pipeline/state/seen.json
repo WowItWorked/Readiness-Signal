@@ -4620,6 +4620,48 @@
       "run_id": "2026-11-30-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos": {
+      "first_seen": "2026-11-30T14:06:30-05:00",
+      "run_id": "2026-11-30-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cybersecuritydive.com/news/1password-hacker-breached-employee-github-account/875855": {
+      "first_seen": "2026-11-30T14:06:30-05:00",
+      "run_id": "2026-11-30-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks": {
+      "first_seen": "2026-11-30T14:06:30-05:00",
+      "run_id": "2026-11-30-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack": {
+      "first_seen": "2026-11-30T14:06:30-05:00",
+      "run_id": "2026-11-30-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": {
+      "first_seen": "2026-11-30T14:06:30-05:00",
+      "run_id": "2026-11-30-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.canada.ca/en/department-finance/news/2026/11/minister-champagne-signs-the-articles-of-agreement-to-establish-the-dsrb-and-strengthens-economic-ties-with-europe.html": {
+      "first_seen": "2026-11-30T14:06:30-05:00",
+      "run_id": "2026-11-30-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.canada.ca/en/department-finance/news/2026/11/joint-declaration-on-the-defence-security-and-resilience-bank.html": {
+      "first_seen": "2026-11-30T14:06:30-05:00",
+      "run_id": "2026-11-30-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
