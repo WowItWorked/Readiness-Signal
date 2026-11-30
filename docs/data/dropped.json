@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-07ede0d984",
+      "date": "2026-11-30",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E1 federal program launch for businesses and utilities; E2 no limb met: no directive, penalty, loss, disruption or campaign confirmed; page blocked; headline and lead only [alt CS:C1]",
+      "publication": "Axios",
+      "headline": "Exclusive: New FBI program targets AI cyberattacks",
+      "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+      "judged": "live",
+      "run": "2026-11-30-1800",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-14e4d6bcaa",
       "date": "2026-11-30",
       "section": "executive_visibility",
@@ -188,6 +201,19 @@
       "judged": "live",
       "run": "2026-11-30-1000",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-6cc2c71cbd",
+      "date": "2026-11-30",
+      "section": "executive_visibility",
+      "code": "EV_NO_PROMINENCE",
+      "reason": "E1 central bank warning of attacks, week-long outages; E3 one trade outlet, no general or business press found (search: Reuters); E4 non-US/UK/EU/CA, no shared dependency [alt CS:C1]",
+      "publication": "The Record",
+      "headline": "Ghana warns of cyberattacks on financial system amid banking disruptions",
+      "url": "https://therecord.media/ghana-cyberattack-financial-system",
+      "judged": "live",
+      "run": "2026-11-30-1800",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
       "id": "c-eaf006c6da",

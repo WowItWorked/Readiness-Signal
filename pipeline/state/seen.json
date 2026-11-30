@@ -4662,6 +4662,18 @@
       "run_id": "2026-11-30-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://therecord.media/ghana-cyberattack-financial-system": {
+      "first_seen": "2026-11-30T18:06:20-05:00",
+      "run_id": "2026-11-30-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks": {
+      "first_seen": "2026-11-30T18:06:20-05:00",
+      "run_id": "2026-11-30-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
