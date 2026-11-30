@@ -125,6 +125,32 @@
   },
   "items": [
     {
+      "id": "c-30f8595950",
+      "date": "2026-11-30",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 defensive anti-analysis tool that slows but does not stop reverse engineering; no change in adversary capability or failed control [alt EV:E2]",
+      "publication": "SentinelLabs",
+      "headline": "Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering",
+      "url": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/",
+      "judged": "live",
+      "run": "2026-11-30-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-eaf006c6da",
+      "date": "2026-11-30",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 no limb: possible breach at an education nonprofit, no confirmed record count or loss, not a financial institution or provider [alt CS:C1]",
+      "publication": "Axios",
+      "headline": "SAT, college aid hub probes possible cyberattack",
+      "url": "https://www.axios.com/2026/11/30/college-board-possible-cyberattack-ai",
+      "judged": "live",
+      "run": "2026-11-30-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-695a16f1e8",
       "date": "2026-11-27",
       "section": "regulatory_trajectory",
