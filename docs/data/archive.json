@@ -3033,6 +3033,42 @@
       ],
       "backfilled": false,
       "update_of": null
+    },
+    {
+      "id": "RS-261130-0600-01",
+      "timestamp": "2026-11-30T06:00:00-05:00",
+      "section": "regulatory_trajectory",
+      "claim": "The FCA publishes non-binding good and poor practice examples for firms interacting with consumers' personal AI agents.",
+      "domains": [
+        "ai",
+        "fraud"
+      ],
+      "source_class": "regulator",
+      "mechanism": "awareness_only",
+      "interpretation": [
+        {
+          "domain": "ai",
+          "text": "Agents that act for consumers reach accounts and payment journeys, so the examples place agent identification, the scope of a consumer's mandate and traceability of agent actions beside provider-side testing and monitoring of agent behaviour."
+        },
+        {
+          "domain": "fraud",
+          "text": "The publication states that firms may be unable to tell when an agent is involved, including when a third party manipulates it, which separates the consumer's delegated consent from the identity of whoever is actually instructing the agent."
+        }
+      ],
+      "validation_question": null,
+      "candidate_issue_statement": null,
+      "awareness_rationale": "The examples are stated to be illustrative and non-exhaustive and to create no new requirements, so no expectation, definition or timetable exists to test against. The publication comes from an authority that supervises firms, and the accurate answer to questions about it is its public content on agent identification, consent checks and escalation. This changes if further examples or requirements are issued.",
+      "sources": [
+        {
+          "publication": "Financial Conduct Authority",
+          "url": "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents",
+          "headline": "Personal AI agents: good practice and areas for improvement",
+          "published": "2026-11-30",
+          "source_class": "regulator"
+        }
+      ],
+      "backfilled": false,
+      "update_of": null
     }
   ]
 }

@@ -4572,6 +4572,30 @@
       "run_id": "2026-11-27-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.eba.europa.eu/publications-and-media/press-releases/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa-access-documents": {
+      "first_seen": "2026-11-30T06:06:17-05:00",
+      "run_id": "2026-11-30-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.eiopa.europa.eu/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa-access-documents-2026-11-30_en": {
+      "first_seen": "2026-11-30T06:06:17-05:00",
+      "run_id": "2026-11-30-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-dallbogg-life-and-health-ads-appeal-against-eiopa": {
+      "first_seen": "2026-11-30T06:06:17-05:00",
+      "run_id": "2026-11-30-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fca.org.uk/publications/good-and-poor-practice/personal-ai-agents": {
+      "first_seen": "2026-11-30T06:06:17-05:00",
+      "run_id": "2026-11-30-0600",
+      "verdict": "published",
+      "item_id": "RS-261130-0600-01"
     }
   }
 }
