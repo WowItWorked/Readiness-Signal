@@ -4752,6 +4752,36 @@
       "run_id": "2026-12-01-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system": {
+      "first_seen": "2026-12-01T14:06:27-05:00",
+      "run_id": "2026-12-01-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning": {
+      "first_seen": "2026-12-01T14:06:27-05:00",
+      "run_id": "2026-12-01-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments": {
+      "first_seen": "2026-12-01T14:06:27-05:00",
+      "run_id": "2026-12-01-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securities-administrators.ca/news/canadian-securities-regulators-publish-summary-of-2026-systemic-risk-survey-results": {
+      "first_seen": "2026-12-01T14:06:27-05:00",
+      "run_id": "2026-12-01-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.osc.ca/en/news-events/news/canadian-securities-regulators-publish-summary-2026-systemic-risk-survey-results": {
+      "first_seen": "2026-12-01T14:06:27-05:00",
+      "run_id": "2026-12-01-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

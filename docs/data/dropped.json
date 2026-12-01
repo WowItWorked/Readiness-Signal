@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-071f233874",
+      "date": "2026-12-01",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 fake-investor lure with crypto collateral is established social engineering, no new capability; advisory is never RT form [alt EV:E2]",
+      "publication": "The Record",
+      "headline": "Tech startup founders get FBI warning about emerging crypto theft scam",
+      "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
+      "judged": "live",
+      "run": "2026-12-01-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-3b1d3d6ee9",
       "date": "2026-12-01",
       "section": null,
@@ -185,6 +198,20 @@
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
       "judged": "live",
       "run": "2026-12-01-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-ddc2417a3f",
+      "date": "2026-12-01",
+      "section": "capability_shift",
+      "code": "CS_MECHANISM_UNKNOWN",
+      "reason": "C1 AI hacking tools cited but attack method undisclosed; AI-attack shift archived (RS-261106-1800-01, RS-261124-1000-01); not financial sector [alt EV:E2]",
+      "publication": "TechCrunch",
+      "headline": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-01-1400",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
