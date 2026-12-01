@@ -3069,6 +3069,42 @@
       ],
       "backfilled": false,
       "update_of": null
+    },
+    {
+      "id": "RS-261201-0600-01",
+      "timestamp": "2026-12-01T06:00:00-05:00",
+      "section": "regulatory_trajectory",
+      "claim": "ESMA says it will examine EU investment firms' AI governance, with national authorities, in 2027.",
+      "domains": [
+        "ai",
+        "third_party"
+      ],
+      "source_class": "regulator",
+      "mechanism": "awareness_only",
+      "interpretation": [
+        {
+          "domain": "ai",
+          "text": "The exercise tests AI use in client-facing chatbots, decision-support tools and output safeguards against existing MiFID II requirements, so examination content is set by current conduct and governance expectations rather than by AI-specific rules."
+        },
+        {
+          "domain": "third_party",
+          "text": "Oversight of third-party and publicly available AI tools is a named governance topic, which places provider dependency and use of external AI services within the scope of a supervisory examination carried out during 2027."
+        }
+      ],
+      "validation_question": null,
+      "candidate_issue_statement": null,
+      "awareness_rationale": "ESMA and national authorities have set out the scope of a 2027 supervisory exercise covering AI use cases, governance and oversight, and safeguards against inaccurate or biased outputs. No questionnaire, finding or expectation exists yet to test against (AW1), and the exercise concerns what supervisors will examine (AW3). This changes if a questionnaire or findings are published.",
+      "sources": [
+        {
+          "publication": "European Securities and Markets Authority",
+          "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services",
+          "headline": "ESMA and national authorities to examine the use of AI in investment services",
+          "published": "2026-12-01",
+          "source_class": "regulator"
+        }
+      ],
+      "backfilled": false,
+      "update_of": null
     }
   ]
 }

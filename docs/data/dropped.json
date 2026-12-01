@@ -125,6 +125,44 @@
   },
   "items": [
     {
+      "id": "c-63df87ddc5",
+      "date": "2026-12-01",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 plugin flaw exploited after a patch existed; no cs_routine_vuln_exceptions limb shown [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+      "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
+      "judged": "live",
+      "run": "2026-12-01-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-b3f7dcff91",
+      "date": "2026-12-01",
+      "section": "regulatory_trajectory",
+      "code": "RT_SPEAKER_INELIGIBLE",
+      "reason": "R1 trade body position paper (comment letter on a US agency notice); R2 trade bodies are not eligible issuers",
+      "publication": "Bank Policy Institute",
+      "headline": "BPI and ABA Comment on FTC’s Platform Impersonation Scams Notice",
+      "url": "https://bpi.com/bpi-and-aba-comment-on-ftcs-platform-impersonation-scams-notice/",
+      "judged": "live",
+      "run": "2026-12-01-0600"
+    },
+    {
+      "id": "c-c363d6d01c",
+      "date": "2026-12-01",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 lead says only that attackers use AI tools against federal networks; no technique or before-to-now named; page blocked, headline and lead only [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "CISA warns of hackers using AI tools to target federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "judged": "live",
+      "run": "2026-12-01-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-07ede0d984",
       "date": "2026-11-30",
       "section": "executive_visibility",

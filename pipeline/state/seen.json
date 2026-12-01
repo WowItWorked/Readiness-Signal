@@ -4674,6 +4674,60 @@
       "run_id": "2026-11-30-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://bpi.com/bpi-and-aba-comment-on-ftcs-platform-impersonation-scams-notice": {
+      "first_seen": "2026-12-01T06:06:18-05:00",
+      "run_id": "2026-12-01-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies": {
+      "first_seen": "2026-12-01T06:06:18-05:00",
+      "run_id": "2026-12-01-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching": {
+      "first_seen": "2026-12-01T06:06:18-05:00",
+      "run_id": "2026-12-01-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era": {
+      "first_seen": "2026-12-01T06:06:18-05:00",
+      "run_id": "2026-12-01-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services": {
+      "first_seen": "2026-12-01T06:06:18-05:00",
+      "run_id": "2026-12-01-0600",
+      "verdict": "published",
+      "item_id": "RS-261201-0600-01"
+    },
+    "https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/ai-discussion-paper-release": {
+      "first_seen": "2026-12-01T06:06:18-05:00",
+      "run_id": "2026-12-01-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.resbank.co.za/en/home/publications/publication-detail-pages/prudential-authority/pa-public-awareness/Financial-Sector-Awareness/2026/discussion-paper-ai-sa-finance": {
+      "first_seen": "2026-12-01T06:06:18-05:00",
+      "run_id": "2026-12-01-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bis.org/speeches/20261201-macroeconomic-and-financial-resilience-asia-pacific": {
+      "first_seen": "2026-12-01T06:06:18-05:00",
+      "run_id": "2026-12-01-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.resbank.co.za/en/home/publications/publication-detail-pages/prudential-authority/pa-insurers/pa-post-insurance/act-notices/2026/designation-amendment-notice-pps": {
+      "first_seen": "2026-12-01T06:06:18-05:00",
+      "run_id": "2026-12-01-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

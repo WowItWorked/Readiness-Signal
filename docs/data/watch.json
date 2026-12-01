@@ -2,9 +2,32 @@
   "schema_version": 1,
   "note": "Derived from pipeline/logs by pipeline/scripts/watch.mjs; rebuilt whole after every publish. The logs are the record. Global watch signals are never archive items.",
   "jurisdictions": [
-    "India"
+    "India",
+    "South Africa"
   ],
   "items": [
+    {
+      "id": "c-6aadfdc7cf",
+      "date": "2026-12-01",
+      "jurisdiction": "South Africa",
+      "signal": "SARB and Prudential Authority; R3 no AI discussion paper → consults on AI governance and regulatory options; R4 AI governance and policy questions for the financial sector",
+      "publication": "South African Reserve Bank (SARB)",
+      "headline": "Discussion Paper | Governance and Regulatory Considerations for Artificial Intelligence in the South African Financial Sector",
+      "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/prudential-authority/pa-public-awareness/Financial-Sector-Awareness/2026/discussion-paper-ai-sa-finance",
+      "judged": "live",
+      "run": "2026-12-01-0600"
+    },
+    {
+      "id": "c-76bd336c32",
+      "date": "2026-12-01",
+      "jurisdiction": "South Africa",
+      "signal": "SARB and Prudential Authority; R3 no AI discussion paper → consults on AI governance and regulatory options; R4 AI governance and policy questions for the financial sector",
+      "publication": "South African Reserve Bank (SARB)",
+      "headline": "Financial sector Authorities consult on governance and regulatory considerations for artificial intelligence (AI) in the sector",
+      "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/ai-discussion-paper-release",
+      "judged": "live",
+      "run": "2026-12-01-0600"
+    },
     {
       "id": "c-3df80321bc",
       "date": "2026-11-27",
