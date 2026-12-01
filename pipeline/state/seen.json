@@ -4728,6 +4728,30 @@
       "run_id": "2026-12-01-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://insidecybersecurity.com/daily-news/microsoft-identifies-nation-state-threat-actors-using-open-source-ai-penetration-testing": {
+      "first_seen": "2026-12-01T10:06:07-05:00",
+      "run_id": "2026-12-01-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline": {
+      "first_seen": "2026-12-01T10:06:07-05:00",
+      "run_id": "2026-12-01-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://fortune.com/2026/12/01/cyber-eon-7-billion-valuation-ofir-ehrlich": {
+      "first_seen": "2026-12-01T10:06:07-05:00",
+      "run_id": "2026-12-01-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny": {
+      "first_seen": "2026-12-01T10:06:07-05:00",
+      "run_id": "2026-12-01-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

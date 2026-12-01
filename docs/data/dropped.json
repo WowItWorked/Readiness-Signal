@@ -125,6 +125,31 @@
   },
   "items": [
     {
+      "id": "c-3b1d3d6ee9",
+      "date": "2026-12-01",
+      "section": null,
+      "code": "GL_PAYWALL_INSUFFICIENT",
+      "reason": "G11 paywalled headline and lead state an adversary-tooling claim without technique, artefacts or financial-sector targeting; no public primary source opened; elements unestablished (D1)",
+      "publication": "Inside Cybersecurity",
+      "headline": "Microsoft identifies nation-state threat actors using open source AI penetration testing framework",
+      "url": "https://insidecybersecurity.com/daily-news/microsoft-identifies-nation-state-threat-actors-using-open-source-ai-penetration-testing",
+      "judged": "live",
+      "run": "2026-12-01-1000"
+    },
+    {
+      "id": "c-4735b1f9d6",
+      "date": "2026-12-01",
+      "section": "capability_shift",
+      "code": "CS_MECHANISM_UNKNOWN",
+      "reason": "C1 government network intrusion described as appearing to involve AI-enabled tools; technique and root cause undisclosed, general statement only [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+      "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+      "judged": "live",
+      "run": "2026-12-01-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-63df87ddc5",
       "date": "2026-12-01",
       "section": "capability_shift",
