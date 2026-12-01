@@ -176,6 +176,19 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-b0420b366e",
+      "date": "2026-12-01",
+      "section": "executive_visibility",
+      "code": "EV_NO_PROMINENCE",
+      "reason": "E3 only one outlet counted (page blocked; headline and lead only), no second general outlet opened; search: tomsguide, techradar returned other dates [alt CS:C1]",
+      "publication": "CNBC",
+      "headline": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
+      "judged": "live",
+      "run": "2026-12-01-1800",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-b3f7dcff91",
       "date": "2026-12-01",
       "section": "regulatory_trajectory",
@@ -198,6 +211,19 @@
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
       "judged": "live",
       "run": "2026-12-01-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-c776b7e687",
+      "date": "2026-12-01",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 authority alert says techniques are unchanged and gives no count; named framework already in RS-261106-1800-01; targets are government and infrastructure [alt EV:E2]",
+      "publication": "The Register",
+      "headline": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+      "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "judged": "live",
+      "run": "2026-12-01-1800",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {

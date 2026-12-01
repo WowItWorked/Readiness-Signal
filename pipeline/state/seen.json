@@ -4782,6 +4782,30 @@
       "run_id": "2026-12-01-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html": {
+      "first_seen": "2026-12-01T18:06:50-05:00",
+      "run_id": "2026-12-01-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752": {
+      "first_seen": "2026-12-01T18:06:50-05:00",
+      "run_id": "2026-12-01-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.canada.ca/en/department-finance/news/2026/12/remarks-by-the-honourable-francois-philippe-champagne-minister-of-finance-and-national-revenue-of-canada.html": {
+      "first_seen": "2026-12-01T18:06:50-05:00",
+      "run_id": "2026-12-01-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://unit42.paloaltonetworks.com/black-october": {
+      "first_seen": "2026-12-01T18:06:50-05:00",
+      "run_id": "2026-12-01-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
