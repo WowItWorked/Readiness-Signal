@@ -3105,6 +3105,37 @@
       ],
       "backfilled": false,
       "update_of": null
+    },
+    {
+      "id": "RS-261202-1800-01",
+      "timestamp": "2026-12-02T18:00:00-05:00",
+      "section": "regulatory_trajectory",
+      "claim": "The OSC warns that fraudsters posing as its staff offer to recover investment-scam losses for a fee.",
+      "domains": [
+        "fraud"
+      ],
+      "source_class": "regulator",
+      "mechanism": "awareness_only",
+      "interpretation": [
+        {
+          "domain": "fraud",
+          "text": "Victims of an earlier investment scam are contacted a second time by callers posing as a regulator, so a prior loss becomes the targeting signal. Fees requested as recovery, validation or tax payments reach scammers as transfers the customer authorises."
+        }
+      ],
+      "validation_question": null,
+      "candidate_issue_statement": null,
+      "awareness_rationale": "The authority has published a warning about unsolicited calls, emails and texts from impersonators seeking fees to recover lost investments. It sets no expectation, definition or timetable for firms, so nothing can be tested against it (AW1). What the authority said is public fact about the document (AW4). This changes if an authority proposes expectations on recovery-scam payments.",
+      "sources": [
+        {
+          "publication": "Ontario Securities Commission",
+          "url": "https://www.osc.ca/en/news-events/news/osc-warns-investors-about-fraudsters-impersonating-regulators-through-recovery-scams",
+          "headline": "OSC warns investors about fraudsters impersonating regulators through recovery scams",
+          "published": "2026-12-02",
+          "source_class": "regulator"
+        }
+      ],
+      "backfilled": false,
+      "update_of": null
     }
   ]
 }

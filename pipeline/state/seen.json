@@ -4878,6 +4878,48 @@
       "run_id": "2026-12-02-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million": {
+      "first_seen": "2026-12-02T18:06:34-05:00",
+      "run_id": "2026-12-02-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people": {
+      "first_seen": "2026-12-02T18:06:34-05:00",
+      "run_id": "2026-12-02-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials": {
+      "first_seen": "2026-12-02T18:06:34-05:00",
+      "run_id": "2026-12-02-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.osc.ca/en/news-events/news/osc-warns-investors-about-fraudsters-impersonating-regulators-through-recovery-scams": {
+      "first_seen": "2026-12-02T18:06:34-05:00",
+      "run_id": "2026-12-02-1800",
+      "verdict": "published",
+      "item_id": "RS-261202-1800-01"
+    },
+    "https://content.govdelivery.com/accounts/USFDIC/bulletins/434d27a": {
+      "first_seen": "2026-12-02T18:06:34-05:00",
+      "run_id": "2026-12-02-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data": {
+      "first_seen": "2026-12-02T18:06:34-05:00",
+      "run_id": "2026-12-02-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012": {
+      "first_seen": "2026-12-02T18:06:34-05:00",
+      "run_id": "2026-12-02-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
