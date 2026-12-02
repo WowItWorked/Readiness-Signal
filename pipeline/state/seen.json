@@ -4848,6 +4848,30 @@
       "run_id": "2026-12-02-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million": {
+      "first_seen": "2026-12-02T10:06:45-05:00",
+      "run_id": "2026-12-02-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat": {
+      "first_seen": "2026-12-02T10:06:45-05:00",
+      "run_id": "2026-12-02-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra": {
+      "first_seen": "2026-12-02T10:06:45-05:00",
+      "run_id": "2026-12-02-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat": {
+      "first_seen": "2026-12-02T10:06:45-05:00",
+      "run_id": "2026-12-02-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

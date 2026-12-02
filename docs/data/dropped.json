@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-386ec2bad4",
+      "date": "2026-12-02",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1: AI-planned attack tooling is an established technique (see RS-261106-1800-01); a new malware sample shows a new tool, not new adversary capability; no financial targeting [alt EV:E2]",
+      "publication": "Palo Alto Networks Unit 42",
+      "headline": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/",
+      "judged": "live",
+      "run": "2026-12-02-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-6661acefee",
       "date": "2026-12-02",
       "section": "regulatory_trajectory",
@@ -136,6 +149,19 @@
       "more_sources": 1,
       "judged": "live",
       "run": "2026-12-02-0600"
+    },
+    {
+      "id": "c-6dd05b9250",
+      "date": "2026-12-02",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b: two breaches at 1.69m and 1.49m people, below 10m personal-data floor; no financial-account data stated; no other limb [alt CS:C1]",
+      "publication": "SecurityWeek",
+      "headline": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+      "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+      "judged": "live",
+      "run": "2026-12-02-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
       "id": "c-b8bb0d202e",
@@ -151,6 +177,19 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-d5029d7793",
+      "date": "2026-12-02",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b: government breach counted as 125,000 documents, no individual count; no disruption, loss or official-order limb met [alt CS:C1]",
+      "publication": "SecurityWeek",
+      "headline": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+      "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+      "judged": "live",
+      "run": "2026-12-02-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-e3f5cd8e94",
       "date": "2026-12-02",
       "section": "capability_shift",
@@ -161,6 +200,19 @@
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
       "judged": "live",
       "run": "2026-12-02-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-ed545c3695",
+      "date": "2026-12-02",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1: lead reports test-range results only, no before→now beyond AI-attack items RS-260804-1800-01 and RS-261124-1000-01; C2 observed not shown [alt EV:E2]",
+      "publication": "The Record",
+      "headline": "AI cyberattacks are getting more capable, warns UK security institute",
+      "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
+      "judged": "live",
+      "run": "2026-12-02-1000",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
