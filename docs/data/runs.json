@@ -9471,6 +9471,47 @@
         "awareness_only": 0
       },
       "notes": "source: americanbanker-ai, americanbanker-cybersecurity HTTP 404; source: finextra, bbc, guardian, ft, nyt, politico, dw feeds HTTP 403 blocked; source: fincen-news-releases layout changed"
+    },
+    {
+      "run_id": "2026-12-02-0600",
+      "slot": "2026-12-02T06:00:00-05:00",
+      "started_at": "2026-12-02T06:05:56-05:00",
+      "finished_at": "2026-12-02T06:07:04-05:00",
+      "status": "silent",
+      "items": [],
+      "threshold_level": "high",
+      "funnel": {
+        "sources_ok": 158,
+        "sources_failed": 15,
+        "fetched": 4444,
+        "in_window": 285,
+        "unseen": 278,
+        "stage1_pass": 7,
+        "stage2_pass": 0,
+        "dedup_dropped": 1,
+        "published": 0
+      },
+      "stage2_by_section": {
+        "executive_visibility": {
+          "tested": 0,
+          "passed": 0
+        },
+        "capability_shift": {
+          "tested": 2,
+          "passed": 0
+        },
+        "regulatory_trajectory": {
+          "tested": 1,
+          "passed": 0
+        }
+      },
+      "mechanism_distribution": {
+        "candidate_issue": 0,
+        "kri_kpi": 0,
+        "praf_coverage": 0,
+        "awareness_only": 0
+      },
+      "notes": "source: securityweek-news page blocked; source: microsoft-threat-intelligence page unreadable, judged on headline and lead; source: fed-testimony implausible dates skipped"
     }
   ]
 }

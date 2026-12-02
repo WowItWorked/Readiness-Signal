@@ -125,6 +125,45 @@
   },
   "items": [
     {
+      "id": "c-6661acefee",
+      "date": "2026-12-02",
+      "section": "regulatory_trajectory",
+      "code": "RT_JURISDICTION",
+      "reason": "R2 Hong Kong authorities, outside the US, UK, EU and Canada; public scam warning also fails R3 (no direction signalled)",
+      "publication": "Hong Kong Monetary Authority (HKMA)",
+      "headline": "HKMA, SFC, IA and MPFA Urge Public to Guard Against Scams and Frauds Following Data Breaches",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261202-3/",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-02-0600"
+    },
+    {
+      "id": "c-b8bb0d202e",
+      "date": "2026-12-02",
+      "section": "capability_shift",
+      "code": "CS_SPECULATIVE",
+      "reason": "C2 lab result on a government test range, not a commercially deployed product in production or default configuration; page unread, headline and lead only [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
+      "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
+      "judged": "live",
+      "run": "2026-12-02-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-e3f5cd8e94",
+      "date": "2026-12-02",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 an actor adding AI assistance to established intrusion tradecraft shows no change in what adversaries can do; page unread, headline and lead only [alt EV:E2]",
+      "publication": "Microsoft Threat Intelligence",
+      "headline": "Threat actors use AI-assisted framework to target Linux systems",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+      "judged": "live",
+      "run": "2026-12-02-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-071f233874",
       "date": "2026-12-01",
       "section": "capability_shift",

@@ -4806,6 +4806,48 @@
       "run_id": "2026-12-01-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round": {
+      "first_seen": "2026-12-02T06:05:56-05:00",
+      "run_id": "2026-12-02-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike": {
+      "first_seen": "2026-12-02T06:05:56-05:00",
+      "run_id": "2026-12-02-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261202-3": {
+      "first_seen": "2026-12-02T06:05:56-05:00",
+      "run_id": "2026-12-02-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR203": {
+      "first_seen": "2026-12-02T06:05:56-05:00",
+      "run_id": "2026-12-02-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/aml/doc?refNo=26EC81": {
+      "first_seen": "2026-12-02T06:05:56-05:00",
+      "run_id": "2026-12-02-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64101": {
+      "first_seen": "2026-12-02T06:05:56-05:00",
+      "run_id": "2026-12-02-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fsb.org/2026/12/ready-for-crisis-are-we-the-cranes-of-today-turning-resolution-frameworks-into-effective-action": {
+      "first_seen": "2026-12-02T06:05:56-05:00",
+      "run_id": "2026-12-02-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
