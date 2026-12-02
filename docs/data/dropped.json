@@ -177,6 +177,19 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-c45d964128",
+      "date": "2026-12-02",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 AI-enabled intrusions reported; autonomy and operator/toolkit split undetermined, techniques (web shells, relays) established; no before-to-now [alt EV:E2]",
+      "publication": "Cybersecurity Dive",
+      "headline": "Attackers use AI to target Linux systems at ISP, other critical infrastructure operators",
+      "url": "https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/",
+      "judged": "live",
+      "run": "2026-12-02-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-d5029d7793",
       "date": "2026-12-02",
       "section": "executive_visibility",
