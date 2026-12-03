@@ -138,6 +138,31 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-56d93eee69",
+      "date": "2026-12-03",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 first: page blocked; headline and lead only. Disclosed flaws in a cloud assistant, no exploitation or listed C6 exception stated [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "judged": "live",
+      "run": "2026-12-03-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-581b8e81ab",
+      "date": "2026-12-03",
+      "section": "regulatory_trajectory",
+      "code": "RT_SPEAKER_INELIGIBLE",
+      "reason": "R1 ministerial policy statement; R2 fails: issuer is a security ministry, not a financial authority or cyber agency; plan text not yet published",
+      "publication": "Cybersecurity Dive",
+      "headline": "UK to enact ransomware payments ban for public sector and critical infrastructure",
+      "url": "https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/",
+      "judged": "live",
+      "run": "2026-12-03-1400"
+    },
+    {
       "id": "c-7cc481bba1",
       "date": "2026-12-03",
       "section": "regulatory_trajectory",
@@ -148,6 +173,32 @@
       "url": "https://csrc.nist.gov/pubs/ir/8546/2pd",
       "judged": "live",
       "run": "2026-12-03-0600"
+    },
+    {
+      "id": "c-8ba4b408d4",
+      "date": "2026-12-03",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E1 breach and online-banking suspension reported; E2 fails: affected share stated as under 3% of customers (below E2b floors), outage duration and affected count unstated (D1) [alt CS:C1]",
+      "publication": "The Record",
+      "headline": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+      "url": "https://therecord.media/france-cyberattack-bred-breach",
+      "judged": "live",
+      "run": "2026-12-03-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-bebdef00c3",
+      "date": "2026-12-03",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E1 breach confirmed; E2 fails: non-financial manufacturer, stolen records of unstated count, no confirmed loss; ransom demand is not a loss [alt CS:C1]",
+      "publication": "SecurityWeek",
+      "headline": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+      "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+      "judged": "live",
+      "run": "2026-12-03-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
       "id": "c-c624f26ce1",

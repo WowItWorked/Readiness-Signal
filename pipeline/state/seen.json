@@ -4992,6 +4992,36 @@
       "run_id": "2026-12-03-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://therecord.media/france-cyberattack-bred-breach": {
+      "first_seen": "2026-12-03T14:05:44-05:00",
+      "run_id": "2026-12-03-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283": {
+      "first_seen": "2026-12-03T14:05:44-05:00",
+      "run_id": "2026-12-03-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt": {
+      "first_seen": "2026-12-03T14:05:44-05:00",
+      "run_id": "2026-12-03-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft": {
+      "first_seen": "2026-12-03T14:05:44-05:00",
+      "run_id": "2026-12-03-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://insidecybersecurity.com/daily-news/house-homeland-security-sets-hearing-encryption-risk-major-ai-firms-back-cisa-statement": {
+      "first_seen": "2026-12-03T14:05:44-05:00",
+      "run_id": "2026-12-03-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
