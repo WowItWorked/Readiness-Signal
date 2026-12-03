@@ -125,6 +125,56 @@
   },
   "items": [
     {
+      "id": "c-343a6f28f0",
+      "date": "2026-12-03",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 tampered installers of niche utilities deliver backdoors; established trojanised-installer technique, no before-to-now change [alt EV:E2]",
+      "publication": "Microsoft Threat Intelligence",
+      "headline": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
+      "judged": "live",
+      "run": "2026-12-03-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-7cc481bba1",
+      "date": "2026-12-03",
+      "section": "regulatory_trajectory",
+      "code": "RT_INSTRUMENT_INELIGIBLE",
+      "reason": "R1 draft profile covers semiconductor manufacturing, not technology widely used in financial services",
+      "publication": "NIST",
+      "headline": "IR 8546, Cybersecurity Framework Version 2.0 Semiconductor Manufacturing Profile2nd Public Draft",
+      "url": "https://csrc.nist.gov/pubs/ir/8546/2pd",
+      "judged": "live",
+      "run": "2026-12-03-0600"
+    },
+    {
+      "id": "c-c624f26ce1",
+      "date": "2026-12-03",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "NEAR R3: R1 ok, R2 EU authority, R4 PQC and AI topics, R5 ok; recurring trends factsheet with undisclosed method, no expectation set; quantum practices already archived [archive search: none exact]",
+      "publication": "European Banking Authority",
+      "headline": "Nearly all EU banks use AI, tokenisation is gaining momentum and preparations for quantum-related security risks should begin now, the EBA Innovation Trends Factsheet shows",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
+      "judged": "live",
+      "run": "2026-12-03-0600",
+      "near": "Near-miss: only “A change of direction” failed."
+    },
+    {
+      "id": "c-f68477cfd9",
+      "date": "2026-12-03",
+      "section": null,
+      "code": "GL_UNVERIFIABLE",
+      "reason": "G8 vague official statements and unconfirmed reports; no confirmation by an affected party or authority",
+      "publication": "Dark Reading",
+      "headline": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+      "judged": "live",
+      "run": "2026-12-03-0600"
+    },
+    {
       "id": "c-2623085bb4",
       "date": "2026-12-02",
       "section": "capability_shift",

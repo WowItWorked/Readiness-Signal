@@ -4920,6 +4920,54 @@
       "run_id": "2026-12-02-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms": {
+      "first_seen": "2026-12-03T06:06:13-05:00",
+      "run_id": "2026-12-03-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.euronews.com/2026/12/03/big-tech-backs-us-call-for-post-quantum-cryptography-as-soon-as-possible-amid-ai-driven-cy": {
+      "first_seen": "2026-12-03T06:06:13-05:00",
+      "run_id": "2026-12-03-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security": {
+      "first_seen": "2026-12-03T06:06:13-05:00",
+      "run_id": "2026-12-03-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law": {
+      "first_seen": "2026-12-03T06:06:13-05:00",
+      "run_id": "2026-12-03-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor": {
+      "first_seen": "2026-12-03T06:06:13-05:00",
+      "run_id": "2026-12-03-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.threatfabric.com/blogs/fusion-fireside-22-exploring-the-mitre-fight-fraud-framework-f3-with-mike-cunningham": {
+      "first_seen": "2026-12-03T06:06:13-05:00",
+      "run_id": "2026-12-03-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bis.org/speeches/20261203-resilience-age-shocks-lessons-central-and-eastern-europe": {
+      "first_seen": "2026-12-03T06:06:13-05:00",
+      "run_id": "2026-12-03-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://csrc.nist.gov/pubs/ir/8546/2pd": {
+      "first_seen": "2026-12-03T06:06:13-05:00",
+      "run_id": "2026-12-03-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
