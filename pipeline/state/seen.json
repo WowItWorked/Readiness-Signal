@@ -5022,6 +5022,12 @@
       "run_id": "2026-12-03-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography": {
+      "first_seen": "2026-12-03T18:06:04-05:00",
+      "run_id": "2026-12-03-1800",
+      "verdict": "published",
+      "item_id": "RS-261203-1800-01"
     }
   }
 }

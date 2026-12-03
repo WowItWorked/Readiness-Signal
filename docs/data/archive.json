@@ -3172,6 +3172,42 @@
       ],
       "backfilled": false,
       "update_of": null
+    },
+    {
+      "id": "RS-261203-1800-01",
+      "timestamp": "2026-12-03T18:00:00-05:00",
+      "section": "regulatory_trajectory",
+      "claim": "New York's financial regulator tells regulated entities to weigh quantum and AI advances in cyber risk assessments.",
+      "domains": [
+        "cyber",
+        "third_party"
+      ],
+      "source_class": "regulator",
+      "mechanism": "awareness_only",
+      "interpretation": [
+        {
+          "domain": "cyber",
+          "text": "The advisory links quantum computing and AI progress to possible compromise of widely used encryption and digital signature algorithms that protect confidentiality and integrity of nonpublic information. It points to a 2 December national security agency advisory recommending an inventory of where cryptography is used and updates to certain services."
+        },
+        {
+          "domain": "third_party",
+          "text": "The letter also asks regulated entities to consider what steps their third-party service providers are taking against the threat, so supplier cryptography enters the risk assessment alongside the entity's own systems."
+        }
+      ],
+      "validation_question": null,
+      "candidate_issue_statement": null,
+      "awareness_rationale": "The letter encourages review of an agency advisory, government resources and earlier heightened-threat guidance, and sets no new expectation, deadline or test (AW1). Its asset inventory and risk assessment references point to duties in the existing cybersecurity regulation, and what the authority said is public fact about the letter (AW4). This changes if the authority proposes a cryptographic migration requirement.",
+      "sources": [
+        {
+          "publication": "New York State Department of Financial Services",
+          "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-transitioning-to-post-quantum-cryptography",
+          "headline": "Cybersecurity Advisory: Transitioning to Post-Quantum Cryptography",
+          "published": "2026-12-03",
+          "source_class": "regulator"
+        }
+      ],
+      "backfilled": false,
+      "update_of": null
     }
   ]
 }
