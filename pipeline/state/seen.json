@@ -4968,6 +4968,30 @@
       "run_id": "2026-12-03-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures": {
+      "first_seen": "2026-12-03T10:06:08-05:00",
+      "run_id": "2026-12-03-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113": {
+      "first_seen": "2026-12-03T10:06:08-05:00",
+      "run_id": "2026-12-03-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI": {
+      "first_seen": "2026-12-03T10:06:08-05:00",
+      "run_id": "2026-12-03-1000",
+      "verdict": "published",
+      "item_id": "RS-261203-1000-01"
+    },
+    "https://www.bis.org/speeches/20261203-government-securities-market-deepening-liquidity-broadening-participation-and-strengthening-resilience-expanding-role": {
+      "first_seen": "2026-12-03T10:06:08-05:00",
+      "run_id": "2026-12-03-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

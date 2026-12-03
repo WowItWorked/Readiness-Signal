@@ -3136,6 +3136,42 @@
       ],
       "backfilled": false,
       "update_of": null
+    },
+    {
+      "id": "RS-261203-1000-01",
+      "timestamp": "2026-12-03T10:00:00-05:00",
+      "section": "regulatory_trajectory",
+      "claim": "New York's financial regulator seeks input on consumer-facing AI agents, with responses due 16 February 2027.",
+      "domains": [
+        "ai",
+        "fraud"
+      ],
+      "source_class": "regulator",
+      "mechanism": "awareness_only",
+      "interpretation": [
+        {
+          "domain": "ai",
+          "text": "Agents that complete purchases or trades on a consumer's instruction add a delegated-action path whose behaviour is not fully predictable. The document links it to reward hacking and prompt injection, and treats the resulting harm as a consumer and market matter, not only a model-accuracy one."
+        },
+        {
+          "domain": "fraud",
+          "text": "The document says a financial institution may be unable to tell whether a user or an agent initiated an action, so evidence of human approval and the authentication steps built on it may carry less weight as delegated agent access to accounts spreads."
+        }
+      ],
+      "validation_question": null,
+      "candidate_issue_statement": null,
+      "awareness_rationale": "The call for input sets no expectation, definition or deadline for firms to meet; it asks about agent deployment, risks and safeguards and states that responses will inform possible supervisory and regulatory action (AW1). What the document asks is public fact about it (AW4). This changes if the authority proposes expectations for agent access to consumer accounts.",
+      "sources": [
+        {
+          "publication": "New York State Department of Financial Services",
+          "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
+          "headline": "Request for Information Regarding Consumer-Facing Agentic AI",
+          "published": "2026-12-03",
+          "source_class": "regulator"
+        }
+      ],
+      "backfilled": false,
+      "update_of": null
     }
   ]
 }

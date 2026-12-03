@@ -7,6 +7,17 @@
   ],
   "items": [
     {
+      "id": "c-8a597f6e58",
+      "date": "2026-12-03",
+      "jurisdiction": "India",
+      "signal": "Reserve Bank of India; R3 June 2026 draft → final model risk principles after consultation; R4 model risk expectations incl. third-party and AI models",
+      "publication": "Reserve Bank of India (RBI)",
+      "headline": "RBI issues ‘Guidance on Regulatory Principles for Model Risk Management, 2026’",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113",
+      "judged": "live",
+      "run": "2026-12-03-1000"
+    },
+    {
       "id": "c-6aadfdc7cf",
       "date": "2026-12-01",
       "jurisdiction": "South Africa",

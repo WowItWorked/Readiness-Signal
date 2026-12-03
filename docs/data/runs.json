@@ -9677,6 +9677,49 @@
         "awareness_only": 0
       },
       "notes": "ambiguity: EBA factsheet read as recurring trends report; source: bis-cb-speeches reposts older speeches"
+    },
+    {
+      "run_id": "2026-12-03-1000",
+      "slot": "2026-12-03T10:00:00-05:00",
+      "started_at": "2026-12-03T10:06:08-05:00",
+      "finished_at": "2026-12-03T10:07:32-05:00",
+      "status": "published",
+      "items": [
+        "RS-261203-1000-01"
+      ],
+      "threshold_level": "high",
+      "funnel": {
+        "sources_ok": 157,
+        "sources_failed": 16,
+        "fetched": 4384,
+        "in_window": 180,
+        "unseen": 174,
+        "stage1_pass": 4,
+        "stage2_pass": 1,
+        "dedup_dropped": 0,
+        "published": 1
+      },
+      "stage2_by_section": {
+        "executive_visibility": {
+          "tested": 0,
+          "passed": 0
+        },
+        "capability_shift": {
+          "tested": 0,
+          "passed": 0
+        },
+        "regulatory_trajectory": {
+          "tested": 2,
+          "passed": 1
+        }
+      },
+      "mechanism_distribution": {
+        "candidate_issue": 0,
+        "kri_kpi": 0,
+        "praf_coverage": 0,
+        "awareness_only": 1
+      },
+      "notes": "source: bis-cb-speeches reposts older speeches"
     }
   ]
 }
