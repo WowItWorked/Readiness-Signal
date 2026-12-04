@@ -125,6 +125,57 @@
   },
   "items": [
     {
+      "id": "c-3cddb1247a",
+      "date": "2026-12-04",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 first: exploited hosting-panel backup extension flaw with vendor hotfix; no listed C6 exception stated [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "judged": "live",
+      "run": "2026-12-04-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-3e5e46a416",
+      "date": "2026-12-04",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "R1 speech, R2 principal; R3 fails: speech opened, sets no supervisory expectation on AI risk, describes own internal AI safeguards; no before-to-signal change",
+      "publication": "European Central Bank",
+      "headline": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "judged": "live",
+      "run": "2026-12-04-0600"
+    },
+    {
+      "id": "c-f1879357e5",
+      "date": "2026-12-04",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E1 breach confirmed; E2 fails: affected count still being assessed, no confirmed 1m figure; E4 mechanism undisclosed [alt CS:C1]",
+      "publication": "The Register",
+      "headline": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
+      "judged": "live",
+      "run": "2026-12-04-0600",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-f581abbce5",
+      "date": "2026-12-04",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 first: same exploited backup-extension flaw as the cluster lead; no listed C6 exception stated [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "judged": "live",
+      "run": "2026-12-04-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-343a6f28f0",
       "date": "2026-12-03",
       "section": "capability_shift",

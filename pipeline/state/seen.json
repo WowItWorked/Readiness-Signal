@@ -5028,6 +5028,42 @@
       "run_id": "2026-12-03-1800",
       "verdict": "published",
       "item_id": "RS-261203-1800-01"
+    },
+    "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks": {
+      "first_seen": "2026-12-04T06:05:46-05:00",
+      "run_id": "2026-12-04-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks": {
+      "first_seen": "2026-12-04T06:05:46-05:00",
+      "run_id": "2026-12-04-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540": {
+      "first_seen": "2026-12-04T06:05:46-05:00",
+      "run_id": "2026-12-04-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.eiopa.europa.eu/eiopa-invites-stakeholders-consider-merits-and-limitations-common-natural-catastrophe-definitions-2026-12-04_en": {
+      "first_seen": "2026-12-04T06:05:46-05:00",
+      "run_id": "2026-12-04-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html": {
+      "first_seen": "2026-12-04T06:05:46-05:00",
+      "run_id": "2026-12-04-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bis.org/publications/bulletin-142-ai-firms-fx-borrowing": {
+      "first_seen": "2026-12-04T06:05:46-05:00",
+      "run_id": "2026-12-04-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
