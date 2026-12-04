@@ -5064,6 +5064,18 @@
       "run_id": "2026-12-04-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html": {
+      "first_seen": "2026-12-04T10:06:10-05:00",
+      "run_id": "2026-12-04-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud": {
+      "first_seen": "2026-12-04T10:06:10-05:00",
+      "run_id": "2026-12-04-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
