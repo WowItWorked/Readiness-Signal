@@ -5082,6 +5082,24 @@
       "run_id": "2026-12-04-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev": {
+      "first_seen": "2026-12-04T18:06:05-05:00",
+      "run_id": "2026-12-04-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934": {
+      "first_seen": "2026-12-04T18:06:05-05:00",
+      "run_id": "2026-12-04-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents": {
+      "first_seen": "2026-12-04T18:06:05-05:00",
+      "run_id": "2026-12-04-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

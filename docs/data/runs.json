@@ -9927,6 +9927,47 @@
         "awareness_only": 0
       },
       "notes": "source: bis-cb-speeches reposts older speeches; source: fed-testimony implausible dates skipped; 15 sources failed fetch"
+    },
+    {
+      "run_id": "2026-12-04-1800",
+      "slot": "2026-12-04T18:00:00-05:00",
+      "started_at": "2026-12-04T18:06:05-05:00",
+      "finished_at": "2026-12-04T18:06:46-05:00",
+      "status": "silent",
+      "items": [],
+      "threshold_level": "high",
+      "funnel": {
+        "sources_ok": 157,
+        "sources_failed": 16,
+        "fetched": 4417,
+        "in_window": 215,
+        "unseen": 211,
+        "stage1_pass": 3,
+        "stage2_pass": 0,
+        "dedup_dropped": 0,
+        "published": 0
+      },
+      "stage2_by_section": {
+        "executive_visibility": {
+          "tested": 0,
+          "passed": 0
+        },
+        "capability_shift": {
+          "tested": 3,
+          "passed": 0
+        },
+        "regulatory_trajectory": {
+          "tested": 0,
+          "passed": 0
+        }
+      },
+      "mechanism_distribution": {
+        "candidate_issue": 0,
+        "kri_kpi": 0,
+        "praf_coverage": 0,
+        "awareness_only": 0
+      },
+      "notes": "source: bis-cb-speeches reposts older speeches; source: fed-testimony implausible dates skipped; 16 sources failed fetch"
     }
   ]
 }

@@ -150,6 +150,45 @@
       "run": "2026-12-04-0600"
     },
     {
+      "id": "c-4d6752de58",
+      "date": "2026-12-04",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: exploited critical flaw in an on-premises CI/CD server; exploitation alone is routine, no update channel or control negation shown [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "judged": "live",
+      "run": "2026-12-04-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-a19c74df2a",
+      "date": "2026-12-04",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: flaws exploited within 24h of disclosure in open-source health-records software; no listed exception holds. Not a near-miss [alt EV:E2]",
+      "publication": "CyberScoop",
+      "headline": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
+      "url": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/",
+      "judged": "live",
+      "run": "2026-12-04-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-bb98b10ccf",
+      "date": "2026-12-04",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: known-exploited listing of an authorization flaw in a cloud API gateway; listing alone is routine and no listed exception holds [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-139934: Microsoft Azure API Management (APIM) — Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934",
+      "judged": "live",
+      "run": "2026-12-04-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-f1879357e5",
       "date": "2026-12-04",
       "section": "executive_visibility",
