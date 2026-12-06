@@ -5112,6 +5112,18 @@
       "run_id": "2026-12-06-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers": {
+      "first_seen": "2026-12-06T18:06:12-05:00",
+      "run_id": "2026-12-06-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers": {
+      "first_seen": "2026-12-06T18:06:12-05:00",
+      "run_id": "2026-12-06-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

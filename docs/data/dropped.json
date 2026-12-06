@@ -138,6 +138,31 @@
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
+      "id": "c-afb17754f4",
+      "date": "2026-12-06",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 vendor-linked data theft claimed by an extortion group; no confirmed individual count or loss; page blocked; headline and lead only",
+      "publication": "BleepingComputer",
+      "headline": null,
+      "headline_withheld": true,
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "judged": "live",
+      "run": "2026-12-06-1800"
+    },
+    {
+      "id": "c-b7db315819",
+      "date": "2026-12-06",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 defenders exploit a flaw in a niche attacker framework; no change in adversary capability or control failure; page blocked; headline and lead only",
+      "publication": "BleepingComputer",
+      "headline": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "judged": "live",
+      "run": "2026-12-06-1800"
+    },
+    {
       "id": "c-3cddb1247a",
       "date": "2026-12-04",
       "section": "capability_shift",
