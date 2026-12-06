@@ -5106,6 +5106,12 @@
       "run_id": "2026-12-06-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://fortune.com/2026/12/06/chase-wells-fargo-outage-fee-refunds": {
+      "first_seen": "2026-12-06T14:05:58-05:00",
+      "run_id": "2026-12-06-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
