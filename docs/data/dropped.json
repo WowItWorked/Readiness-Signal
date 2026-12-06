@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-90ab452b86",
+      "date": "2026-12-06",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 fails: no affected-individual count, financial or authentication data, loss or disruption stated; page blocked; headline and lead only (D1). E3 unmet. [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "judged": "live",
+      "run": "2026-12-06-0600",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-3cddb1247a",
       "date": "2026-12-04",
       "section": "capability_shift",

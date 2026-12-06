@@ -5100,6 +5100,12 @@
       "run_id": "2026-12-04-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers": {
+      "first_seen": "2026-12-06T06:06:03-05:00",
+      "run_id": "2026-12-06-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
