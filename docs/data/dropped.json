@@ -125,6 +125,32 @@
   },
   "items": [
     {
+      "id": "c-1db43e830d",
+      "date": "2026-12-07",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1: AI-assisted operator loop using established techniques (injection flaw, credential decryption, Kerberoasting) shows a new user of known tradecraft; no sector shift shown [alt EV:E2]",
+      "publication": "CyberScoop",
+      "headline": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
+      "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
+      "judged": "live",
+      "run": "2026-12-07-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-5c361243f3",
+      "date": "2026-12-07",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: advisory does not confirm exploitation; interim mitigation exists; no persistence, identity-control or bank-common escalation signal; not a near-miss [alt EV:E2]",
+      "publication": "CERT-EU",
+      "headline": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-023/",
+      "judged": "live",
+      "run": "2026-12-07-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-64cfa5aa6f",
       "date": "2026-12-07",
       "section": "capability_shift",
@@ -135,6 +161,32 @@
       "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
       "judged": "live",
       "run": "2026-12-07-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-6a7fc6f23a",
+      "date": "2026-12-07",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b: 273m count comes from a breach-notification service, not confirmed by the affected company; financial data not reported; E4 also unmet (non-financial victim, mechanism unspecified) [alt CS:C1]",
+      "publication": "TechCrunch",
+      "headline": "DoorDash data breach leaks over 273M users’ addresses",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "judged": "live",
+      "run": "2026-12-07-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-8770b1c73b",
+      "date": "2026-12-07",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: known-exploited listing alone is routine; no persistence, mitigation bypass or escalation signal; not a near-miss [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+      "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+      "judged": "live",
+      "run": "2026-12-07-1000",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {

@@ -5160,6 +5160,42 @@
       "run_id": "2026-12-07-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://cert.europa.eu/publications/security-advisories/2026-023": {
+      "first_seen": "2026-12-07T10:06:05-05:00",
+      "run_id": "2026-12-07-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev": {
+      "first_seen": "2026-12-07T10:06:05-05:00",
+      "run_id": "2026-12-07-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses": {
+      "first_seen": "2026-12-07T10:06:05-05:00",
+      "run_id": "2026-12-07-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-roadmap-delivery-its-mandates-under-revised-bank-recovery-and-resolution-directive": {
+      "first_seen": "2026-12-07T10:06:05-05:00",
+      "run_id": "2026-12-07-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools": {
+      "first_seen": "2026-12-07T10:06:05-05:00",
+      "run_id": "2026-12-07-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cbr.ru/eng/press/PR?file=639322606110388215ENG_PP.htm": {
+      "first_seen": "2026-12-07T10:06:05-05:00",
+      "run_id": "2026-12-07-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

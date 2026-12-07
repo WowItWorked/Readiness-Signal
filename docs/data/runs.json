@@ -10337,6 +10337,47 @@
         "awareness_only": 0
       },
       "notes": "source: rbi-speeches reposts older speeches"
+    },
+    {
+      "run_id": "2026-12-07-1000",
+      "slot": "2026-12-07T10:00:00-05:00",
+      "started_at": "2026-12-07T10:06:05-05:00",
+      "finished_at": "2026-12-07T10:07:10-05:00",
+      "status": "silent",
+      "items": [],
+      "threshold_level": "high",
+      "funnel": {
+        "sources_ok": 156,
+        "sources_failed": 17,
+        "fetched": 4389,
+        "in_window": 196,
+        "unseen": 190,
+        "stage1_pass": 6,
+        "stage2_pass": 0,
+        "dedup_dropped": 0,
+        "published": 0
+      },
+      "stage2_by_section": {
+        "executive_visibility": {
+          "tested": 1,
+          "passed": 0
+        },
+        "capability_shift": {
+          "tested": 3,
+          "passed": 0
+        },
+        "regulatory_trajectory": {
+          "tested": 0,
+          "passed": 0
+        }
+      },
+      "mechanism_distribution": {
+        "candidate_issue": 0,
+        "kri_kpi": 0,
+        "praf_coverage": 0,
+        "awareness_only": 0
+      },
+      "notes": "source: fed-testimony implausible dates skipped; 17 feeds failed incl. several news and trade feeds"
     }
   ]
 }
