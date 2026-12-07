@@ -125,6 +125,46 @@
   },
   "items": [
     {
+      "id": "c-64cfa5aa6f",
+      "date": "2026-12-07",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 first: exploited identity-management flaws need authenticated access; no negation of identity control across tenants, no patch failure or persistence shown [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+      "judged": "live",
+      "run": "2026-12-07-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-9d72acd79e",
+      "date": "2026-12-07",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 first: exploited cloud API-management flaw on a known-exploited listing; no listed cs_routine_vuln_exceptions limb shown [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "judged": "live",
+      "run": "2026-12-07-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-b24b8e8808",
+      "date": "2026-12-07",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 first: exploited zero-day in a mail server with mitigations only; not a bank_common_escalation category, no other listed exception shown [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-07-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-90ab452b86",
       "date": "2026-12-06",
       "section": "executive_visibility",

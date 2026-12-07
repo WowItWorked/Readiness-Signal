@@ -10296,6 +10296,47 @@
         "awareness_only": 0
       },
       "notes": "source: fed-testimony implausible dates skipped; 15 sources failed fetch; source: bleepingcomputer-news pages blocked (403)"
+    },
+    {
+      "run_id": "2026-12-07-0600",
+      "slot": "2026-12-07T06:00:00-05:00",
+      "started_at": "2026-12-07T06:05:59-05:00",
+      "finished_at": "2026-12-07T06:06:49-05:00",
+      "status": "silent",
+      "items": [],
+      "threshold_level": "high",
+      "funnel": {
+        "sources_ok": 157,
+        "sources_failed": 16,
+        "fetched": 4397,
+        "in_window": 180,
+        "unseen": 178,
+        "stage1_pass": 6,
+        "stage2_pass": 0,
+        "dedup_dropped": 1,
+        "published": 0
+      },
+      "stage2_by_section": {
+        "executive_visibility": {
+          "tested": 0,
+          "passed": 0
+        },
+        "capability_shift": {
+          "tested": 3,
+          "passed": 0
+        },
+        "regulatory_trajectory": {
+          "tested": 0,
+          "passed": 0
+        }
+      },
+      "mechanism_distribution": {
+        "candidate_issue": 0,
+        "kri_kpi": 0,
+        "praf_coverage": 0,
+        "awareness_only": 0
+      },
+      "notes": "source: rbi-speeches reposts older speeches"
     }
   ]
 }

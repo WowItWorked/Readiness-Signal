@@ -5124,6 +5124,42 @@
       "run_id": "2026-12-06-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day": {
+      "first_seen": "2026-12-07T06:05:59-05:00",
+      "run_id": "2026-12-07-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks": {
+      "first_seen": "2026-12-07T06:05:59-05:00",
+      "run_id": "2026-12-07-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability": {
+      "first_seen": "2026-12-07T06:05:59-05:00",
+      "run_id": "2026-12-07-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1595": {
+      "first_seen": "2026-12-07T06:05:59-05:00",
+      "run_id": "2026-12-07-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks": {
+      "first_seen": "2026-12-07T06:05:59-05:00",
+      "run_id": "2026-12-07-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation": {
+      "first_seen": "2026-12-07T06:05:59-05:00",
+      "run_id": "2026-12-07-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
