@@ -138,6 +138,20 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-3040a7b5c8",
+      "date": "2026-12-07",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: mail server web-client XSS flaw on known-exploited list; not a bank-common edge category, no pre-patch mass exploitation shown [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-145693: Microsoft Exchange Server — Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-07-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-5c361243f3",
       "date": "2026-12-07",
       "section": "capability_shift",
@@ -148,6 +162,19 @@
       "url": "https://cert.europa.eu/publications/security-advisories/2026-023/",
       "judged": "live",
       "run": "2026-12-07-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-5e1d08f834",
+      "date": "2026-12-07",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1: CI workflow secret theft via pull-request-triggered jobs is an established technique; no release shown tampered, no standing customer access path used [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "judged": "live",
+      "run": "2026-12-07-1400",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
@@ -200,6 +227,19 @@
       "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
       "judged": "live",
       "run": "2026-12-07-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-a230d25392",
+      "date": "2026-12-07",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: cloud API gateway flaw with known-exploited listing only; no persistence, control negation, ineffective patch, channel compromise or bank-common escalation [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "judged": "live",
+      "run": "2026-12-07-1400",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
