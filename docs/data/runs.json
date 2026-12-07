@@ -10419,6 +10419,47 @@
         "awareness_only": 0
       },
       "notes": "source: fed-testimony implausible dates skipped; 23 of 173 feeds failed; source: darkreading-news article page unreadable"
+    },
+    {
+      "run_id": "2026-12-07-1800",
+      "slot": "2026-12-07T18:00:00-05:00",
+      "started_at": "2026-12-07T18:05:59-05:00",
+      "finished_at": "2026-12-07T18:06:51-05:00",
+      "status": "silent",
+      "items": [],
+      "threshold_level": "high",
+      "funnel": {
+        "sources_ok": 155,
+        "sources_failed": 18,
+        "fetched": 4379,
+        "in_window": 197,
+        "unseen": 186,
+        "stage1_pass": 3,
+        "stage2_pass": 0,
+        "dedup_dropped": 0,
+        "published": 0
+      },
+      "stage2_by_section": {
+        "executive_visibility": {
+          "tested": 0,
+          "passed": 0
+        },
+        "capability_shift": {
+          "tested": 2,
+          "passed": 0
+        },
+        "regulatory_trajectory": {
+          "tested": 0,
+          "passed": 0
+        }
+      },
+      "mechanism_distribution": {
+        "candidate_issue": 0,
+        "kri_kpi": 0,
+        "praf_coverage": 0,
+        "awareness_only": 0
+      },
+      "notes": "source: fed-testimony implausible dates skipped; 18 of 173 feeds failed"
     }
   ]
 }

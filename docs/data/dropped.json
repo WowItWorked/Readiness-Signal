@@ -138,6 +138,19 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-239ed9af66",
+      "date": "2026-12-07",
+      "section": "capability_shift",
+      "code": "CS_NOT_NEW",
+      "reason": "C5: LLM-agent-driven intrusions already in archive (RS-260914-1800-01, RS-261106-1800-01, RS-261124-1000-01); a different event re-demonstrating that shift [alt EV:E2]",
+      "publication": "The Register",
+      "headline": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+      "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+      "judged": "live",
+      "run": "2026-12-07-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-3040a7b5c8",
       "date": "2026-12-07",
       "section": "capability_shift",
@@ -214,6 +227,19 @@
       "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
       "judged": "live",
       "run": "2026-12-07-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-8e3ff0d3df",
+      "date": "2026-12-07",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1: fake software repositories delivering infostealers via ClickFix lures use established techniques; only volume is new, no before to now change in capability [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "judged": "live",
+      "run": "2026-12-07-1800",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {

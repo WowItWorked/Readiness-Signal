@@ -5250,6 +5250,24 @@
       "run_id": "2026-12-07-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://fortune.com/2026/12/07/fide-president-timur-turlov-freedom-holding-sec-fraud-4-billion": {
+      "first_seen": "2026-12-07T18:05:59-05:00",
+      "run_id": "2026-12-07-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks": {
+      "first_seen": "2026-12-07T18:05:59-05:00",
+      "run_id": "2026-12-07-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159": {
+      "first_seen": "2026-12-07T18:05:59-05:00",
+      "run_id": "2026-12-07-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
