@@ -5268,6 +5268,30 @@
       "run_id": "2026-12-07-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.federalregister.gov/documents/2026/12/08/2026-24887/imposition-of-special-measure-prohibiting-certain-transmittal-of-funds-involving-mexc-global": {
+      "first_seen": "2026-12-08T06:05:36-05:00",
+      "run_id": "2026-12-08-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.boj.or.jp/en/about/organization/notice/index.htm": {
+      "first_seen": "2026-12-08T06:05:36-05:00",
+      "run_id": "2026-12-08-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64149": {
+      "first_seen": "2026-12-08T06:05:36-05:00",
+      "run_id": "2026-12-08-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.proofpoint.com/us/blog/threat-insight/2026-year-ai-slop": {
+      "first_seen": "2026-12-08T06:05:36-05:00",
+      "run_id": "2026-12-08-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
