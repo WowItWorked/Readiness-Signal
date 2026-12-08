@@ -5292,6 +5292,42 @@
       "run_id": "2026-12-08-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://therecord.media/munich-re-cyber-insurance-offline": {
+      "first_seen": "2026-12-08T10:05:50-05:00",
+      "run_id": "2026-12-08-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack": {
+      "first_seen": "2026-12-08T10:05:50-05:00",
+      "run_id": "2026-12-08-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday": {
+      "first_seen": "2026-12-08T10:05:50-05:00",
+      "run_id": "2026-12-08-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.eba.europa.eu/publications-and-media/press-releases/eba-updates-consumer-factsheet-key-tips-consumers-when-choosing-online-banking-services": {
+      "first_seen": "2026-12-08T10:05:50-05:00",
+      "run_id": "2026-12-08-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american": {
+      "first_seen": "2026-12-08T10:05:50-05:00",
+      "run_id": "2026-12-08-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR209": {
+      "first_seen": "2026-12-08T10:05:50-05:00",
+      "run_id": "2026-12-08-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

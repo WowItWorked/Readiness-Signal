@@ -125,6 +125,58 @@
   },
   "items": [
     {
+      "id": "c-56e86a91b0",
+      "date": "2026-12-08",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 exploited mail-server flaw with a deadline order; no exception shown; page blocked, headline and lead only [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "judged": "live",
+      "run": "2026-12-08-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-74be2487b4",
+      "date": "2026-12-08",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 no limb met: a global insurer took group systems offline as a precaution; no duration, customer count or shared dependency stated (\"worldwide\" alone is not a floor) [alt CS:C1]",
+      "publication": "The Record",
+      "headline": null,
+      "headline_withheld": true,
+      "url": "https://therecord.media/munich-re-cyber-insurance-offline",
+      "judged": "live",
+      "run": "2026-12-08-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-773f3e9b7f",
+      "date": "2026-12-08",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "R3 on-topic fails: consumer factsheet where fraud and cyber risk is one of seven general tips; passing mention, technology risk is not a stated subject",
+      "publication": "European Banking Authority",
+      "headline": "The EBA updates consumer factsheet on key tips for consumers when choosing online banking services",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-updates-consumer-factsheet-key-tips-consumers-when-choosing-online-banking-services",
+      "judged": "live",
+      "run": "2026-12-08-1000"
+    },
+    {
+      "id": "c-dbef43c10e",
+      "date": "2026-12-08",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 page unreadable; headline and lead only: one attack run through an agentic framework, no stated before → now, novelty unestablished (D1) [alt EV:E2]",
+      "publication": "Sophos X-Ops",
+      "headline": "Agentic AI framework drives web application attack",
+      "url": "https://www.sophos.com/en-us/blog/agentic-ai-framework-drives-web-application-attack",
+      "judged": "live",
+      "run": "2026-12-08-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-1db43e830d",
       "date": "2026-12-07",
       "section": "capability_shift",
