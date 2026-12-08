@@ -5352,6 +5352,48 @@
       "run_id": "2026-12-08-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://fortune.com/2026/12/08/nestle-kitkat-heist-hackers-80-million-employee-records": {
+      "first_seen": "2026-12-08T18:05:50-05:00",
+      "run_id": "2026-12-08-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins": {
+      "first_seen": "2026-12-08T18:05:50-05:00",
+      "run_id": "2026-12-08-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks": {
+      "first_seen": "2026-12-08T18:05:50-05:00",
+      "run_id": "2026-12-08-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://fortune.com/2026/12/08/nebius-cmo-lindsey-irvine-revolut-ai-agents-money-laundering-one-human-in-the-loop": {
+      "first_seen": "2026-12-08T18:05:50-05:00",
+      "run_id": "2026-12-08-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent": {
+      "first_seen": "2026-12-08T18:05:50-05:00",
+      "run_id": "2026-12-08-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026": {
+      "first_seen": "2026-12-08T18:05:50-05:00",
+      "run_id": "2026-12-08-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://blog.pcisecuritystandards.org/pci-ssc-issues-statement-on-acceptable-cryptography": {
+      "first_seen": "2026-12-08T18:05:50-05:00",
+      "run_id": "2026-12-08-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

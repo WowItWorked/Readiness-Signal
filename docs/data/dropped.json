@@ -125,6 +125,32 @@
   },
   "items": [
     {
+      "id": "c-177e685bdb",
+      "date": "2026-12-08",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 ClickFix lure is an established technique and the lead gives no 'before → now'; crypto users, not institutions; page blocked, lead only [alt EV:E2]",
+      "publication": "Microsoft Threat Intelligence",
+      "headline": "ClickFix campaign targets crypto users with AI coding agent",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "judged": "live",
+      "run": "2026-12-08-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-4d2292de07",
+      "date": "2026-12-08",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 poisoned plugin notification feeds to add rogue admins: established supply-chain technique, no standing access into customers; page blocked, headline and lead only [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "judged": "live",
+      "run": "2026-12-08-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-56e86a91b0",
       "date": "2026-12-08",
       "section": "capability_shift",
@@ -176,6 +202,32 @@
       "run": "2026-12-08-1400"
     },
     {
+      "id": "c-aca43a42ac",
+      "date": "2026-12-08",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 LLM-assisted tooling used by an actor against three organisations: established technique, new user, no 'before → now'; page blocked, lead only [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "judged": "live",
+      "run": "2026-12-08-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-b6ceb77515",
+      "date": "2026-12-08",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b 'nearly 1 million' employee records, under the 1,000,000 floor; E2c extortion demand is not a direct loss [alt CS:C1]",
+      "publication": "Fortune",
+      "headline": "Nestlé’s second KitKat heist this year: Hackers want $80 million for nearly 1 million employee records—more than any company is known to have paid",
+      "url": "https://fortune.com/2026/12/08/nestle-kitkat-heist-hackers-80-million-employee-records/",
+      "judged": "live",
+      "run": "2026-12-08-1800",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-bd17c58926",
       "date": "2026-12-08",
       "section": null,
@@ -199,6 +251,31 @@
       "judged": "live",
       "run": "2026-12-08-1000",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-dd726f606f",
+      "date": "2026-12-08",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 monthly patch-release summary; 2 flaws exploited, no cs_routine_vuln_exceptions exception established; page blocked, lead only [alt EV:E2]",
+      "publication": "Cisco Talos",
+      "headline": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+      "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+      "judged": "live",
+      "run": "2026-12-08-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-eba0993541",
+      "date": "2026-12-08",
+      "section": "regulatory_trajectory",
+      "code": "RT_SPEAKER_INELIGIBLE",
+      "reason": "R2 issuer is an industry standards council, not a financial supervisor, central bank, legislature, standard setter or cyber agency of an eligible jurisdiction",
+      "publication": "PCI Security Standards Council",
+      "headline": "PCI SSC Issues Statement on Acceptable Cryptography",
+      "url": "https://blog.pcisecuritystandards.org/pci-ssc-issues-statement-on-acceptable-cryptography",
+      "judged": "live",
+      "run": "2026-12-08-1800"
     },
     {
       "id": "c-1db43e830d",
