@@ -164,6 +164,30 @@
       "run": "2026-12-08-1000"
     },
     {
+      "id": "c-8754e04313",
+      "date": "2026-12-08",
+      "section": "regulatory_trajectory",
+      "code": "RT_SPEAKER_INELIGIBLE",
+      "reason": "R2 issuer is a trade body, not an eligible authority or standard setter; principles are sector-body positions on AI agent access",
+      "publication": "Bank Policy Institute",
+      "headline": "Principles for AI Agents Accessing Customers’ Bank Accounts",
+      "url": "https://bpi.com/principles-for-ai-agents-accessing-customers-bank-accounts/",
+      "judged": "live",
+      "run": "2026-12-08-1400"
+    },
+    {
+      "id": "c-bd17c58926",
+      "date": "2026-12-08",
+      "section": null,
+      "code": "GL_INSUFFICIENT_SUBSTANCE",
+      "reason": "G11 headline and lead name no technology-risk topic; speech text unreadable on the stub page, so no element can be established",
+      "publication": "Office of the Superintendent of Financial Institutions (OSFI)",
+      "headline": "Superintendent Peter Routledge delivered remarks at the C.D. Howe Institute on OSFI's evolving approach to risk appetite",
+      "url": "https://www.osfi-bsif.gc.ca/en/superintendent-peter-routledge-delivered-remarks-cd-howe-institute-osfis-evolving-approach-risk",
+      "judged": "live",
+      "run": "2026-12-08-1400"
+    },
+    {
       "id": "c-dbef43c10e",
       "date": "2026-12-08",
       "section": "capability_shift",

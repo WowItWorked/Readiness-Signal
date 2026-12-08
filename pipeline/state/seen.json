@@ -5328,6 +5328,30 @@
       "run_id": "2026-12-08-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://bpi.com/principles-for-ai-agents-accessing-customers-bank-accounts": {
+      "first_seen": "2026-12-08T14:05:39-05:00",
+      "run_id": "2026-12-08-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.eiopa.europa.eu/eiopa-factsheet-maps-reinsurers-investments-real-estate-2026-12-08_en": {
+      "first_seen": "2026-12-08T14:05:39-05:00",
+      "run_id": "2026-12-08-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.osfi-bsif.gc.ca/en/osfi-publishes-risk-appetite-statement-supporting-calculated-risk-taking-financial-resilience": {
+      "first_seen": "2026-12-08T14:05:39-05:00",
+      "run_id": "2026-12-08-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.osfi-bsif.gc.ca/en/superintendent-peter-routledge-delivered-remarks-cd-howe-institute-osfis-evolving-approach-risk": {
+      "first_seen": "2026-12-08T14:05:39-05:00",
+      "run_id": "2026-12-08-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
