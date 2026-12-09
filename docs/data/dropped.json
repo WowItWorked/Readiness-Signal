@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-0a37422be3",
+      "date": "2026-12-09",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: SSRF needing non-default setting and administrative access; listing only; no exception [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-144435: F5 AI Guardrails and Red Team — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144435",
+      "judged": "live",
+      "run": "2026-12-09-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-0a78c50303",
       "date": "2026-12-09",
       "section": "capability_shift",
@@ -136,6 +149,33 @@
       "judged": "live",
       "run": "2026-12-09-1000",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-17550ab51d",
+      "date": "2026-12-09",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: email gateway flaw in KEV listing; bank-common category but no escalation signal (i)-(iii) in this run's evidence; no other exception [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-131530: Cisco Secure Email Gateway — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131530",
+      "judged": "live",
+      "run": "2026-12-09-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-1c296fbd3b",
+      "date": "2026-12-09",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "NEAR R3: ECB speech on AI and cryptography; supervisory engagement on quantum risk already stated (search: ECB quantum cryptography banks; archive: none); only incremental follow-up",
+      "publication": "European Central Bank",
+      "headline": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-09-1400",
+      "near": "Near-miss: only “A change of direction” failed."
     },
     {
       "id": "c-35928fd68b",
@@ -161,6 +201,20 @@
       "more_sources": 1,
       "judged": "live",
       "run": "2026-12-09-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-601afef247",
+      "date": "2026-12-09",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: .NET ASP.NET flaw exploited, vendor patch released; no cs_routine_vuln exception; not a bank-common edge category [alt EV:E2]",
+      "publication": "UK National Cyber Security Centre",
+      "headline": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+      "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-09-1400",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
@@ -214,6 +268,31 @@
       "run": "2026-12-09-1000"
     },
     {
+      "id": "c-c24145b34b",
+      "date": "2026-12-09",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: access-gateway flaw in KEV listing; bank-common category but no escalation signal (i)-(iii) in this run's evidence; no other exception [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-145717: F5 BIG-IP APM — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145717",
+      "judged": "live",
+      "run": "2026-12-09-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-c4a4644f40",
+      "date": "2026-12-09",
+      "section": "regulatory_trajectory",
+      "code": "RT_SPEAKER_INELIGIBLE",
+      "reason": "R2: legislators' letter to regulators is not official proceedings; speaker tier principal; letter urges, no authority direction",
+      "publication": "Banking Dive",
+      "headline": "Waters warns regulators to ‘prioritize’ AI issues in finance",
+      "url": "https://www.bankingdive.com/news/waters-ai-unauthorized-access-bank-accounts-fsoc-regulators/876857/",
+      "judged": "live",
+      "run": "2026-12-09-1400"
+    },
+    {
       "id": "c-cf66541f06",
       "date": "2026-12-09",
       "section": "executive_visibility",
@@ -238,6 +317,32 @@
       "judged": "live",
       "run": "2026-12-09-0600",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-de2d046978",
+      "date": "2026-12-09",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b: affected-customer count undisclosed, 1m floor not shown; E3 one trade outlet only [alt CS:C1]",
+      "publication": "The Record",
+      "headline": "International Bank of Commerce says hackers stole customer data before extortion threat",
+      "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+      "judged": "live",
+      "run": "2026-12-09-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-fc3ae7b1e1",
+      "date": "2026-12-09",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "R3: G-SIB chief executive's sector remarks restate earlier AI-driven cyber-risk warnings; own-institution part excluded (X3)",
+      "publication": "Fortune",
+      "headline": null,
+      "headline_withheld": true,
+      "url": "https://fortune.com/2026/12/09/jamie-dimon-jpmorgan-outage-mistake-ai-rush-10-errors/",
+      "judged": "live",
+      "run": "2026-12-09-1400"
     },
     {
       "id": "c-177e685bdb",

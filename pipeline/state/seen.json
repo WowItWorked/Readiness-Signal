@@ -5550,6 +5550,78 @@
       "run_id": "2026-12-09-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142748": {
+      "first_seen": "2026-12-09T14:05:51-05:00",
+      "run_id": "2026-12-09-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144435": {
+      "first_seen": "2026-12-09T14:05:51-05:00",
+      "run_id": "2026-12-09-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://therecord.media/texas-bank-cyberattack-ransomware": {
+      "first_seen": "2026-12-09T14:05:51-05:00",
+      "run_id": "2026-12-09-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet": {
+      "first_seen": "2026-12-09T14:05:51-05:00",
+      "run_id": "2026-12-09-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145717": {
+      "first_seen": "2026-12-09T14:05:51-05:00",
+      "run_id": "2026-12-09-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131530": {
+      "first_seen": "2026-12-09T14:05:51-05:00",
+      "run_id": "2026-12-09-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bankingdive.com/news/waters-ai-unauthorized-access-bank-accounts-fsoc-regulators/876857": {
+      "first_seen": "2026-12-09T14:05:51-05:00",
+      "run_id": "2026-12-09-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://fortune.com/2026/12/09/jamie-dimon-jpmorgan-outage-mistake-ai-rush-10-errors": {
+      "first_seen": "2026-12-09T14:05:51-05:00",
+      "run_id": "2026-12-09-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html": {
+      "first_seen": "2026-12-09T14:05:51-05:00",
+      "run_id": "2026-12-09-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html": {
+      "first_seen": "2026-12-09T14:05:51-05:00",
+      "run_id": "2026-12-09-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://blog.pcisecuritystandards.org/the-quantum-leap-preparing-for-post-quantum-cryptography-featuring-microsoft": {
+      "first_seen": "2026-12-09T14:05:51-05:00",
+      "run_id": "2026-12-09-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://content.govdelivery.com/accounts/USTREAS/bulletins/435b69e": {
+      "first_seen": "2026-12-09T14:05:51-05:00",
+      "run_id": "2026-12-09-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
