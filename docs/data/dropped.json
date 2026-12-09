@@ -125,6 +125,58 @@
   },
   "items": [
     {
+      "id": "c-84f11d4a2f",
+      "date": "2026-12-09",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 exploited unpatched webmail XSS, mitigation only; pre-patch 3 days, targeted; mass exploitation not shown; not a bank-common edge category [alt EV:E2]",
+      "publication": "Krebs on Security",
+      "headline": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "judged": "live",
+      "run": "2026-12-09-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-86a38955ec",
+      "date": "2026-12-09",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "R3 periodic financial stability report names AI among areas for attention; restates an established concern, no change of direction; archive search: none new",
+      "publication": "EIOPA",
+      "headline": "European insurers are well-positioned to face future challenges but market and liquidity risks, cross-border investments and frontier AI warrant closer attention",
+      "url": "https://www.eiopa.europa.eu/european-insurers-are-well-positioned-face-future-challenges-market-and-liquidity-risks-cross-border-2026-12-09_en",
+      "judged": "live",
+      "run": "2026-12-09-0600"
+    },
+    {
+      "id": "c-a83790a651",
+      "date": "2026-12-09",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 patched max-severity ITSM RCE; no exploitation reported, no listed exception holds [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "judged": "live",
+      "run": "2026-12-09-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-dbb53dc85f",
+      "date": "2026-12-09",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 IIS/.NET RCE exploited after public proof of concept, patch available; not a bank-common edge category, no exception holds [alt EV:E2]",
+      "publication": "CERT-EU",
+      "headline": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-024/",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-09-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-177e685bdb",
       "date": "2026-12-08",
       "section": "capability_shift",

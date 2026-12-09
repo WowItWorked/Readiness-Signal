@@ -5394,6 +5394,78 @@
       "run_id": "2026-12-08-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw": {
+      "first_seen": "2026-12-09T06:05:49-05:00",
+      "run_id": "2026-12-09-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.risk.net/insight/ai-and-machine-learning/7965300/ai-governance-moves-beyond-model-risk-as-banks-confront-agentic-controls": {
+      "first_seen": "2026-12-09T06:05:49-05:00",
+      "run_id": "2026-12-09-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day": {
+      "first_seen": "2026-12-09T06:05:49-05:00",
+      "run_id": "2026-12-09-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks": {
+      "first_seen": "2026-12-09T06:05:49-05:00",
+      "run_id": "2026-12-09-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.eiopa.europa.eu/european-insurers-are-well-positioned-face-future-challenges-market-and-liquidity-risks-cross-border-2026-12-09_en": {
+      "first_seen": "2026-12-09T06:05:49-05:00",
+      "run_id": "2026-12-09-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html": {
+      "first_seen": "2026-12-09T06:05:49-05:00",
+      "run_id": "2026-12-09-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://cert.europa.eu/publications/security-advisories/2026-024": {
+      "first_seen": "2026-12-09T06:05:49-05:00",
+      "run_id": "2026-12-09-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64153": {
+      "first_seen": "2026-12-09T06:05:49-05:00",
+      "run_id": "2026-12-09-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cbr.ru/eng/statistics/ddkp": {
+      "first_seen": "2026-12-09T06:05:49-05:00",
+      "run_id": "2026-12-09-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fca.org.uk/news/statements/home-travel-insurance-update-commitments": {
+      "first_seen": "2026-12-09T06:05:49-05:00",
+      "run_id": "2026-12-09-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fca.org.uk/publications/good-and-poor-practice/consumer-understanding-home-travel-insurance": {
+      "first_seen": "2026-12-09T06:05:49-05:00",
+      "run_id": "2026-12-09-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fca.org.uk/publications/corporate-documents/home-travel-insurance-what-we-have-done-what-comes-next": {
+      "first_seen": "2026-12-09T06:05:49-05:00",
+      "run_id": "2026-12-09-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
