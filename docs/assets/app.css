@@ -361,6 +361,13 @@ main[tabindex="-1"]:focus { outline: none; }
   content: ''; display: block; width: 32px; height: 3px; margin-bottom: 12px;
   border-radius: var(--r-pill); background: var(--rule-navy);
 }
+.foot-legal { display: flex; flex-wrap: wrap; gap: 0 8px; margin: 8px 0 0 -12px; }
+.foot-legal a {
+  display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; padding: 0 12px;
+  font-size: 13px; font-weight: 600; color: var(--navy);
+  text-decoration: underline; text-decoration-color: var(--rule-link); text-underline-offset: 3px;
+}
+.foot-legal a:hover { text-decoration-color: currentColor; }
 .title-row {
   display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px;
 }
@@ -1316,6 +1323,9 @@ a.src-link:hover { color: var(--ink); text-decoration-color: var(--green); }
   .row, .panel, .read-row, .src-row, .sec-head, .month-head { break-inside: avoid; }
   .sec-head, .month-head { break-after: avoid; }
   a { text-decoration-color: var(--rule-link); }
+  .foot-legal { margin-left: 0; }
+  .foot-legal a { min-height: 0; padding: 0 12px 0 0; }
+  .foot-legal a::after { content: " (" attr(data-print) ")"; font-weight: 400; color: var(--muted); }
 }
 
 /* Tracker demo (owner decisions 2026-11-19, SPEC §7.6). States are told apart by label and

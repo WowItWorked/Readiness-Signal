@@ -243,6 +243,12 @@ describe('brief overrides of the design', () => {
     assert.ok(!/Illustrative content/i.test(html));
   });
 
+  test('footer links to the site-wide Terms and Privacy pages with relative URLs', () => {
+    assert.ok(html.includes('<a href="../terms.html" data-print="emergingtechrisk.com/terms.html">Terms</a>'));
+    assert.ok(html.includes('<a href="../privacy.html" data-print="emergingtechrisk.com/privacy.html">Privacy</a>'));
+    assert.ok(!/href="\/(terms|privacy)\.html"/.test(html), 'no root-absolute legal links');
+  });
+
   test('About copy follows the institution-neutral rewrite', () => {
     const t = text(render({ page: 'about' }, null));
     assert.ok(t.includes('Readiness Signal is a triage digest for technology risk professionals. It reads widely so you don’t have to, and publishes only what changes what you should check, measure, cover, or be ready to answer.'));
@@ -396,7 +402,10 @@ describe('colour hooks and palette', () => {
     const index = readFileSync(new URL('../../docs/index.html', import.meta.url), 'utf8');
     assert.ok(index.includes(brand.slice(brand.indexOf('<svg'))));
     // Its two faces load only the letters the logo uses (so nothing else may ask for them).
-    const subset = decodeURIComponent(index.match(/text=([^&"]+)/)[1]);
+    // The faces are self-hosted; the generated stylesheet records the subset it was built from.
+    const fontsCss = readFileSync(new URL('../../docs/assets/fonts/fonts.css', import.meta.url), 'utf8');
+    assert.ok(index.includes('<link rel="stylesheet" href="assets/fonts/fonts.css">'));
+    const subset = decodeURIComponent(fontsCss.match(/text=([^&"\s]+)/)[1]);
     assert.deepEqual([...new Set(subset)].sort(), [...new Set('Readiness Signal Amplify the signal. Reduce the risk.')].sort());
     // The favicon is the same mark, white with its green cap, on the navy square.
     const fav = readFileSync(new URL('../../docs/favicon.svg', import.meta.url), 'utf8');
@@ -499,7 +508,7 @@ describe('states', () => {
     assert.ok(html.includes('<caption>Items added by month</caption>'));
     assert.ok(/<table class="dm">\s*<caption class="sr-only">Items by domain and month/.test(html));
     assert.ok(html.includes('<caption class="sr-only">Scheduled runs by day and slot (ET)</caption>'));
-    for (const m of html.slice(html.indexOf('<main')).matchAll(/href="([^"]+)"/g)) {
+    for (const m of html.slice(html.indexOf('<main'), html.indexOf('</main>')).matchAll(/href="([^"]+)"/g)) {
       assert.ok(/^#(RS-\d{6}-\d{4}-\d{2}|archive|report|dashboard|tracker|about)$/.test(m[1]), m[1]);
     }
   });
