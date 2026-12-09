@@ -324,6 +324,64 @@ test('a second publish for the month is refused; --append-missing adds only new 
   }
 });
 
+test('--rejudge judges a logged drop again after a FILTER.md revision; published items and plain runs are refused', () => {
+  const s = scenario();
+  const bgSrc = bc('https://news.example.com/2025/12/plugin-signing-default', onDate('2025-12-10'), { publication: 'Example Daily', source_class: 'news', outside_window: true, background: true, headline: 'Plug-in signing optional by default' });
+  // an in-window background outlet dated before the development never sets the timestamp
+  const bgIn = bc('https://news.example.com/2026/01/plugin-signing-coverage', onDate('2026-01-03'), { publication: 'Example Daily', source_class: 'news', outside_window: false, background: true, headline: 'Plug-in signing coverage' });
+  const ws = bfWorkspace({ candidates: s.candidates, decisions: s.decisions, routes: { ...s.routes, ...routesFor([bgSrc, bgIn]) } });
+  try {
+    assert.equal(publish(ws).status, 0);
+    const afterFirst = ws.bytes();
+    const logFirst = fs.readFileSync(ws.logFile, 'utf8');
+    writeJson(path.join(ws.work, 'candidates.json'), { schema_version: 1, month: '2026-01', window: windowDoc(W), generated_at: NOW, candidates: [...s.candidates, bgSrc, bgIn] });
+    const dec = structuredClone(s.decisions);
+    dec.items.push(makeDraft([s.dropD, bgSrc, bgIn], {
+      claim: 'A vendor patch removed a default that let unsigned plug-ins load, researchers report.',
+      domains: ['cyber'],
+      interpretation: [{ domain: 'cyber', text: 'Plug-in signing was optional by default, so hosts relying on vendor defaults accepted unsigned code until the patch.' }],
+      validation_question: 'Does the organisation enforce signature checks on plug-ins for the affected product rather than relying on its default setting?',
+      candidate_issue_statement: 'Where plug-in signature checks rely on the product default, unsigned plug-ins could load and lead to undetected compromise.',
+    }));
+    const k = dec.judgments.findIndex((j) => j.candidate_id === s.dropD.candidate_id);
+    dec.judgments[k] = judgment(s.dropD, { draft_index: 3 });
+    writeJson(path.join(ws.work, 'decisions.json'), dec);
+    // without --rejudge the logged judgment is skipped and the item is refused
+    const plain = publish(ws, ['--append-missing']);
+    assert.equal(plain.status, 1);
+    assert.match(plain.stderr, /a candidate is judged once per pass/);
+    // --rejudge needs --append-missing
+    const noAppend = publish(ws, ['--rejudge', s.dropD.candidate_id]);
+    assert.equal(noAppend.status, 1);
+    assert.match(noAppend.stderr, /--rejudge needs --append-missing/);
+    // a candidate of a published item is never re-judged
+    const pub = publish(ws, ['--append-missing', '--rejudge', s.csA.candidate_id]);
+    assert.equal(pub.status, 1);
+    assert.match(pub.stderr, /published items are never re-judged/);
+    assert.deepEqual(ws.bytes(), afterFirst);
+    // the logged drop is judged again; earlier rows are kept, the new row is appended and marked
+    const r = publish(ws, ['--append-missing', '--rejudge', s.dropD.candidate_id]);
+    assert.equal(r.status, 0, r.stderr);
+    assert.deepEqual(r.json.items, ['RS-260108-1800-01']);
+    assert.deepEqual(r.json.rejudge, [s.dropD.candidate_id]);
+    const log = fs.readFileSync(ws.logFile, 'utf8');
+    assert.ok(log.startsWith(logFirst), 'the audit log is appended to');
+    const newRows = log.slice(logFirst.length).trim().split('\n').map((l) => JSON.parse(l));
+    assert.deepEqual(newRows.map((x) => [x.candidate_id, x.verdict, x.rejudged, x.previous_reason_code, x.item_id]),
+      [[s.dropD.candidate_id, 'pass', true, 'CS_NO_SPECIFIC_CHANGE', 'RS-260108-1800-01'], [bgSrc.candidate_id, null, undefined, undefined, 'RS-260108-1800-01'], [bgIn.candidate_id, null, undefined, undefined, 'RS-260108-1800-01']]);
+    assert.equal(newRows[1].reason, 'not judged; cited as a source');
+    const added = readJson(ws.archive).items;
+    assert.equal(added.length, 5);
+    // a background source stays on the item but never sets its timestamp
+    assert.deepEqual(added[4].sources.map((x) => x.url), [s.dropD.url, bgSrc.url, bgIn.url]);
+    assert.equal(added[4].timestamp, '2026-01-08T18:00:00-05:00');
+    assert.equal(fs.readFileSync(ws.runs, 'utf8'), afterFirst.runs);
+    assert.equal(fs.readFileSync(ws.seen, 'utf8'), afterFirst.seen);
+  } finally {
+    rmrf(ws.dir);
+  }
+});
+
 test('publish checks every item source live and trusts no recorded verdict (HIGH-2)', () => {
   const s = scenario();
   const urls = itemUrls(s.decisions);
@@ -794,6 +852,27 @@ test('add: validates the file, refuses it whole on any error, registers ids, ded
     assert.equal(allowed.status, 0, allowed.stderr);
     assert.equal(allowed.json.added[0].outside_window, true);
     assert.equal(readJson(path.join(ws.work, 'candidates.json')).candidates.length, 2);
+    // an earlier outlet on the story's record needs --allow-background (FILTER §5.8, §5.9)
+    writeJson(file, [{ ...good, url: 'https://news.example.com/2025/12/earlier', publication: 'Example News', source_class: 'news', published: '2025-12-10' }]);
+    const earlier = runScript('backfill', ['add', ...ws.flags, '--now', NOW, '--file', file]);
+    assert.equal(earlier.status, 1);
+    assert.match(earlier.stderr, /--allow-background/);
+    const bg = runScript('backfill', ['add', ...ws.flags, '--now', NOW, '--file', file, '--allow-background']);
+    assert.equal(bg.status, 0, bg.stderr);
+    assert.equal(bg.json.added[0].outside_window, true);
+    assert.equal(readJson(path.join(ws.work, 'candidates.json')).candidates.find((c) => c.url.includes('/2025/12/')).background, true);
+    // an in-window outlet registered with --allow-background is background but inside the window
+    writeJson(file, [{ ...good, url: 'https://news.example.com/2026/01/coverage', publication: 'Example News', source_class: 'news', published: '2026-01-10' }]);
+    const bgIn = runScript('backfill', ['add', ...ws.flags, '--now', NOW, '--file', file, '--allow-background']);
+    assert.equal(bgIn.status, 0, bgIn.stderr);
+    const inRec = readJson(path.join(ws.work, 'candidates.json')).candidates.find((c) => c.url.includes('/2026/01/coverage'));
+    assert.deepEqual([inRec.background, inRec.outside_window], [true, false]);
+    // re-adding an already-registered candidate with --allow-background re-flags it
+    writeJson(file, [good]);
+    const reflag = runScript('backfill', ['add', ...ws.flags, '--now', NOW, '--file', file, '--allow-background']);
+    assert.equal(reflag.status, 0, reflag.stderr);
+    assert.match(reflag.stderr, /marked background \(already registered\)/);
+    assert.equal(readJson(path.join(ws.work, 'candidates.json')).candidates.find((c) => c.url === good.url).background, true);
     // a CMS midnight stamp is the date written (LOW-11)
     writeJson(file, [{ ...good, url: 'https://research.example.com/2026/01/new-year', published: '2026-01-01T00:00:00Z' }]);
     const midnight = runScript('backfill', ['add', ...ws.flags, '--now', NOW, '--file', file]);

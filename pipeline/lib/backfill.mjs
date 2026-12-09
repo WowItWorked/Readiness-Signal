@@ -36,6 +36,15 @@ const PASS_SECTIONS = Object.freeze(['capability_shift', 'regulatory_trajectory'
 // 2026-10-04 15:57 ET; the build owner set the sections to the 2026-01 pass's for every pass
 const YEAR_TO_DATE_INSTRUCTION = '2026-10-04 15:57 ET: "Now run all months sequentially until October and then run each day up until today so that nothing is missed from this year on it\'s first load"; sections as the 2026-01 pass (build owner decision).';
 const yearToDate = (extra = {}) => Object.freeze({ sections: PASS_SECTIONS, instruction: YEAR_TO_DATE_INSTRUCTION, ...extra });
+// 2026-10-20, owner, after FILTER.md v2 (thresholds revision 2): re-judge the live days in every section
+const REJUDGE_SECTIONS = Object.freeze([...SECTIONS]);
+const REJUDGE_INSTRUCTION = '2026-10-20 ET: "Re-judge backfill 5–20 Oct" under FILTER.md v2, all three sections; the days the live routine judged under v1 (BACKFILL.md §1a).';
+const rejudge = (extra = {}) => Object.freeze({ sections: REJUDGE_SECTIONS, instruction: REJUDGE_INSTRUCTION, rejudge: true, ...extra });
+// 2026-11-19, owner, after FILTER.md v6 (thresholds revision 4): the days holding the dropped stories the owner
+// ticked on the Dropped page and approved as items (BACKFILL.md §1b); every section, only those stories
+const RECALL_DAYS = Object.freeze(['2026-10-23', '2026-10-27', '2026-10-28', '2026-11-04', '2026-11-06', '2026-11-09', '2026-11-11', '2026-11-12', '2026-11-13', '2026-11-19']);
+const RECALL_INSTRUCTION = '2026-11-19 ET: owner recall review of the Dropped page under FILTER.md v6; the owner approved the re-judged items for publishing ("Approvals done"), all three sections, the ticked stories only (BACKFILL.md §1b).';
+const recall = (extra = {}) => Object.freeze({ sections: REJUDGE_SECTIONS, instruction: RECALL_INSTRUCTION, recall: true, ...extra });
 
 /**
  * The passes the owner has instructed, mirroring the BACKFILL.md §1 table (binding). A pass key is
@@ -63,7 +72,28 @@ export const PASSES = Object.freeze({
   '2026-10-03': yearToDate(),
   // the live routine takes over at 06:05 ET on 2026-10-05 with its own 72-hour window
   '2026-10-04': yearToDate({ until: '2026-10-04T18:00:00-04:00' }),
+  // re-judge series (BACKFILL.md §1a): days the live routine already judged under FILTER.md v1
+  ...Object.fromEntries(Array.from({ length: 16 }, (_, i) => {
+    const day = `2026-10-${pad2(5 + i)}`;
+    return [day, rejudge(day === '2026-10-20' ? { until: '2026-10-20T18:00:00-04:00' } : {})];
+  })),
+  // owner recall review (BACKFILL.md §1b): single days, overlapping the live runs' windows by design
+  ...Object.fromEntries(RECALL_DAYS.map((day) => [day, recall(day === '2026-11-19' ? { until: '2026-11-19T14:00:00-05:00' } : {})])),
 });
+
+/**
+ * Re-judge passes (BACKFILL.md §1a): days 2026-10-05 to 2026-10-20 that the live routine judged
+ * under FILTER.md v1, judged again under v2 in all three sections. They overlap the live runs'
+ * windows by design; the year-to-date passes above stay contiguous on their own.
+ */
+export const REJUDGE_PASS_KEYS = Object.freeze(Object.keys(PASSES).filter((k) => PASSES[k].rejudge === true));
+
+/**
+ * Recall-review passes (BACKFILL.md §1b): single days after 2026-10-20 that hold dropped stories the
+ * owner rated "should have passed" on 2026-11-19 and approved as items under FILTER.md v6. Only those
+ * stories are registered and judged; the live records of those days are untouched.
+ */
+export const RECALL_PASS_KEYS = Object.freeze(Object.keys(PASSES).filter((k) => PASSES[k].recall === true));
 
 /** Backfill-only drop codes (BACKFILL.md §6); every other code is FILTER.md §8.2's closed list. */
 export const BF_REASON_CODES = Object.freeze(['BF_SECTION_EXCLUDED', 'BF_OUT_OF_WINDOW', 'BF_URL_UNVERIFIED']);
@@ -307,7 +337,7 @@ export function itemTiming(item, candByNorm, w) {
       issues.push(`sources[${k}]: candidate ${c.candidate_id} has no usable publication date`);
       return;
     }
-    const inside = c.outside_window !== true && instantInWindow(pub.instant, w);
+    const inside = c.outside_window !== true && c.background !== true && instantInWindow(pub.instant, w);
     considered.push({ k, c, pub, inside });
   });
   const primary = considered.find((x) => x.k === 0);
@@ -558,9 +588,14 @@ export function mergeCandidates(existing, incoming) {
   for (const c of existing) byId.set(c.candidate_id, { ...c, also_in: Array.isArray(c.also_in) ? [...c.also_in] : [] });
   const added = [];
   const already = [];
+  const marked = [];
   for (const c of incoming) {
     const prev = byId.get(c.candidate_id);
     if (prev) {
+      if (c.background === true && prev.background !== true) {
+        prev.background = true;
+        marked.push(c.candidate_id);
+      }
       const tag = c.found_in ?? c.source_id ?? c.publication;
       if (tag && tag !== (prev.found_in ?? prev.source_id ?? prev.publication) && !prev.also_in.includes(tag)) prev.also_in.push(tag);
       already.push({ candidate_id: c.candidate_id, url: c.url, publication: prev.publication });
@@ -570,7 +605,7 @@ export function mergeCandidates(existing, incoming) {
     byId.set(c.candidate_id, rec);
     added.push(rec);
   }
-  return { candidates: [...byId.values()], added, already };
+  return { candidates: [...byId.values()], added, already, marked };
 }
 
 /** A fresh candidates.json for the pass. */
@@ -589,11 +624,12 @@ const wordTotal = (s) => (collapseWhitespace(s) ? collapseWhitespace(s).split(' 
  * Validate entries an agent found (publisher archive pages, search, feeds) and turn them into
  * candidates. Every field is checked; a disallowed host (aggregator, cache, wrapper, social) is
  * refused; a date outside the window is refused unless allowOutside and later than the window (a
- * corroborating later source, flagged outside_window: true); paywalled leads are cut to 30 words,
+ * corroborating later source, flagged outside_window: true), or allowBackground and earlier (an
+ * outlet on the story's earlier record, FILTER §5.8/§5.9, flagged outside_window and background); paywalled leads are cut to 30 words,
  * others to the registry's lead_words (default 60).
  * @returns {{ candidates: object[], errors: string[], notices: string[] }}
  */
-export function prepareAddEntries(entries, { sources = [], window: w, allowOutside = false, seenDoc = null }) {
+export function prepareAddEntries(entries, { sources = [], window: w, allowOutside = false, allowBackground = false, seenDoc = null }) {
   const errors = [];
   const notices = [];
   const candidates = [];
@@ -645,6 +681,7 @@ export function prepareAddEntries(entries, { sources = [], window: w, allowOutsi
       date = etDateString(instant);
     } else err(`.published: ${quote(e.published)} is neither "YYYY-MM-DD" nor ISO 8601 with an offset`);
     let outside = false;
+    let background = false;
     if (precision) {
       // a date-only source counts as 18:00 ET that day (§4), also against a window ended early
       const [py, pm, pd] = date.split('-').map(Number);
@@ -652,12 +689,20 @@ export function prepareAddEntries(entries, { sources = [], window: w, allowOutsi
       if (!instantInWindow(counted, w)) {
         const later = counted.getTime() >= w.end.getTime();
         const what = `published ${e.published} is outside the ${w.key} window (${w.since} to ${w.until} ET)`;
-        if (!later) err(`.published: ${what}; a development first made public before the window is dropped BF_OUT_OF_WINDOW and is not registered`);
+        if (!later && allowBackground) {
+          // FILTER §5.8(1)(v), §5.9(1)(iv): an earlier outlet on the story's record, listed for
+          // prominence only (outside_window and background: never primary, never judged, no timestamp)
+          outside = true;
+          background = true;
+        } else if (!later) err(`.published: ${what}; a development first made public before the window is dropped BF_OUT_OF_WINDOW and is not registered (an earlier outlet on the story's record may be registered with --allow-background, FILTER §5.8 and §5.9)`);
         else if (!allowOutside) err(`.published: ${what}; a development first made public after the window is dropped BF_OUT_OF_WINDOW; a later source that only confirms facts stated at the time may be registered with --allow-outside`);
         else outside = true;
       }
     }
     if (errors.length > before) return undefined;
+    // FILTER §5.8(1)(v), §5.9(1)(iv): with --allow-background every entry is an outlet on the story's
+    // record counted for prominence only, inside the window as well as before it
+    if (allowBackground) background = true;
 
     const reg = sourceForUrl(sources, e.url);
     const forced = Boolean(reg?.paywalled) || Boolean(paywalledOnSite(sources, e.url)) || isKnownPaywalled(e.url);
@@ -685,6 +730,7 @@ export function prepareAddEntries(entries, { sources = [], window: w, allowOutsi
       date_missing: false,
       discovery_mode: e.discovery_mode,
       outside_window: outside,
+      ...(background ? { background: true } : {}),
       ...(typeof e.notes === 'string' && e.notes.trim() ? { notes: collapseWhitespace(e.notes) } : {}),
       ...(reg?.tier && e.source_class === 'news' ? { tier: reg.tier } : {}),
       also_in: [],
@@ -1652,10 +1698,11 @@ const cleanValidatorText = (s) => s
  *   window         passWindow() (monthWindow or dayWindow, `until` applied); sections: the pass's sections
  *   now            the real time, for the age of the URL checks (never --now)
  *   appendMissing  --append-missing
+ *   rejudge        --rejudge: candidate ids whose logged drop is judged again (needs appendMissing)
  * @returns {{ errors, warnings, notices, newItems, nextArchive, logRows, notJudged, skipped, nothingNew }}
  */
 export function planPublish(ctx) {
-  const { candidates = [], archive, runs = null, urlChecks = {}, urlHistory = {}, auditRows = null, thresholds, filterText, window: w, sections, now = new Date(), appendMissing = false } = ctx;
+  const { candidates = [], archive, runs = null, urlChecks = {}, urlHistory = {}, auditRows = null, thresholds, filterText, window: w, sections, now = new Date(), appendMissing = false, rejudge = [] } = ctx;
   const v = new Issues();
   const notices = [];
   const result = (extra = {}) => ({ errors: v.errors, warnings: v.warnings, notices, newItems: [], nextArchive: null, logRows: [], notJudged: [], skipped: { judgments: [], items: [] }, nothingNew: false, ...extra });
@@ -1680,6 +1727,11 @@ export function planPublish(ctx) {
     return result();
   }
 
+  if (Array.isArray(rejudge) && rejudge.length && !appendMissing) {
+    v.error('rejudge', '--rejudge needs --append-missing (it re-judges candidates an earlier publish logged)');
+    return result();
+  }
+
   // ---- 1. one publish per month (BACKFILL.md §6), unless --append-missing
   const archiveItems = Array.isArray(archive?.items) ? archive.items : [];
   const prior = backfilledInWindow(archiveItems, w);
@@ -1693,6 +1745,21 @@ export function planPublish(ctx) {
   const skipped = { judgments: [], items: [] };
   const priorRows = new Map();
   for (const r of auditRows ?? []) if (isObj(r) && typeof r.candidate_id === 'string') priorRows.set(r.candidate_id, r);
+  // ---- 2a. --rejudge (BACKFILL.md §6): after an owner revision of FILTER.md, named candidates whose
+  // logged judgment was a drop are judged again. Their earlier rows stay in the audit log; the new
+  // rows are appended with rejudged: true. A candidate of a published item is never re-judged.
+  const rejudged = new Map();
+  const errorsBeforeRejudge = v.errors.length;
+  for (const id of Array.isArray(rejudge) ? rejudge : []) {
+    const r = priorRows.get(id);
+    if (!appendMissing) v.error('rejudge', '--rejudge needs --append-missing (it re-judges candidates an earlier publish logged)');
+    else if (!r || !['pass', 'drop'].includes(r.verdict)) v.error('rejudge', `${id} has no logged judgment in the ${w.key} pass`);
+    else if (r.verdict !== 'drop' || r.item_id) v.error('rejudge', `${id} belongs to a published item${r.item_id ? ` (${r.item_id})` : ''}; published items are never re-judged (a later fact is a material update)`);
+    else rejudged.set(id, r);
+  }
+  if (v.errors.length > errorsBeforeRejudge) return result();
+  for (const id of rejudged.keys()) priorRows.delete(id);
+  if (rejudged.size) notices.push(`--rejudge: ${rejudged.size} candidate(s) judged again after a FILTER.md revision: ${[...rejudged.keys()].join(', ')}`);
   if (appendMissing && auditRows) {
     const prevJudged = new Set([...priorRows.values()].filter((r) => r.verdict === 'pass' || r.verdict === 'drop').map((r) => r.candidate_id));
     const isPrev = (j) => isObj(j) && prevJudged.has(j.candidate_id);
@@ -1766,6 +1833,7 @@ export function planPublish(ctx) {
     if (code === 'BF_SECTION_EXCLUDED' && st !== null && inPass(st)) v.error(a, `section_tested: BF_SECTION_EXCLUDED names a section outside the pass (or null), not ${st}`);
     if (code === 'BF_OUT_OF_WINDOW' && st !== null) v.error(a, 'section_tested: BF_OUT_OF_WINDOW requires null');
     const c = candById.get(j.candidate_id);
+    if (c?.background === true && j.verdict === 'pass') v.error(a, `verdict: ${j.candidate_id} was registered as background (--allow-background); it only counts towards prominence and is never judged pass`);
     if (c?.outside_window === true && j.verdict === 'pass') v.error(a, `verdict: ${j.candidate_id} was registered outside the window (outside_window); it can only corroborate an in-window source, or be dropped BF_OUT_OF_WINDOW`);
   });
   items.forEach((item, i) => {
@@ -1986,7 +2054,7 @@ export function planPublish(ctx) {
     (Array.isArray(item?.sources) ? item.sources : []).forEach((s, k) => {
       const c = isObj(s) ? candByNorm.get(normaliseUrl(s.url)) : null;
       const pub = c ? publicationInstant(c) : null;
-      if (pub && pub.instant.getTime() < w.start.getTime()) v.error(`decisions.items[${i}].sources[${k}]`, `published ${describePub(pub)}, before the ${w.key} window: a development first made public before the window is dropped BF_OUT_OF_WINDOW`);
+      if (pub && pub.instant.getTime() < w.start.getTime() && c.background !== true) v.error(`decisions.items[${i}].sources[${k}]`, `published ${describePub(pub)}, before the ${w.key} window: a development first made public before the window is dropped BF_OUT_OF_WINDOW`);
     });
   });
 
@@ -2003,7 +2071,7 @@ export function planPublish(ctx) {
     }
   }
   const notJudgedSet = new Set(notJudged);
-  const unjudged = candidates.filter((c) => notJudgedSet.has(c.candidate_id) && !cited.has(c.candidate_id) && c.outside_window !== true && !priorRows.has(c.candidate_id));
+  const unjudged = candidates.filter((c) => notJudgedSet.has(c.candidate_id) && !cited.has(c.candidate_id) && c.outside_window !== true && c.background !== true && !priorRows.has(c.candidate_id));
   if (unjudged.length) {
     v.error('decisions.judgments', `${unjudged.length} registered in-window candidate(s) not judged: ${unjudged.slice(0, 10).map((c) => c.candidate_id).join(', ')}${unjudged.length > 10 ? ', ...' : ''}; every candidate is judged, and the default verdict is DROP with its reason code (BACKFILL.md §2)`);
   }
@@ -2074,6 +2142,10 @@ export function planPublish(ctx) {
       url_check: check(c.url),
       url_check_history: history(c.url),
     };
+    if (rejudged.has(j.candidate_id)) {
+      const prev = rejudged.get(j.candidate_id);
+      Object.assign(row, { rejudged: true, previous_reason_code: prev.reason_code ?? null, previous_reason: prev.reason ?? null });
+    }
     if (itemId && (j.dedup === 'new' || j.dedup === 'material_update')) {
       row.item_sources = items[j.draft_index].sources.map((s) => ({ url: s.url, url_check: check(s.url), url_check_history: history(s.url) }));
     }

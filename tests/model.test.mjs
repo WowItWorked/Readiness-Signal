@@ -302,6 +302,35 @@ describe('permalink reveal', () => {
     assert.equal(M.revealWindow(-5000).repTime, 'day');
   });
 
+  test('an item near a window edge gets the next window, so it is still inside when rendered', () => {
+    // 23 h 30 min old when the window is chosen; the render a moment later must still show it.
+    const it = item({ id: 'RS-261001-1530-01', timestamp: new Date(+NOW - DAY + 30 * 60e3).toISOString() });
+    const d = M.prepare({ items: [it] }, { runs: [] });
+    const p = M.revealPatch(d, it.id, ui(), NOW);
+    assert.equal(p.repTime, 'week');
+    const later = new Date(+NOW + 45 * 60e3);
+    assert.ok(M.listModel(d, { ...ui(), ...p }, later).shown.some((i) => i.id === it.id));
+  });
+
+  test('last-resort reveal: all-time archive, no search, no filters, item open', () => {
+    const start = ui({ page: 'report', repTime: 'day', q: 'x', secs: ['executive_visibility'], doms: ['ai'], srcs: ['news'], open: { a: true } });
+    const p = M.revealAllPatch('RS-260115-1000-01', start);
+    assert.deepEqual(p, {
+      page: 'archive', archTime: 'all', q: '', secs: [], doms: [], srcs: [],
+      open: { a: true, 'RS-260115-1000-01': true }, pop: null, printMode: null,
+    });
+    assert.ok(M.listModel(data, { ...start, ...p }, NOW).shown.some((i) => i.id === 'RS-260115-1000-01'));
+  });
+
+  test('every item in the archive is shown, expanded, by its reveal from the default view', () => {
+    for (const it of data.items) {
+      const p = M.revealPatch(data, it.id, ui(), NOW);
+      const lm = M.listModel(data, { ...ui(), ...p }, NOW);
+      assert.ok(lm.shown.some((i) => i.id === it.id), it.id);
+      assert.equal(M.isOpen(it, { ...ui(), ...p }), true, it.id);
+    }
+  });
+
   test('hash parsing', () => {
     assert.deepEqual(M.parseHash(''), { page: 'dashboard' });
     assert.deepEqual(M.parseHash('#report'), { page: 'report' });
@@ -316,7 +345,6 @@ describe('editions and runs', () => {
     const le = M.latestEdition(data);
     assert.equal(M.fmtFull(le.date), 'Fri 2 Oct 2026, 14:00 ET');
     assert.deepEqual(le.items.map((i) => i.id), ['RS-261002-1400-01', 'RS-261002-1400-03', 'RS-261002-1400-02', 'RS-261002-1400-04']);
-    assert.equal(M.mastheadLatest(data), 'Fri 2 Oct 2026, 14:00 ET');
   });
 
   test('fallback without published runs: latest non-backfilled item', () => {
@@ -324,12 +352,30 @@ describe('editions and runs', () => {
     assert.equal(M.latestEdition(d).items[0].id, 'RS-261001-1800-09');
   });
 
-  test('"As of" is the latest run of any status', () => {
-    assert.equal(M.fmtFull(M.asOf(data)), 'Fri 2 Oct 2026, 14:21 ET');
-    const d = M.prepare({ items: [] }, { runs: [{ slot: '2026-10-02T06:00:00-04:00', status: 'silent', started_at: '2026-10-02T06:01:00-04:00', finished_at: '2026-10-02T06:09:00-04:00', items: [] }] });
-    assert.equal(M.fmtFull(M.asOf(d)), 'Fri 2 Oct 2026, 06:09 ET');
-    assert.equal(M.latestEdition(d), null);
-    assert.equal(M.mastheadLatest(d), 'None yet');
+  test('"Updated" is the latest completed run, silent included; a failed run leaves it', () => {
+    assert.equal(M.fmtFull(M.lastChecked(data)), 'Fri 2 Oct 2026, 14:21 ET');
+    const run = (slot, status, fin) => ({ slot: `2026-10-02T${slot}:00-04:00`, status, started_at: `2026-10-02T${slot}:30-04:00`, finished_at: `2026-10-02T${fin}:00-04:00`, items: [] });
+    const silent = M.prepare({ items: [] }, { runs: [run('06:00', 'silent', '06:09')] });
+    assert.deepEqual(M.mastheadStatus(silent, NOW), { updated: 'Fri 06:09', updatedFull: 'Fri 2 Oct 2026, 06:09 ET', next: '18:00' });
+    assert.equal(M.latestEdition(silent), null);
+    const failed = M.prepare({ items: [] }, { runs: [run('06:00', 'silent', '06:09'), run('10:00', 'failed', '10:20')] });
+    assert.equal(M.mastheadStatus(failed, NOW).updatedFull, 'Fri 2 Oct 2026, 06:09 ET');
+    const onlyFailed = M.prepare({ items: [] }, { runs: [run('10:00', 'failed', '10:20')] });
+    assert.deepEqual(M.mastheadStatus(onlyFailed, NOW), { updated: null, updatedFull: null, next: '18:00' });
+  });
+
+  test('a silent run moves "Updated"', () => {
+    const next = { ...RAW_RUNS, runs: [...RAW_RUNS.runs, { run_id: '2026-10-02-1800', slot: '2026-10-02T18:00:00-04:00', started_at: '2026-10-02T18:05:00-04:00', finished_at: '2026-10-02T18:31:00-04:00', status: 'silent', items: [] }] };
+    const after = M.mastheadStatus(M.prepare(RAW_ARCHIVE, next), new Date('2026-10-02T18:40:00-04:00'));
+    assert.deepEqual(after, { updated: 'Fri 18:31', updatedFull: 'Fri 2 Oct 2026, 18:31 ET', next: 'Sat 06:00' });
+  });
+
+  test('the next slot: later the same ET day, else the next morning, across the clock change', () => {
+    const at = (s) => M.nextSlot(new Date(s));
+    assert.equal(at('2026-10-02T05:59:00-04:00'), '06:00');
+    assert.equal(at('2026-10-02T10:00:00-04:00'), '14:00', 'a slot that is due now is not next');
+    assert.equal(at('2026-10-02T18:00:01-04:00'), 'Sat 06:00');
+    assert.equal(at('2026-10-31T19:00:00-04:00'), 'Sun 06:00', 'the first slot after EDT ends is 06:00 EST');
   });
 
   test('run counts per window; silent and failed are not editions', () => {
@@ -349,52 +395,235 @@ describe('editions and runs', () => {
   });
 });
 
-describe('dashboard aggregates', () => {
+describe('dashboard analysis', () => {
   const d = M.dashboard(data, NOW);
+  const archive = (over) => M.prepare({ items: over.map((o) => item(o)) }, { runs: [] });
 
-  test('executive visibility, last 7 days, newest first', () => {
-    assert.deepEqual(d.exec.map((e) => e.item.id), [
-      'RS-261002-1400-01', 'RS-261002-1400-03', 'RS-261002-1000-01', 'RS-260930-1400-01', 'RS-260926-1800-01',
+  test('brief: four readings, each built from the archive or the run log, figure first', () => {
+    assert.deepEqual(d.brief.map((b) => b.kicker), ['Building', 'Concentrating', 'Asking', 'The bar']);
+    const [building, conc, asking, bar] = d.brief;
+    assert.equal(building.figure, '2');
+    assert.equal(building.text, 'developments in one thread since 21 Sep 2026');
+    assert.equal(building.sub, '2 of them in the last 30 days.');
+    assert.ok(!('item' in building), 'no pointer to an item: the newest items are listed below the brief');
+    const recentFrom = +NOW - 90 * DAY;
+    const recent = data.items.filter((i) => i.ts >= recentFrom);
+    const prior = data.items.filter((i) => i.ts >= recentFrom - 90 * DAY && i.ts < recentFrom);
+    const cyber = (l) => l.filter((i) => i.domains.includes('cyber')).length;
+    const dir = (k, n, pk, pn) => (k / n > pk / pn ? 'Up from' : k / n < pk / pn ? 'Down from' : 'Level with');
+    assert.equal(conc.figure, `${cyber(recent)} of ${recent.length}`);
+    assert.equal(conc.text, `items in the last 90 days ${cyber(recent) === 1 ? 'is' : 'are'} on Cyber`);
+    assert.equal(conc.sub, `${dir(cyber(recent), recent.length, cyber(prior), prior.length)} ${cyber(prior)} of ${prior.length} in the 90 days before. Every domain has recent items.`);
+    assert.equal(asking.figure, '20 of 25');
+    assert.equal(asking.text, 'items in the last 90 days ask for action');
+    assert.equal(asking.sub, '13 candidate issues and 7 KRI / KPI checks. Up from 2 of 3 in the 90 days before.');
+    assert.equal(bar.figure, '13 of 4,001');
+    assert.equal(bar.text, 'headlines cleared the bar in the last 7 days');
+    assert.equal(bar.sub, '573 passed the first screen across 26 runs. 1 of 27 scheduled runs failed.');
+    assert.equal(bar.status, '1 of 27 scheduled runs failed.');
+  });
+
+  test('brief on thin data reads plainly', () => {
+    const blank = M.dashboard(empty, NOW).brief;
+    assert.deepEqual(blank.map((b) => b.text), [
+      'No developing thread yet.',
+      'Nothing was added in the last 90 days.',
+      'Nothing was added in the last 90 days.',
+      'No scheduled run has been recorded yet.',
     ]);
-    assert.equal(d.exec[0].when, 'Last update · 14:00');
-    assert.equal(d.exec[0].isNew, true);
-    assert.equal(d.exec[2].when, 'Fri 10:00');
-    assert.equal(d.exec[2].isNew, false);
+    assert.equal(blank[0].sub, 'A thread forms when an item materially updates an earlier one.');
+    assert.ok(blank.every((b) => !b.figure), 'nothing to count, no figures');
+    const aware = { mechanism: 'awareness_only', validation_question: null, candidate_issue_statement: null, awareness_rationale: 'Known.' };
+    const one = M.dashboard(archive([{ ...aware, domains: ['cyber', 'data'] }]), NOW).brief;
+    assert.equal(one[1].text, 'The one item in the last 90 days is on Cyber and Data.');
+    assert.equal(one[1].sub, 'Nothing in the last 90 days on Fraud, AI, Resilience, Third party and Risk quantification.');
+    assert.equal(one[2].text, 'The one item in the last 90 days resolves as awareness only.');
+    assert.equal(M.dashboard(archive([{}]), NOW).brief[2].text, 'The one item in the last 90 days asks for action: a candidate issue.');
+    const two = archive([{ ...aware }, { ...aware, id: 'RS-260930-1000-01', timestamp: '2026-09-30T10:00:00-04:00' }]);
+    const [, , asks] = M.dashboard(two, NOW).brief;
+    assert.deepEqual([asks.figure, asks.text, asks.sub], ['0 of 2', 'items in the last 90 days ask for action', 'Each resolves as awareness only.']);
   });
 
-  test('latest edition list and "As of"', () => {
-    assert.equal(d.latest.title, 'Fri 2 Oct, 14:00 ET · 4 items');
-    assert.deepEqual(d.latest.items.map((x) => x.secLabel), ['01 Executive Visibility', '01 Executive Visibility', '02 Capability & Control Shift', '02 Capability & Control Shift']);
-    assert.equal(d.asOf, 'As of Fri 2 Oct 2026, 14:21 ET');
-  });
-
-  test('mechanism board: counts, Executive Visibility first, then newest', () => {
-    assert.deepEqual(d.board.map((b) => [b.label, b.n]), [['Candidate issue', 4], ['KRI / KPI', 3], ['PRAF coverage', 3], ['Awareness only', 3]]);
-    const ci = d.board[0].items.map((x) => x.item.section);
-    assert.deepEqual(ci.slice(0, 2), ['executive_visibility', 'executive_visibility']);
-    assert.match(d.board[0].items[0].meta, /^Fri 14:00 · Section 1$/);
-    assert.equal(d.weekLink, 'All 13 items in the report');
-  });
-
-  test('section rows', () => {
-    assert.deepEqual(d.secRows.map((r) => [r.count, r.last]), [
-      [5, 'Last published Fri 2 Oct'], [6, 'Last published Fri 2 Oct'], [2, 'Last published Thu 1 Oct'],
+  test('threads: update_of links join items into stories; a lone item is not a thread', () => {
+    assert.equal(d.threadCount, 1);
+    assert.deepEqual(d.threads[0].items.map((i) => i.id), ['RS-260921-1000-01', 'RS-261002-1400-02']);
+    assert.equal(d.threads[0].recent, 2);
+    const x = archive([
+      { id: 'RS-260101-0600-01', timestamp: '2026-01-01T06:00:00-05:00' },
+      { id: 'RS-260201-0600-01', timestamp: '2026-02-01T06:00:00-05:00', update_of: 'RS-260101-0600-01' },
+      { id: 'RS-260301-0600-01', timestamp: '2026-03-01T06:00:00-05:00', update_of: 'RS-260101-0600-01' },
+      { id: 'RS-260401-1000-01', timestamp: '2026-04-01T10:00:00-04:00', update_of: 'RS-260301-0600-01' },
+      { id: 'RS-260501-1000-01', timestamp: '2026-05-01T10:00:00-04:00' },
+      { id: 'RS-260601-1000-01', timestamp: '2026-06-01T10:00:00-04:00', update_of: 'RS-260501-1000-01' },
+      { id: 'RS-260701-1000-01', timestamp: '2026-07-01T10:00:00-04:00' },
     ]);
+    const ts = M.threads(x, NOW);
+    assert.deepEqual(ts.map((t) => t.n), [2, 4], 'most recently active first');
+    assert.deepEqual(ts[1].items.map((i) => i.id), ['RS-260101-0600-01', 'RS-260201-0600-01', 'RS-260301-0600-01', 'RS-260401-1000-01'], 'a branching chain is one thread');
+    assert.deepEqual(M.threads(archive([{ update_of: 'RS-200101-0600-01' }]), NOW), [], 'a link to an item outside the archive');
   });
 
-  test('domain rows: Ask action = non-awareness count, dash for zero', () => {
-    assert.deepEqual(d.domRows.map((r) => [r.label, r.n, r.act]), [
-      ['Cyber', 9, 6], ['Fraud', 5, 4], ['AI', 5, 5], ['Data', 5, 3], ['Resilience', 5, 4], ['Third party', 5, 5], ['Risk quantification', 2, 1],
-    ]);
-    const wk = data.items.filter((i) => i.ts >= +NOW - 7 * DAY);
-    for (const r of d.domRows) {
-      const l = wk.filter((i) => i.domains.includes(r.key));
-      assert.equal(r.act, l.filter((i) => i.mechanism !== 'awareness_only').length || '—');
+  test('months: first item to now, at most twelve, the year where the axis starts or turns', () => {
+    assert.deepEqual(d.months.map((m) => m.key), ['2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', '2026-07', '2026-08', '2026-09', '2026-10']);
+    assert.deepEqual(d.months.filter((m) => m.year).map((m) => m.key), ['2026-01']);
+    const long = M.monthSpan(archive([{ id: 'RS-241101-0600-01', timestamp: '2024-11-01T06:00:00-04:00' }]), NOW);
+    assert.equal(long.length, 12);
+    assert.deepEqual(long.filter((m) => m.year).map((m) => `${m.label} ${m.year}`), ['Nov 2025', 'Jan 2026']);
+    assert.deepEqual(M.monthSpan(empty, NOW).map((m) => m.key), ['2026-10']);
+    assert.equal(M.dashboard(archive([{ id: 'RS-241101-0600-01', timestamp: '2024-11-01T06:00:00-04:00' }]), NOW).beforeChart, 1);
+  });
+
+  test('month positions: equal-width months, null off the axis', () => {
+    assert.equal(M.monthPos(d.months, new Date('2026-01-01T00:00:00-05:00')), 0);
+    assert.ok(Math.abs(M.monthPos(d.months, new Date('2026-10-16T12:00:00-04:00')) - (9 + 15.5 / 31) / 10) < 1e-9);
+    assert.equal(M.monthPos(d.months, new Date('2025-12-31T12:00:00-05:00')), null);
+  });
+
+  test('additions by month: actions first, then awareness, oldest first within each', () => {
+    const sep = d.additions.find((a) => a.key === '2026-09');
+    const items = data.items.filter((i) => i.month === '2026-09');
+    assert.equal(sep.items.length, items.length);
+    assert.equal(sep.action, items.filter((i) => i.mechanism !== 'awareness_only').length);
+    const flags = sep.items.map(M.asksForAction);
+    assert.deepEqual(flags, [...flags].sort((a, b) => Number(b) - Number(a)));
+    assert.equal(d.additions.reduce((n, a) => n + a.items.length, 0), data.items.length);
+    assert.equal(d.beforeChart, 0);
+  });
+
+  test('domain matrix: per month, and the last 90 days against the 90 before, in fixed order', () => {
+    assert.deepEqual(d.domains.rows.map((r) => r.key), M.DOMAINS.map((x) => x.key));
+    const recentFrom = +NOW - 90 * DAY;
+    for (const r of d.domains.rows) {
+      const has = (i) => i.domains.includes(r.key);
+      assert.equal(r.recent, data.items.filter((i) => i.ts >= recentFrom && has(i)).length, r.key);
+      assert.equal(r.prior, data.items.filter((i) => i.ts >= recentFrom - 90 * DAY && i.ts < recentFrom && has(i)).length, r.key);
+      assert.equal(r.cells.reduce((a, b) => a + b, 0), r.total, r.key);
     }
+  });
+
+  test('asks and regulatory signals, newest first', () => {
+    assert.equal(d.asksTotal, data.items.filter((i) => i.mechanism !== 'awareness_only').length);
+    assert.ok(d.asks.length === 5 && d.asks.every((i) => i.mechanism !== 'awareness_only' && i.validation_question));
+    assert.deepEqual(d.asks.map((i) => i.ts), [...d.asks.map((i) => i.ts)].sort((a, b) => b - a));
+    assert.equal(d.regulatoryTotal, data.items.filter((i) => i.section === 'regulatory_trajectory').length);
+    assert.deepEqual(d.regulatory.slice(0, 2).map((r) => [r.item.id, r.issuer]), [
+      ['RS-261001-0600-01', 'Example Senate Committee'], ['RS-260929-1000-01', 'Example House Committee'],
+    ]);
+    assert.deepEqual(d.sections.map((s) => s.count), [11, 13, 8]);
+  });
+
+  test('the bar: run-log sums over the last 7 calendar days, and what became of each slot', () => {
+    const b = d.bar;
+    assert.equal(b.from, +new Date('2026-09-26T00:00:00-04:00'));
+    const runs = RAW_RUNS.runs.filter((r) => Date.parse(r.slot) >= b.from && Date.parse(r.slot) <= +NOW);
+    const done = runs.filter((r) => r.status !== 'failed');
+    assert.equal(b.completed, done.length);
+    assert.equal(b.unseen, done.reduce((n, r) => n + r.funnel.unseen, 0));
+    assert.equal(b.stage1, done.reduce((n, r) => n + r.funnel.stage1_pass, 0));
+    assert.equal(b.tested, done.reduce((n, r) => n + Object.values(r.stage2_by_section).reduce((m, s) => m + s.tested, 0), 0));
+    assert.equal(b.cleared, done.reduce((n, r) => n + r.items.length, 0));
+    assert.deepEqual([b.published, b.silent, b.failed, b.missed, b.scheduled], [9, 17, 1, 0, 27]);
+    assert.equal(b.grid.length, 7);
+    assert.deepEqual(b.grid.at(-1).slots.map((s) => s.state), ['published', 'published', 'published', 'later']);
+  });
+
+  test('the bar counts a slot as missed only after its hour, and only once runs have begun', () => {
+    const x = M.prepare({ items: [] }, { runs: [
+      { slot: '2026-10-01T10:00:00-04:00', status: 'silent', items: [], funnel: { unseen: 100, stage1_pass: 5 } },
+      { slot: '2026-10-02T06:00:00-04:00', status: 'silent', items: [], funnel: { unseen: 50, stage1_pass: 2 } },
+    ] });
+    const at = new Date('2026-10-02T14:30:00-04:00');
+    const b = M.barStats(x, at);
+    assert.deepEqual(b.grid.at(-2).slots.map((s) => s.state), ['off', 'silent', 'missed', 'missed']);
+    assert.deepEqual(b.grid.at(-1).slots.map((s) => s.state), ['silent', 'missed', 'due', 'later']);
+    assert.deepEqual([b.missed, b.scheduled, b.completed, b.unseen, b.stage1, b.cleared], [3, 5, 2, 150, 7, 0]);
+    const bar = M.dashboard(x, at).brief[3];
+    assert.deepEqual([bar.figure, bar.text], ['0 of 150', 'headlines cleared the bar in the last 7 days']);
+    assert.equal(bar.sub, '7 passed the first screen across 2 runs. 3 of 5 scheduled runs did not run.');
+    assert.equal(bar.status, '3 of 5 scheduled runs did not run.');
   });
 
   test('archive line', () => {
     assert.equal(d.archLine, '32 items published since 15 Jan 2026. Nothing is replaced; everything stays searchable.');
+    assert.equal(d.scope, '32 items since 15 Jan 2026');
+  });
+});
+
+describe('report and archive: the dashboard carried over (owner change 2026-10-06)', () => {
+  test('report brief: the window\'s arrivals, concentration, threads and runs', () => {
+    const b = M.windowBrief(data, ui({ page: 'report', repTime: 'week' }), NOW);
+    assert.deepEqual(b.map((x) => x.kicker), ['Arrived', 'Concentrating', 'Building', 'The bar']);
+    assert.equal(b[0].text, '13 items in the last 7 days: 7 candidate issues, 3 KRI / KPI checks and 3 awareness only.');
+    assert.equal(b[0].sub, 'In the 7 days before: 6 items, 5 asking for action.');
+    assert.equal(b[1].text, 'Cyber is on 9 of the 13 items.');
+    assert.equal(b[2].text, '1 of the 13 items continues an earlier thread; the longest is now 2 developments long.');
+    assert.ok(!('item' in b[2]), 'no pointer to an item: the window\'s items are listed below the brief');
+    // The bar reading agrees with the report's own run count for the window.
+    const rs = M.runStats(data, M.reportRange('week', NOW));
+    assert.equal(b[3].text, `${rs.applied} runs in the last 7 days read 4,101 new headlines; 588 passed the first screen and 13 cleared the bar.`);
+    assert.equal(b[3].sub, `${rs.failed} of ${rs.total} scheduled runs failed.`);
+  });
+
+  test('report brief follows the filters; the bar does not', () => {
+    const all = M.windowBrief(data, ui({ page: 'report', repTime: 'week' }), NOW);
+    const fraud = M.windowBrief(data, ui({ page: 'report', repTime: 'week', doms: ['fraud'] }), NOW);
+    assert.equal(fraud[1].text, 'Fraud is on all 5 items.');
+    assert.equal(fraud[3].text, all[3].text);
+    const none = M.windowBrief(data, ui({ page: 'report', repTime: 'day', doms: ['fraud'], srcs: ['standards_body'] }), NOW);
+    assert.deepEqual(none.map((x) => x.key), ['arrived', 'bar'], 'an empty window reads as two lines');
+    assert.equal(none[0].text, 'Nothing matching the filters in the last 24 hours.');
+    const blank = M.windowBrief(empty, ui({ page: 'report' }), NOW);
+    assert.deepEqual(blank.map((x) => x.text), ['Nothing published in the last 24 hours.', 'No scheduled run has been recorded yet.']);
+  });
+
+  test('report brief: one item, a tie, and a quiet window before', () => {
+    const aware = { mechanism: 'awareness_only', validation_question: null, candidate_issue_statement: null, awareness_rationale: 'Known.' };
+    const x = M.prepare({ items: [
+      item({ id: 'RS-261002-0600-01', timestamp: '2026-10-02T06:00:00-04:00', domains: ['cyber', 'ai'] }),
+      item({ id: 'RS-260930-0600-01', timestamp: '2026-09-30T06:00:00-04:00', ...aware }),
+    ] }, { runs: [] });
+    const day = M.windowBrief(x, ui({ page: 'report', repTime: 'day' }), NOW);
+    assert.equal(day[0].sub, 'Nothing in the 24 hours before.');
+    assert.equal(day[1].text, 'The one item is on Cyber and AI.');
+    const week = M.windowBrief(x, ui({ page: 'report', repTime: 'week' }), NOW);
+    assert.equal(week[1].text, 'Cyber is on all 2 items.');
+    assert.equal(week[1].sub, 'Then AI (1).');
+    const tie = M.prepare({ items: [
+      item({ id: 'RS-261002-0600-01', timestamp: '2026-10-02T06:00:00-04:00', domains: ['cyber', 'ai'] }),
+      item({ id: 'RS-261001-0600-01', timestamp: '2026-10-01T06:00:00-04:00', domains: ['ai', 'cyber'] }),
+    ] }, { runs: [] });
+    assert.equal(M.windowBrief(tie, ui({ page: 'report', repTime: 'week' }), NOW)[1].text, 'Cyber and AI are each on all 2 items.');
+    const before = M.prepare({ items: [item({ id: 'RS-260930-0600-01', timestamp: '2026-09-30T06:00:00-04:00', ...aware }), item()] }, { runs: [] });
+    assert.equal(M.windowBrief(before, ui({ page: 'report', repTime: 'day' }), new Date('2026-10-02T06:00:00-04:00'))[0].sub, 'In the 24 hours before: 1 item, none asking for action.');
+  });
+
+  test('run summary: missed slots count only after their hour and from the first run on', () => {
+    const x = M.prepare({ items: [] }, { runs: [
+      { slot: '2026-10-01T10:00:00-04:00', status: 'silent', items: [], funnel: { unseen: 100, stage1_pass: 5 } },
+      { slot: '2026-10-02T06:00:00-04:00', status: 'failed', items: [] },
+    ] });
+    const at = new Date('2026-10-02T14:30:00-04:00');
+    const s = M.runSummary(x, +at - 7 * DAY, at);
+    assert.deepEqual([s.completed, s.failed, s.missed, s.scheduled, s.unseen], [1, 1, 3, 5, 100]);
+    assert.equal(M.barReading(s, 'last 7 days').sub, 'Of 5 scheduled runs, 3 did not run and 1 failed.');
+  });
+
+  test('archive navigator: every item by month, the selection marked', () => {
+    const lm = M.listModel(data, ui({ page: 'archive', q: 'cloud' }), NOW);
+    assert.equal(lm.brief, null);
+    assert.equal(lm.chart.columns.reduce((n, c) => n + c.items.length, 0), data.items.length);
+    assert.equal(lm.chart.columns.reduce((n, c) => n + c.shown, 0), lm.shown.length);
+    assert.ok(lm.shown.every((i) => lm.chart.on.has(i.id)));
+    assert.equal(M.listModel(empty, ui({ page: 'archive' }), NOW).chart, null, 'nothing to chart on day one');
+    assert.equal(M.listModel(data, ui({ page: 'report' }), NOW).chart, null);
+  });
+
+  test('an item in a thread knows its place in the story', () => {
+    const t = M.itemDetail(data.byId.get('RS-261002-1400-02'), data).thread;
+    assert.deepEqual([t.n, t.at, t.prev.id, t.next], [2, 2, 'RS-260921-1000-01', null]);
+    assert.deepEqual(t.months.map((m) => m.key), ['2026-09', '2026-10']);
+    assert.deepEqual(t.dots.map((d) => d.current), [false, true]);
+    assert.equal(M.itemDetail(data.byId.get('RS-260926-1800-01'), data).thread, null);
   });
 });
 
@@ -414,9 +643,10 @@ describe('item detail and email', () => {
     assert.equal(fincen.date, '');
   });
 
-  test('PRAF asks text follows the brief', () => {
-    assert.equal(M.mechOf('praf_coverage').asks,
-      'Confirm the risk assessment framework represents this risk at all. If it does not, the issue language applies.');
+  test('three mechanisms: the retired praf_coverage is gone from the site (owner decision 2026-10-21)', () => {
+    assert.deepEqual(M.MECHANISMS.map((m) => m.key), ['candidate_issue', 'kri_kpi', 'awareness_only']);
+    assert.equal(M.mechOf('praf_coverage'), undefined);
+    assert.ok(!JSON.stringify(M.MECHANISMS).match(/PRAF|risk assessment framework/i));
   });
 
   test('update_of resolves to the earlier claim', () => {
@@ -424,83 +654,114 @@ describe('item detail and email', () => {
     assert.deepEqual(d.updateOf, { id: 'RS-260921-1000-01', claim: data.byId.get('RS-260921-1000-01').claim, found: true });
   });
 
-  test('mailto body: candidate issue', () => {
+  test('email body: claim, tags, interpretation in two sentences, then the permalink', () => {
     const it = data.byId.get('RS-261002-1400-01');
-    const body = M.mailBody(it, 'https://example.org/Readiness-Signal/#RS-261002-1400-01');
-    const lines = body.split('\r\n');
-    assert.equal(lines[0], it.claim);
-    assert.deepEqual(lines.slice(2, 5), ['Mechanism: Candidate issue', 'Section: Executive Visibility', 'Domains: Resilience, Third party']);
-    assert.ok(lines.includes('Validation question:'));
-    assert.ok(lines.includes(it.validation_question));
-    assert.ok(lines.includes('If the answer is no or unknown, consider this language:'));
-    assert.ok(lines.includes(`“${it.candidate_issue_statement}”`));
-    assert.ok(lines.includes('- Example Wire: Bank apps go dark as cloud sign-in service fails https://example.com/example-wire/technology/'));
-    assert.equal(lines.at(-1), 'Permalink: https://example.org/Readiness-Signal/#RS-261002-1400-01');
-    assert.ok(!body.includes('Why awareness only'));
-    assert.ok(!/If asked/i.test(body));
+    const link = M.permalinkUrl(it.id);
+    assert.equal(link, 'https://emergingtechrisk.com/Readiness-Signal/#RS-261002-1400-01');
+    assert.deepEqual(M.mailBody(it).split('\r\n'), [
+      "A cloud identity-service failure took several banks' mobile apps offline for four hours.",
+      '',
+      'Mechanism: Candidate issue',
+      'Domains: Resilience, Third party',
+      '',
+      "Failover assumed a healthy secondary region, but the provider's shared identity service failed in both. Four hours is longer than many impact tolerances set for mobile banking.",
+      '',
+      'Full item, validation question, candidate issue statement and sources:',
+      link,
+    ]);
   });
 
-  test('mailto body: awareness only carries the rationale', () => {
+  test('email body: an awareness-only item points to its rationale', () => {
     const it = data.byId.get('RS-261002-1400-03');
-    const lines = M.mailBody(it, 'L').split('\r\n');
-    const k = lines.indexOf('Why awareness only:');
-    assert.ok(k > 0);
-    assert.equal(lines[k + 1], it.awareness_rationale);
-    assert.ok(!lines.includes('Validation question:'));
+    const lines = M.mailBody(it).split('\r\n');
+    assert.equal(lines[0], "A widely shared 'mega-leak' of bank logins is recompiled old breach data, not a new compromise.");
+    assert.equal(lines[2], 'Mechanism: Awareness only');
+    assert.equal(lines[3], 'Domains: Data, Fraud, Cyber');
+    assert.equal(lines.at(-2), 'Full item, awareness rationale and sources:');
+    assert.equal(lines.at(-1), M.permalinkUrl(it.id));
   });
 
-  test('mailto href is strictly encoded and accepted by safeHref', () => {
-    const it = M.prepare({ items: [item({ claim: "Attackers' (new) kit! *now* sells sessions for banks" })] }, { runs: [] }).items[0];
-    const href = M.mailtoHref(it, 'https://x/#a');
-    assert.ok(href.startsWith('mailto:?subject=Readiness%20Signal%3A%20Attackers%27%20%28new%29'));
+  test('email body leaves the question, issue language, rationale and sources to the permalink', () => {
+    for (const it of data.items) {
+      const body = M.mailBody(it);
+      for (const field of [it.validation_question, it.candidate_issue_statement, it.awareness_rationale]) {
+        if (field) assert.ok(!body.includes(M.plainText(field)), it.id);
+      }
+      for (const s of it.sources) if (s.url) assert.ok(!body.includes(s.url), it.id);
+    }
+  });
+
+  test('every email ends with the absolute permalink on the live site', () => {
+    for (const it of data.items) {
+      const body = decodeURIComponent(M.mailtoHref(it).split('&body=')[1]);
+      const last = body.split('\r\n').at(-1);
+      assert.equal(last, `https://emergingtechrisk.com/Readiness-Signal/#${it.id}`);
+      assert.equal(new URL(last).hash, `#${it.id}`);
+    }
+  });
+
+  test('sentences: abbreviations, initials and decimals do not end a sentence', () => {
+    assert.deepEqual(M.sentences('One. Two! Three? Four'), ['One.', 'Two!', 'Three?', 'Four']);
+    assert.deepEqual(M.sentences('The U.S. Treasury and the U.K. FCA spoke, e.g. on Jan. 5. A second one.'),
+      ['The U.S. Treasury and the U.K. FCA spoke, e.g. on Jan. 5.', 'A second one.']);
+    assert.deepEqual(M.sentences('Rates rose 2.5 percent. "Quoted." (Aside.) Last'), ['Rates rose 2.5 percent.', '"Quoted."', '(Aside.)', 'Last']);
+    assert.deepEqual(M.sentences('J. Smith of No. 10 spoke. Then left.'), ['J. Smith of No. 10 spoke.', 'Then left.']);
+  });
+
+  test('interpretation: read-across in domain order, cut to two sentences', () => {
+    const one = (interpretation) => M.prepare({ items: [item({ interpretation })] }, { runs: [] }).items[0];
+    assert.equal(M.mailInterpretation(one([
+      { domain: 'cyber', text: 'First sentence here. Second sentence here.' },
+      { domain: 'data', text: 'Third sentence, from another domain.' },
+    ])), 'First sentence here. Second sentence here.');
+    assert.equal(M.mailInterpretation(one([
+      { domain: 'cyber', text: 'One sentence without a stop' },
+      { domain: 'data', text: 'Then another — with a dash. And a third.' },
+    ])), 'One sentence without a stop. Then another - with a dash.');
+  });
+
+  test('typographic punctuation goes out as plain ASCII', () => {
+    assert.equal(M.plainText('“Quoted” — it’s 2–3… ok'), '"Quoted" - it\'s 2-3... ok');
+  });
+
+  test('mailto link: %20 spaces, %0D%0A line breaks, strict encoding, accepted by safeHref', () => {
+    const it = M.prepare({ items: [item({ claim: "Attackers' (new) kit! *now* sells sessions + tokens for banks" })] }, { runs: [] }).items[0];
+    const href = M.mailtoHref(it);
+    assert.ok(href.startsWith('mailto:?subject=Readiness%20Signal%3A%20Attackers%27%20%28new%29%20kit%21%20%2Anow%2A%20sells%20sessions%20%2B%20tokens'));
+    assert.ok(!href.includes('+'), 'spaces are %20 and a literal plus is %2B');
+    assert.ok(href.includes('%0D%0A'));
+    assert.ok(href.split('%0A').slice(0, -1).every((part) => part.endsWith('%0D')), 'every line break is CRLF');
     assert.equal(M.safeHref(href), href);
-    assert.ok(decodeURIComponent(href.split('&body=')[1]).startsWith("Attackers' (new) kit!"));
+    const [, subject, body] = /^mailto:\?subject=([^&]*)&body=([^&]*)$/.exec(href);
+    assert.equal(decodeURIComponent(subject), "Readiness Signal: Attackers' (new) kit! *now* sells sessions + tokens for banks");
+    assert.equal(decodeURIComponent(body), M.mailBody(it));
   });
 
-  test('mailto href stays inside the length budget for an item at the SPEC maxima', () => {
-    // Word counts at the SPEC limits (claim 22, question 40, issue 70), 7-character words,
-    // four sources with 200-character headlines and ~90-character URLs.
+  test('mailto stays under 1,800 characters: the interpretation is dropped first, never the link', () => {
+    // SPEC maxima: a 22-word claim, all seven domains, each read-across one 60-word sentence.
     const words = (n, w) => Array.from({ length: n }, (_, k) => `${w}${k % 10}`).join(' ');
-    const longUrl = (k) => `https://www.example-publication-${k}.com/technology/2026/10/02/${'a'.repeat(40)}-story-${k}`;
     const big = M.prepare({ items: [item({
-      claim: words(22, 'signal'),
-      validation_question: `${words(39, 'govern')} ok?`,
-      candidate_issue_statement: `Where ${words(34, 'monitr')}, ${words(35, 'effect')}.`,
-      sources: [1, 2, 3, 4].map((k) => ({ publication: `Publication number ${k}`, url: longUrl(k), headline: 'H'.repeat(200) })),
+      claim: words(22, 'Signalling'),
+      domains: M.DOMAINS.map((d) => d.key),
+      interpretation: M.DOMAINS.map((d) => ({ domain: d.key, text: `${words(59, 'consequential')} end.` })),
     })] }, { runs: [] }).items[0];
-    const link = 'https://emergingtechrisk.com/Readiness-Signal/#RS-261001-1800-09';
-    assert.ok(encodeURIComponent(M.mailBody(big, link)).length > M.MAILTO_BUDGET, 'the untrimmed body is over budget');
-    const href = M.mailtoHref(big, link);
-    assert.ok(href.length <= M.MAILTO_BUDGET, `mailto is ${href.length} chars`);
+    const href = M.mailtoHref(big);
+    assert.ok(href.length < M.MAILTO_LIMIT, `mailto is ${href.length} chars`);
     assert.equal(M.safeHref(href), href);
     const body = decodeURIComponent(href.split('&body=')[1]);
+    assert.ok(!body.includes('consequential'), 'interpretation dropped');
     assert.ok(body.startsWith(big.claim));
-    assert.ok(body.includes(big.validation_question));
-    assert.ok(body.includes(`“${big.candidate_issue_statement}”`));
-    assert.ok(body.endsWith(`Permalink: ${link}`));
-    assert.ok(!body.includes('H'.repeat(200)), 'headlines go first');
-  });
-
-  test('mailto trims sources in order: headlines, then later sources, then the list', () => {
+    assert.ok(body.includes('Domains: Cyber, Fraud, AI, Data, Resilience, Third party, Risk quantification'));
+    assert.ok(body.endsWith(`\r\n${M.permalinkUrl(big.id)}`));
+    // An ordinary item keeps its interpretation, and every archive item is under the limit.
     const it = data.byId.get('RS-261002-1400-01');
-    const L = 'https://x/#RS-261002-1400-01';
-    assert.ok(M.mailBody(it, L, 0).includes('- Example Wire: Bank apps go dark'));
-    const one = M.mailBody(it, L, 1).split('\r\n');
-    assert.ok(one.includes('- Example Wire https://example.com/example-wire/technology/'));
-    const two = M.mailBody(it, L, 2).split('\r\n');
-    assert.ok(two.includes('- Example Wire https://example.com/example-wire/technology/'));
-    assert.ok(two.includes('- 2 more sources at the permalink'));
-    const three = M.mailBody(it, L, 3).split('\r\n');
-    assert.ok(three.includes('Sources: 3, listed at the permalink.'));
-    assert.equal(three.at(-1), `Permalink: ${L}`);
-    // a normal item keeps the full body
-    assert.equal(decodeURIComponent(M.mailtoHref(it, L).split('&body=')[1]), M.mailBody(it, L));
+    assert.equal(decodeURIComponent(M.mailtoHref(it).split('&body=')[1]), M.mailBody(it));
+    for (const x of data.items) assert.ok(M.mailtoHref(x).length < M.MAILTO_LIMIT, x.id);
   });
 
   test('source without headline falls back to the publication', () => {
     const it = M.prepare({ items: [item({ sources: [{ publication: 'FinCEN', url: 'https://www.fincen.gov/' }] })] }, { runs: [] }).items[0];
     assert.equal(M.itemDetail(it, empty).sources[0].title, 'FinCEN');
-    assert.ok(M.mailBody(it, 'L').split('\r\n').includes('- FinCEN https://www.fincen.gov/'));
   });
 });
 
@@ -528,14 +789,16 @@ describe('URL safety', () => {
 describe('empty archive and empty runs (day one)', () => {
   test('dashboard', () => {
     const d = M.dashboard(empty, NOW);
-    assert.equal(d.asOf, '');
-    assert.equal(d.latest, null);
-    assert.deepEqual(d.exec, []);
-    assert.deepEqual(d.board.map((b) => b.n), [0, 0, 0, 0]);
-    assert.deepEqual(d.secRows.map((r) => r.last), Array(3).fill('Quiet this week · Last published never'));
-    assert.deepEqual(d.domRows.map((r) => [r.n, r.act]), Array(7).fill(['—', '—']));
+    assert.equal(M.lastChecked(empty), null);
+    assert.equal(d.scope, '');
+    assert.deepEqual(d.latest, []);
+    assert.deepEqual(d.threads, []);
+    assert.deepEqual([d.asksTotal, d.regulatoryTotal, d.additionsMax], [0, 0, 0]);
+    assert.deepEqual(d.months.map((m) => m.key), ['2026-10']);
+    assert.equal(d.bar.any, false);
+    assert.ok(d.bar.grid.every((g) => g.slots.every((s) => s.state === 'off' || s.state === 'later')), 'nothing counts as missed before runs begin');
     assert.match(d.archLine, /^Nothing published yet\./);
-    assert.equal(M.mastheadLatest(empty), 'None yet');
+    assert.deepEqual(M.mastheadStatus(empty, NOW), { updated: null, updatedFull: null, next: '18:00' });
   });
 
   test('report and archive', () => {
@@ -631,17 +894,6 @@ describe('review hardening', () => {
     // backfilled items never move the clock
     const bf = M.prepare({ items: [item({ id: 'RS-271001-1800-01', timestamp: '2027-10-01T18:00:00-04:00', backfilled: true })] }, { runs: [] });
     assert.equal(+M.effectiveNow(bf, NOW), +NOW);
-  });
-
-  test('dashboard: week link and Executive Visibility empty copy depend on what ran', () => {
-    assert.equal(M.dashboard(data, NOW).weekLink, `All ${M.plural(M.dashboard(data, NOW).weekCount, 'item')} in the report`);
-    assert.equal(M.dashboard(empty, NOW).weekLink, 'Open the report');
-    assert.match(M.dashboard(empty, NOW).execNone, /^Nothing published this week\./);
-    const silent = M.prepare({ items: [] }, { runs: [{ slot: '2026-10-01T06:00:00-04:00', status: 'silent', items: [] }] });
-    assert.equal(M.dashboard(silent, NOW).execNone, 'Nothing cleared the Executive Visibility test this week.');
-    const failed = M.prepare({ items: [] }, { runs: [{ slot: '2026-10-01T06:00:00-04:00', status: 'failed', items: [] }] });
-    assert.match(M.dashboard(failed, NOW).execNone, /^Nothing published this week\./);
-    assert.equal(M.dashboard(data, NOW).domRows[0].name, `Cyber: ${M.plural(data.items.filter((i) => i.ts >= +NOW - 7 * DAY && i.domains.includes('cyber')).length, 'item')}, ${data.items.filter((i) => i.ts >= +NOW - 7 * DAY && i.domains.includes('cyber') && i.mechanism !== 'awareness_only').length} ask action`);
   });
 
   test('list controls: nothing to expand or export in an empty selection', () => {

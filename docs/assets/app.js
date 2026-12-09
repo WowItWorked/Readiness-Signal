@@ -4,15 +4,21 @@
 
 import * as M from './model.js';
 import { renderApp, PAGE_TITLES } from './view.js';
+import * as T from './tracker.js';
 
 const root = document.getElementById('app');
 const live = document.getElementById('live');
 
 let data = null;
+let dropped = null; // the Dropped page's log, loaded the first time the page opens
+let droppedState = 'idle';
+let watch = null; // the Regulatory Watch log, loaded the first time the page opens
+let watchState = 'idle';
+let trk = null; // the Tracker demo, seeded once the archive has loaded (memory only)
 let loadError = null;
 let loading = true;
 let ui = M.defaultUi(new Date());
-let pendingScroll = null; // item id to bring into view after the next render
+let pendingScroll = null; // { id, land }: item to bring into view after the next render
 let pendingFocus = null; // selector to focus after the next render
 let copyTimer = 0;
 let lastRoute = null;
@@ -30,6 +36,12 @@ function morphNode(a, b) {
   }
   for (const { name } of Array.from(a.attributes)) if (!b.hasAttribute(name)) a.removeAttribute(name);
   for (const { name, value } of Array.from(b.attributes)) if (a.getAttribute(name) !== value) a.setAttribute(name, value);
+  if (a.nodeName === 'TEXTAREA') {
+    // Like an input: state follows typing, so a field being typed in already matches.
+    const v = b.textContent;
+    if (a.value !== v) a.value = v;
+    return;
+  }
   if (a.nodeName === 'INPUT') {
     // Typing updates state first, so a field the user is typing in already matches and is
     // left alone (focus and caret survive). A focused date field may hold a partial entry
@@ -40,6 +52,12 @@ function morphNode(a, b) {
     return;
   }
   morphChildren(a, b);
+  if (a.nodeName === 'SELECT') {
+    // The selected attribute sets only the default; set the live value to match the render.
+    const o = b.querySelector('option[selected]') || b.querySelector('option');
+    const v = o ? o.getAttribute('value') ?? o.textContent : '';
+    if (a.value !== v) a.value = v;
+  }
 }
 
 function morphChildren(from, to) {
@@ -71,12 +89,26 @@ function morphChildren(from, to) {
 /** Render clock: the viewer's, or the pipeline's latest write if the viewer's runs behind. */
 const clock = () => M.effectiveNow(data, new Date());
 
-/** Permalink base: this page without any query string (no utm_/fbclid passed on) or hash. */
-const permalinkBase = () => location.href.split(/[?#]/)[0];
+let rendering = false;
+let renderAgain = false;
 
 function render() {
+  // Moving a focused field during the morph can fire its change event, whose handler renders:
+  // never morph inside a morph; render once more when this one ends instead.
+  if (rendering) { renderAgain = true; return; }
+  rendering = true;
+  try { renderOnce(); } finally { rendering = false; }
+  if (renderAgain) { renderAgain = false; render(); }
+}
+
+function renderOnce() {
+  hideTip();
+  if (ui.page === 'dropped' && droppedState === 'idle') loadDropped();
+  if (ui.page === 'watch' && watchState === 'idle') loadWatch();
+  // Items show the demo's dispositions too (SPEC §7.6), so the demo is seeded once data arrives.
+  if (data && !trk) trk = T.initTracker(data, M.todayEt(clock()));
   const html = renderApp({
-    ui, data, now: clock(), base: permalinkBase(), error: loadError, loading,
+    ui, data, now: clock(), error: loadError, loading, dropped, droppedState, watch, watchState, trk,
   }).replace(/>\s+</g, '><');
   const t = document.createElement('template');
   t.innerHTML = html;
@@ -89,6 +121,7 @@ function render() {
   root.style.setProperty('--fbar-h', `${bar ? Math.ceil(bar.getBoundingClientRect().height) : 0}px`);
 
   if (ui.pop) fitPopover();
+  countUp();
 
   if (pendingFocus) {
     const sels = [].concat(pendingFocus);
@@ -97,10 +130,36 @@ function render() {
     if (el) el.focus();
   }
   if (pendingScroll && !loading) {
-    const id = pendingScroll;
+    const { id, land } = pendingScroll;
     pendingScroll = null;
-    setTimeout(() => scrollToItem(id), 0);
+    setTimeout(() => (land ? landOn(id) : scrollToItem(id)), 0);
   }
+}
+
+/**
+ * The hero's figures count up once per page load (owner request 2026-11-24). The final value is
+ * in the markup, so a reader with reduced motion, a print or a later render always sees it.
+ */
+let counted = false;
+function countUp() {
+  if (counted) return;
+  const els = Array.from(root.querySelectorAll('.hero-n[data-count]'));
+  if (!els.length) return;
+  counted = true;
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || document.hidden) return;
+  const targets = els.map((el) => [el, Number(el.dataset.count), el.textContent]);
+  const t0 = performance.now();
+  const step = (t) => {
+    const k = Math.min(1, (t - t0) / 1400);
+    const e = 1 - (1 - k) ** 3;
+    for (const [el, n, final] of targets) {
+      if (!el.isConnected) continue;
+      el.textContent = k < 1 ? Math.round(n * e).toLocaleString('en-US') : final;
+    }
+    if (k < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
 }
 
 /**
@@ -124,19 +183,92 @@ function fitPopover() {
   if (below > 0 && room > 0) window.scrollBy(0, Math.min(below, room));
 }
 
-function scrollToItem(id) {
+function scrollToItem(id, instant = false, focus = true) {
   const el = document.getElementById(id);
   if (!el) return;
   const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  el.scrollIntoView({ block: 'start', behavior: reduce || document.hidden ? 'auto' : 'smooth' });
+  el.scrollIntoView({ block: 'start', behavior: instant || reduce || document.hidden ? 'auto' : 'smooth' });
+  if (!focus) return;
   const row = el.querySelector('.row');
   if (row) row.focus({ preventScroll: true });
+}
+
+const READER_INPUT = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+
+/**
+ * A permalink opened from outside the page: jump straight to the item (no smooth scroll across
+ * the whole archive), then hold it in view while the page settles. Web fonts that arrive late,
+ * or anything else that shifts the layout, can move the item after the jump, and not every
+ * browser keeps the scroll anchored. The hold repeats the jump when the fonts are ready, when
+ * the page has loaded and when a background tab is first shown; it ends as soon as the reader
+ * scrolls (wheel, touch, keys or the scrollbar), clicks or taps, and three seconds after the
+ * page is visible.
+ */
+function landOn(id) {
+  let holding = true;
+  let at = null; // where the last jump left the page, to tell the reader's own scrolling apart
+  const jump = (focus) => { scrollToItem(id, true, focus); at = window.scrollY; };
+  const hold = () => { if (holding) jump(false); };
+  const moved = () => { if (at !== null && Math.abs(window.scrollY - at) > 2) end(); };
+  const settle = () => setTimeout(() => { hold(); end(); }, 3000);
+  const shown = () => {
+    if (document.hidden) return;
+    document.removeEventListener('visibilitychange', shown);
+    hold();
+    settle();
+  };
+  function end() {
+    holding = false;
+    for (const t of READER_INPUT) window.removeEventListener(t, end, true);
+    window.removeEventListener('scroll', moved);
+    document.removeEventListener('visibilitychange', shown);
+  }
+  for (const t of READER_INPUT) window.addEventListener(t, end, { capture: true, passive: true });
+  window.addEventListener('scroll', moved, { passive: true });
+  jump(true);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(hold, () => {});
+  if (document.readyState !== 'complete') window.addEventListener('load', hold, { once: true });
+  if (document.hidden) document.addEventListener('visibilitychange', shown);
+  else settle();
 }
 
 function set(patch) {
   ui = { ...ui, ...patch };
   render();
 }
+
+// ---------------------------------------------------------------------------------------
+// Chart tooltips: one floating label for any mark carrying data-tip, on pointer hover and on
+// keyboard focus. The text goes in with textContent (data is untrusted) and the box is placed
+// through CSSOM, which the page's style-src policy allows (style attributes in markup are not).
+
+let tip = null;
+
+function showTip(el) {
+  if (!tip) {
+    tip = document.createElement('div');
+    tip.className = 'tip';
+    tip.setAttribute('role', 'tooltip');
+    document.body.appendChild(tip);
+  }
+  tip.textContent = el.getAttribute('data-tip');
+  tip.hidden = false;
+  const r = el.getBoundingClientRect();
+  const vw = document.documentElement.clientWidth;
+  const x = Math.max(8, Math.min(r.left + r.width / 2 - tip.offsetWidth / 2, vw - tip.offsetWidth - 8));
+  const y = r.top - tip.offsetHeight - 8 < 8 ? r.bottom + 8 : r.top - tip.offsetHeight - 8;
+  tip.style.left = `${Math.round(x + window.scrollX)}px`;
+  tip.style.top = `${Math.round(y + window.scrollY)}px`;
+}
+
+function hideTip() {
+  if (tip) tip.hidden = true;
+}
+
+const tipFor = (e) => {
+  const el = e.target && e.target.closest ? e.target.closest('[data-tip]') : null;
+  return el && root.contains(el) ? el : null;
+};
 
 // ---------------------------------------------------------------------------------------
 // Navigation
@@ -160,14 +292,8 @@ function go(page, preset, value) {
   else if (preset === 'exec') Object.assign(patch, { repTime: 'week' }, clear, { secs: ['executive_visibility'] });
   else if (preset === 'section' && M.SECTION_BY_KEY.has(value)) Object.assign(patch, { repTime: 'week' }, clear, { secs: [value] });
   else if (preset === 'domain' && M.DOMAIN_BY_KEY.has(value)) Object.assign(patch, { repTime: 'week' }, clear, { doms: [value] });
-  else if (preset === 'latest' && data) {
-    const le = M.latestEdition(data);
-    if (le) {
-      const win = M.revealWindow(+clock() - le.ts);
-      Object.assign(patch, win, clear);
-      if (win.page === 'archive') Object.assign(patch, { archTime: `m-${M.monthKey(le.date)}`, q: '' });
-    }
-  }
+  // In the archive a section or domain opens across all time, with no search narrowing it.
+  if (page === 'archive' && (preset === 'section' || preset === 'domain')) Object.assign(patch, { archTime: 'all', q: '' });
   const changed = patch.page !== ui.page;
   setHash(patch.page);
   set(patch);
@@ -180,13 +306,26 @@ function announcePage() {
   announce(PAGE_TITLES[ui.page] || PAGE_TITLES.dashboard);
 }
 
-function reveal(id, push) {
+/** Item `id` is on the page and expanded. */
+function isShown(id) {
+  const el = document.getElementById(id);
+  return !!el && el.classList.contains('open');
+}
+
+/**
+ * Show item `id` expanded and bring it into view: in the smallest window that holds it, with
+ * only the filters that would hide it cleared (M.revealPatch). If that view still does not show
+ * it, the all-time archive with every filter and the search cleared, for this page load only.
+ * `land`: a permalink opened from outside the page (see landOn).
+ */
+function reveal(id, push, land = false) {
   if (!data) return;
   const patch = M.revealPatch(data, id, ui, clock());
   if (!patch) return;
   if (push) setHash(id);
-  pendingScroll = id;
+  pendingScroll = { id, land };
   set(patch);
+  if (!isShown(id)) set(M.revealAllPatch(id, ui));
 }
 
 function readHash() {
@@ -287,7 +426,7 @@ function copyFor(id, kind) {
   if (!it) return;
   if (kind === 'q') copyText(`${id}:q`, it.validation_question);
   else if (kind === 'i') copyText(`${id}:i`, it.candidate_issue_statement);
-  else if (kind === 'l') copyText(`${id}:l`, `${permalinkBase()}#${id}`);
+  else if (kind === 'l') copyText(`${id}:l`, M.permalinkUrl(id));
 }
 
 function printAs(mode) {
@@ -357,7 +496,15 @@ root.addEventListener('click', (e) => {
     case 'toggleall': toggleAll(); break;
     case 'print': printAs(d.mode); break;
     case 'copy': copyFor(d.id, d.kind); break;
-    default: break;
+    case 'dsec': set({ dropSec: d.v, dropMonth: null }); break;
+    case 'dmonth': set({ dropMonth: d.v }); break;
+    case 'wjur': set({ watchJur: d.v }); break;
+    case 'wmonth': set({ watchMonth: d.v }); break;
+    case 'wtopic': set({ watchTopic: d.v }); break;
+    case 'wact': set({ watchAct: d.v }); break;
+    default:
+      if (d.act.startsWith('trk-') && trk && el.tagName === 'BUTTON') trackerAct(d, undefined, el, 'click');
+      break;
   }
 });
 
@@ -388,9 +535,32 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+/** Apply a tracker action; keep focus on the control that was used, or its replacement. */
+function trackerAct(d, value, el, type) {
+  const before = trk;
+  trk = T.trackerAct(trk, d, value, data, { type, at: M.fmtFull(clock()) });
+  if (trk === before) return;
+  if (d.act === 'trk-goto') { go('tracker'); pendingFocus = ['.trk-back']; render(); return; }
+  if (type === 'click' && (d.act === 'trk-open' || d.act === 'trk-back' || d.act === 'trk-owner')) {
+    const focusFor = { 'trk-open': ['.trk-back'], 'trk-back': ['.trk-note'], 'trk-owner': [`.trk-intro [data-act="trk-owner"][data-v="${trk.owner}"]`] };
+    pendingFocus = focusFor[d.act];
+    window.scrollTo(0, Math.min(window.scrollY, (root.querySelector('.trk-intro') || root).offsetTop));
+  } else if (el && el.tagName === 'BUTTON' && !document.body.contains(el)) {
+    pendingFocus = ['.trk-addrow .trk-input', '.trk-filters .trk-input'];
+  }
+  render();
+}
+
 const onField = (e) => {
   const el = e.target;
   const act = el.dataset && el.dataset.act;
+  if (act && act.startsWith('trk-') && trk) {
+    // Text follows every keystroke and is logged once on change; a date applies on change, once
+    // it is a whole date (or cleared); a select applies on change.
+    if (e.type === 'input' && (el.type === 'date' || el.tagName === 'SELECT')) return;
+    trackerAct(el.dataset, el.value, el, e.type);
+    return;
+  }
   if (act === 'q') { if (el.value !== ui.q) set({ q: el.value }); } else if (act === 'from' || act === 'to') setDate(act, el.value);
 };
 root.addEventListener('input', onField);
@@ -400,6 +570,19 @@ root.addEventListener('change', onField);
 root.addEventListener('focusout', (e) => {
   if (e.target && e.target.type === 'date') setTimeout(render, 0);
 });
+
+root.addEventListener('pointerover', (e) => {
+  const el = tipFor(e);
+  if (el) showTip(el);
+  else hideTip();
+});
+root.addEventListener('pointerleave', hideTip);
+root.addEventListener('focusin', (e) => {
+  const el = tipFor(e);
+  if (el) showTip(el);
+});
+root.addEventListener('focusout', hideTip);
+window.addEventListener('scroll', hideTip, { passive: true });
 
 window.addEventListener('hashchange', readHash);
 window.addEventListener('popstate', readHash);
@@ -418,6 +601,30 @@ async function fetchJson(url) {
   const res = await fetch(url, { cache: 'no-cache' });
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   return res.json();
+}
+
+async function loadDropped() {
+  droppedState = 'loading';
+  try {
+    dropped = M.prepareDropped(await fetchJson('data/dropped.json'));
+    droppedState = 'ready';
+  } catch (err) {
+    droppedState = 'error';
+    console.error('Readiness Signal: dropped-story log failed to load.', err);
+  }
+  render();
+}
+
+async function loadWatch() {
+  watchState = 'loading';
+  try {
+    watch = M.prepareWatch(await fetchJson('data/watch.json'));
+    watchState = 'ready';
+  } catch (err) {
+    watchState = 'error';
+    console.error('Readiness Signal: Regulatory Watch log failed to load.', err);
+  }
+  render();
 }
 
 async function boot() {
@@ -440,16 +647,13 @@ async function boot() {
     const d = M.defaultUi(clock());
     ui = { ...ui, from: d.from, to: d.to };
   }
-  if (first.id) {
-    if (data && data.byId.has(first.id)) {
-      pendingScroll = first.id;
-      ui = { ...ui, ...M.revealPatch(data, first.id, ui, clock()) };
-    } else {
-      ui.page = 'dashboard';
-    }
-  }
+  // A permalink lands on its item whatever the default view would show (reveal falls back to
+  // the unfiltered all-time archive if it has to); an unknown id opens the dashboard.
+  const landing = first.id && data && data.byId.has(first.id) ? first.id : null;
+  if (first.id && !landing) ui.page = 'dashboard';
   try {
-    render();
+    if (landing) reveal(landing, false, true);
+    else render();
   } catch (err) {
     // Never leave the loading line (or a blank main) behind: fall back to the plain message.
     console.error('Readiness Signal: render failed.', err);
