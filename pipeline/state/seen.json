@@ -5466,6 +5466,90 @@
       "run_id": "2026-12-09-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.euronews.com/2026/12/09/uk-unveils-cyber-defence-plan-amid-ai-and-iranian-hacking-threats": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bankingdive.com/news/truist-bank-cuts-ceo-lyons-strategic-review-afco/876785": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://therecord.media/china-anthropic-mythos-kimi": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://fortune.com/2026/12/09/deepfakes-coming-for-europe-corporate-reputations-few-companies-are-ready": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "published",
+      "item_id": "RS-261209-1000-01"
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64160": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64159": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64158": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://spvm.qc.ca/en/Communiques/Details/16278": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.nist.gov/blogs/cybersecurity-insights/nists-international-cybersecurity-and-privacy-engagement-update-looking": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162": {
+      "first_seen": "2026-12-09T10:05:46-05:00",
+      "run_id": "2026-12-09-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

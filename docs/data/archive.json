@@ -3208,6 +3208,47 @@
       ],
       "backfilled": false,
       "update_of": null
+    },
+    {
+      "id": "RS-261209-1000-01",
+      "timestamp": "2026-12-09T10:00:00-05:00",
+      "section": "regulatory_trajectory",
+      "claim": "The Bank of England says its new Systemic Resilience Council agreed four workstreams on cyber and operational resilience.",
+      "domains": [
+        "resilience",
+        "cyber",
+        "ai"
+      ],
+      "source_class": "regulator",
+      "mechanism": "awareness_only",
+      "interpretation": [
+        {
+          "domain": "resilience",
+          "text": "The workstreams cover recovery of core banking and payment services after severe cyber disruption, and recovery of sterling rates markets including gilts, so recovery capability is a stated joint focus of authorities and industry leaders."
+        },
+        {
+          "domain": "cyber",
+          "text": "Cryptographic agility ahead of post-quantum cryptography is a named workstream, placing the ability to replace cryptographic algorithms on the agenda of senior public and private sector leaders alongside severe-disruption recovery."
+        },
+        {
+          "domain": "ai",
+          "text": "The statement frames frontier AI models as carrying both risks and opportunities for cyber defence, so AI capability enters resilience planning as a driver of cyber risk and as a defensive tool."
+        }
+      ],
+      "validation_question": null,
+      "candidate_issue_statement": null,
+      "awareness_rationale": "The statement reports a first meeting, four agreed workstreams and a next meeting in summer 2027. No expectation, definition or timetable for firms has been published, so nothing can be tested against it (AW1), and the work is a joint public and private programme at system level (AW3). This changes if the workstreams produce proposals, guidance or expectations.",
+      "sources": [
+        {
+          "publication": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+          "headline": "First meeting of the Systemic Resilience Council",
+          "published": "2026-12-09",
+          "source_class": "regulator"
+        }
+      ],
+      "backfilled": false,
+      "update_of": null
     }
   ]
 }

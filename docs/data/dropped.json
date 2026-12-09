@@ -125,6 +125,45 @@
   },
   "items": [
     {
+      "id": "c-0a78c50303",
+      "date": "2026-12-09",
+      "section": "capability_shift",
+      "code": "CS_SPECULATIVE",
+      "reason": "C2 government lab evaluation on simulated networks: not observed in the wild, not peer-reviewed or vendor-confirmed against deployed products [alt EV:E2]",
+      "publication": "The Record",
+      "headline": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+      "url": "https://therecord.media/china-anthropic-mythos-kimi",
+      "judged": "live",
+      "run": "2026-12-09-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-35928fd68b",
+      "date": "2026-12-09",
+      "section": "regulatory_trajectory",
+      "code": "RT_SPEAKER_INELIGIBLE",
+      "reason": "R2 UK government cyber strategy: not an eligible issuer type; substance not established beyond headline and lead",
+      "publication": "Euronews",
+      "headline": "UK unveils cyber defence plan amid AI and Iranian hacking threats",
+      "url": "https://www.euronews.com/2026/12/09/uk-unveils-cyber-defence-plan-amid-ai-and-iranian-hacking-threats",
+      "judged": "live",
+      "run": "2026-12-09-1000"
+    },
+    {
+      "id": "c-5ce71165df",
+      "date": "2026-12-09",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 vulnerability exploited within hours of disclosure; no listed exception shown (patch status at exploitation not established) [alt EV:E2]",
+      "publication": "Rapid7",
+      "headline": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework",
+      "url": "https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-09-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-84f11d4a2f",
       "date": "2026-12-09",
       "section": "capability_shift",
@@ -161,6 +200,30 @@
       "judged": "live",
       "run": "2026-12-09-0600",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-bff3ae1273",
+      "date": "2026-12-09",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "India: R3 board meeting release mentions measures being explored on digital payment fraud only in passing, no specific signal",
+      "publication": "Reserve Bank of India (RBI)",
+      "headline": "Second Meeting of Payments Regulatory Board",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162",
+      "judged": "live",
+      "run": "2026-12-09-1000"
+    },
+    {
+      "id": "c-cf66541f06",
+      "date": "2026-12-09",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b 5.3m people but confirmation by the affected organisation or an authority not shown in lead; page blocked, headline and lead only",
+      "publication": "SecurityWeek",
+      "headline": "Australia Post Data Breach Impacts 5.3 Million People",
+      "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+      "judged": "live",
+      "run": "2026-12-09-1000"
     },
     {
       "id": "c-dbb53dc85f",
