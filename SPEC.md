@@ -241,7 +241,8 @@ Source class labels: News, Regulator, Standards body, Industry/trade, Vendor/thr
 - Data load failure: a plain message in the main column; never a blank page.
 - Footer (replaces "Illustrative content…"): "Public sources only: headlines and leads are referenced, never
   republished. Nothing here describes any institution's control position; validation questions and issue
-  language are generic starting points."
+  language are generic starting points." Below it, links to the site-wide Terms and Privacy pages, relative to
+  the sub-path (`../terms.html`, `../privacy.html`), with tap targets of at least 44px; print shows their addresses.
 - No storage APIs. Print styles for export. Keyboard: item rows toggle on Enter/Space; popovers close on
   Escape and outside click; visible focus.
 - Section entry tests (report headers): 1 "Could a director or executive credibly ask 'what are we doing about

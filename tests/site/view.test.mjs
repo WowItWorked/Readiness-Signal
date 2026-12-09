@@ -147,6 +147,12 @@ describe('brief overrides of the design', () => {
     assert.ok(!/Illustrative content/i.test(html));
   });
 
+  test('footer links to the site-wide Terms and Privacy pages with relative URLs', () => {
+    assert.ok(html.includes('<a href="../terms.html" data-print="emergingtechrisk.com/terms.html">Terms</a>'));
+    assert.ok(html.includes('<a href="../privacy.html" data-print="emergingtechrisk.com/privacy.html">Privacy</a>'));
+    assert.ok(!/href="\/(terms|privacy)\.html"/.test(html), 'no root-absolute legal links');
+  });
+
   test('About copy follows the institution-neutral rewrite', () => {
     const t = text(render({ page: 'about' }, null));
     assert.ok(t.includes('Readiness Signal is a triage digest for technology risk professionals. It reads widely so you don’t have to, and publishes only what changes what you should check, measure, cover, or be ready to answer.'));

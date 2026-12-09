@@ -62,7 +62,10 @@ function masthead(st) {
 
 const FOOTER = 'Public sources only: headlines and leads are referenced, never republished. Nothing here describes any institution’s control position; validation questions and issue language are generic starting points.';
 
-const footer = () => `<footer class="foot" data-k="foot">${FOOTER}</footer>`;
+// The site-wide Terms and Privacy pages sit one level up, at the domain root.
+const LEGAL = '<nav class="foot-legal" aria-label="Site policies"><a href="../terms.html" data-print="emergingtechrisk.com/terms.html">Terms</a><a href="../privacy.html" data-print="emergingtechrisk.com/privacy.html">Privacy</a></nav>';
+
+const footer = () => `<footer class="foot" data-k="foot">${FOOTER}${LEGAL}</footer>`;
 
 // ---------------------------------------------------------------------------------------
 // Messages (loading, load failure)
