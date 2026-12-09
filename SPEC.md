@@ -37,7 +37,7 @@ when nothing clears. Items are append-only; editions never overwrite.
   `https://emergingtechrisk.com/Readiness-Signal/`. **All URLs in the site are relative**
   (`data/archive.json`, `assets/app.js`) so it works under any base path. No CNAME file in
   this repo. `docs/.nojekyll` present.
-- No build step. Plain ES modules, no framework, no runtime CDN scripts. Google Fonts only
+- No build step. Plain ES modules, no framework, no runtime CDN scripts. Google Fonts families only, self-hosted in `docs/assets/fonts/`
   (IBM Plex Sans 400/500/600; Source Serif 4 opsz 8..60, 400/500/600, italic 400).
 
 ## 3. Data model
