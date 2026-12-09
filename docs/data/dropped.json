@@ -332,6 +332,20 @@
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
+      "id": "c-e64401f043",
+      "date": "2026-12-09",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: exploited IIS flaw, patch released 8 Dec before exploitation; no exception (not bank-common category; key theft not shown to survive prescribed remediation); C1-C5 not assessed [alt EV:E2]",
+      "publication": "Palo Alto Networks Unit 42",
+      "headline": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+      "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+      "more_sources": 2,
+      "judged": "live",
+      "run": "2026-12-09-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-fc3ae7b1e1",
       "date": "2026-12-09",
       "section": "regulatory_trajectory",

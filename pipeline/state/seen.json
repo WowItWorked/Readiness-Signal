@@ -5622,6 +5622,24 @@
       "run_id": "2026-12-09-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748": {
+      "first_seen": "2026-12-09T18:05:59-05:00",
+      "run_id": "2026-12-09-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation": {
+      "first_seen": "2026-12-09T18:05:59-05:00",
+      "run_id": "2026-12-09-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys": {
+      "first_seen": "2026-12-09T18:05:59-05:00",
+      "run_id": "2026-12-09-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
