@@ -3249,6 +3249,57 @@
       ],
       "backfilled": false,
       "update_of": null
+    },
+    {
+      "id": "RS-261210-1800-01",
+      "timestamp": "2026-12-10T18:00:00-05:00",
+      "section": "capability_shift",
+      "claim": "CISA lists an exploited PAN-OS flaw, 15 days after the vendor confirmed another.",
+      "domains": [
+        "cyber"
+      ],
+      "source_class": "vendor_threat_research",
+      "mechanism": "kri_kpi",
+      "interpretation": [
+        {
+          "domain": "cyber",
+          "text": "Hotfix builds listed in the 25 November bulletin for the earlier exploited flaw fall inside this flaw’s affected range: the advisory sets later hotfix numbers as the fixed releases, and several branches list 16 December as the estimated fix date."
+        }
+      ],
+      "validation_question": "Is the count of internet-reachable firewall management or portal interfaces measured, against a threshold, and reported to the role that acts on it?",
+      "candidate_issue_statement": "If the count of internet-reachable firewall management or portal interfaces is not measured against a threshold or reported to an owner, attackers exploiting a firewall flaw can reach exposed interfaces and compromise the device without anyone seeing the exposure.",
+      "awareness_rationale": null,
+      "sources": [
+        {
+          "publication": "Palo Alto Networks",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0342",
+          "headline": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability",
+          "published": "2026-12-09",
+          "source_class": "vendor_threat_research"
+        },
+        {
+          "publication": "CISA",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-0342",
+          "published": "2026-12-10",
+          "source_class": "vendor_threat_research"
+        },
+        {
+          "publication": "Palo Alto Networks",
+          "url": "https://security.paloaltonetworks.com/PAN-SA-2026-0015",
+          "headline": "PAN-SA-2026-0015 Security Bulletin: OSS CVEs Fixed in PAN-OS",
+          "published": "2026-11-25",
+          "source_class": "vendor_threat_research"
+        },
+        {
+          "publication": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+          "headline": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+          "published": "2026-12-10",
+          "source_class": "news"
+        }
+      ],
+      "backfilled": false,
+      "update_of": null
     }
   ]
 }

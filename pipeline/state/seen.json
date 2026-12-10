@@ -5832,6 +5832,60 @@
       "run_id": "2026-12-10-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-105519": {
+      "first_seen": "2026-12-10T18:05:43-05:00",
+      "run_id": "2026-12-10-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks": {
+      "first_seen": "2026-12-10T18:05:43-05:00",
+      "run_id": "2026-12-10-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://cert.europa.eu/publications/security-advisories/2026-027": {
+      "first_seen": "2026-12-10T18:05:43-05:00",
+      "run_id": "2026-12-10-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks": {
+      "first_seen": "2026-12-10T18:05:43-05:00",
+      "run_id": "2026-12-10-1800",
+      "verdict": "published",
+      "item_id": "RS-261210-1800-01"
+    },
+    "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261210-Critical-Vulnerability-MS-Framework": {
+      "first_seen": "2026-12-10T18:05:43-05:00",
+      "run_id": "2026-12-10-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure": {
+      "first_seen": "2026-12-10T18:05:43-05:00",
+      "run_id": "2026-12-10-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://blog.github.com/security/update-on-the-may-2026-github-security-incident": {
+      "first_seen": "2026-12-10T18:05:43-05:00",
+      "run_id": "2026-12-10-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://security.paloaltonetworks.com/CVE-2026-0342": {
+      "first_seen": "2026-12-10T18:05:43-05:00",
+      "run_id": "2026-12-10-1800",
+      "verdict": "published",
+      "item_id": "RS-261210-1800-01"
+    },
+    "https://security.paloaltonetworks.com/PAN-SA-2026-0015": {
+      "first_seen": "2026-12-10T18:05:43-05:00",
+      "run_id": "2026-12-10-1800",
+      "verdict": "published",
+      "item_id": "RS-261210-1800-01"
     }
   }
 }

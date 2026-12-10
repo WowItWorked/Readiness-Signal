@@ -139,17 +139,16 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
-      "id": "c-1a348a1700",
+      "id": "c-19a5c70aed",
       "date": "2026-12-10",
-      "section": "capability_shift",
-      "code": "CS_ROUTINE_VULN",
-      "reason": "C6 fails: edge-firewall flaw added to KEV; prior listing for this product line 14 Oct (over 30 days), no pre-patch or sector signal shown [alt EV:E2]",
-      "publication": "CISA",
-      "headline": "CISA KEV adds CVE-2026-0342: Palo Alto Networks PAN-OS — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-0342",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "R3 hearing report: witnesses ineligible, members’ critique restates known positions, no stated intent to act; R4 no specific action",
+      "publication": "CyberScoop",
+      "headline": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
+      "url": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
       "judged": "live",
-      "run": "2026-12-10-1000",
-      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+      "run": "2026-12-10-1800"
     },
     {
       "id": "c-23e906d341",
@@ -174,6 +173,19 @@
       "url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
       "judged": "live",
       "run": "2026-12-10-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-2e6b2b7682",
+      "date": "2026-12-10",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 fails: 12 NetScaler flaws patched, no exploitation reported at publication; no listed exception [alt EV:E2]",
+      "publication": "CERT-EU",
+      "headline": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+      "judged": "live",
+      "run": "2026-12-10-1800",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
@@ -229,6 +241,19 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-6110fa5cac",
+      "date": "2026-12-10",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 fails: NemesIIS exploited after the 8 Dec patch, mass exploitation with a fix available; not a bank-common category [alt EV:E2]",
+      "publication": "New York State Department of Financial Services",
+      "headline": "Cybersecurity Alert – Critical Vulnerability in Microsoft’s .NET Framework, including Microsoft IIS Servers (CVE-2026-142748)",
+      "url": "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261210-Critical-Vulnerability-MS-Framework",
+      "judged": "live",
+      "run": "2026-12-10-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-6c3bd49c06",
       "date": "2026-12-10",
       "section": "executive_visibility",
@@ -240,6 +265,20 @@
       "judged": "live",
       "run": "2026-12-10-1000",
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-6c989ba357",
+      "date": "2026-12-10",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 fails: IIS zero-day, pre-patch duration unknown, mass exploitation not shown; not a bank-common category; no exception [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-105519: Microsoft Windows — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-105519",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-10-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
       "id": "c-7b9e032ce2",
