@@ -5790,6 +5790,48 @@
       "run_id": "2026-12-10-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks": {
+      "first_seen": "2026-12-10T14:05:52-05:00",
+      "run_id": "2026-12-10-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bis.org/speeches/20261210-third-party-risk-digital-age-lessons-learned-dora-and-future-challenges": {
+      "first_seen": "2026-12-10T14:05:52-05:00",
+      "run_id": "2026-12-10-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges": {
+      "first_seen": "2026-12-10T14:05:52-05:00",
+      "run_id": "2026-12-10-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching": {
+      "first_seen": "2026-12-10T14:05:52-05:00",
+      "run_id": "2026-12-10-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.foxbusiness.com/technology/nestle-confirms-cyberattack-exposed-sensitive-employee-customer-partner-data": {
+      "first_seen": "2026-12-10T14:05:52-05:00",
+      "run_id": "2026-12-10-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together": {
+      "first_seen": "2026-12-10T14:05:52-05:00",
+      "run_id": "2026-12-10-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fsb.org/2026/12/duplicate-strengthening-global-financial-resilience-the-fsb-and-g20s-shared-mission": {
+      "first_seen": "2026-12-10T14:05:52-05:00",
+      "run_id": "2026-12-10-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
