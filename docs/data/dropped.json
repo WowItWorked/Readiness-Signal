@@ -125,6 +125,44 @@
   },
   "items": [
     {
+      "id": "c-1a348a1700",
+      "date": "2026-12-10",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 fails: edge-firewall flaw added to KEV; prior listing for this product line 14 Oct (over 30 days), no pre-patch or sector signal shown [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-0342: Palo Alto Networks PAN-OS — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-0342",
+      "judged": "live",
+      "run": "2026-12-10-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-23e906d341",
+      "date": "2026-12-10",
+      "section": null,
+      "code": "GL_INSUFFICIENT_SUBSTANCE",
+      "reason": "G11 firewall market overview; lead states no specific technology-risk finding, expectation or event",
+      "publication": "ENISA",
+      "headline": "Firewall - Cybersecurity Market Analysis",
+      "url": "https://www.enisa.europa.eu/publications/firewall-cybersecurity-market-analysis",
+      "judged": "live",
+      "run": "2026-12-10-1000"
+    },
+    {
+      "id": "c-27773d659b",
+      "date": "2026-12-10",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 fails: KEV-listed web-server framework flaw; not a bank-common category, no persistence, control negation or ineffective patch shown [alt EV:E2]",
+      "publication": "Kaspersky",
+      "headline": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+      "url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
+      "judged": "live",
+      "run": "2026-12-10-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-450ca99656",
       "date": "2026-12-10",
       "section": "capability_shift",
@@ -137,6 +175,32 @@
       "judged": "live",
       "run": "2026-12-10-0600",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-523ccae46c",
+      "date": "2026-12-10",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 fails: exploited email-gateway flaw; prior listing for this product line 14 Oct (56 days), no pre-patch period or sector signal stated [alt EV:E2]",
+      "publication": "CERT-EU",
+      "headline": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-026/",
+      "judged": "live",
+      "run": "2026-12-10-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-6c3bd49c06",
+      "date": "2026-12-10",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 fails: state unemployment portals are not a financial institution, FMI, payment system or shared provider; no loss figure [alt CS:C1]",
+      "publication": "SecurityWeek",
+      "headline": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+      "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+      "judged": "live",
+      "run": "2026-12-10-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
       "id": "c-7b9e032ce2",
@@ -153,6 +217,33 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-af20374df0",
+      "date": "2026-12-10",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 fails: exploited management-console flaw with patched versions out since 30 Nov; no bank-common category, no pre-patch or sector signal [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-147577",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-10-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-cc403c986b",
+      "date": "2026-12-10",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 fails: exploited application-delivery flaw with vendor hotfix; prior listing for this product line 22 Sep (over 30 days), no pre-patch or sector signal [alt EV:E2]",
+      "publication": "CERT-EU",
+      "headline": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
+      "url": "https://cert.europa.eu/publications/security-advisories/2026-025/",
+      "judged": "live",
+      "run": "2026-12-10-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-e18896258d",
       "date": "2026-12-10",
       "section": "capability_shift",
@@ -163,6 +254,19 @@
       "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
       "judged": "live",
       "run": "2026-12-10-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-f10df89ae1",
+      "date": "2026-12-10",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 fails: local privilege flaw added to KEV, upstream fixes since June, attempts likely failed per cited report; not a bank-common category [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+      "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+      "judged": "live",
+      "run": "2026-12-10-1000",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {

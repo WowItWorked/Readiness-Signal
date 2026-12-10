@@ -5706,6 +5706,90 @@
       "run_id": "2026-12-10-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-147577": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-0342": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://cert.europa.eu/publications/security-advisories/2026-025": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://securelist.com/tr/cve-2026-142748-nemesiis/122238": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://cert.europa.eu/publications/security-advisories/2026-026": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.canada.ca/en/department-finance/news/2026/12/canada-growth-fund-invests-125-million-to-expand-indigenous-ownership-of-northern-telecommunications-infrastructure-and-improve-connectivity-across.html": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bis.org/speeches/20261210-artificial-intelligence-opportunity-trust-and-digital-sovereignty": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.enisa.europa.eu/publications/firewall-cybersecurity-market-analysis": {
+      "first_seen": "2026-12-10T10:05:51-05:00",
+      "run_id": "2026-12-10-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
