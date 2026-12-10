@@ -7,6 +7,28 @@
   ],
   "items": [
     {
+      "id": "c-a2e86cb42b",
+      "date": "2026-12-10",
+      "jurisdiction": "India",
+      "signal": "central bank, same guidance as its press release; R3 committee report (Aug 2025) → principle-based AI guidance; R4 AI lifecycle, third-party AI, security",
+      "publication": "Reserve Bank of India (RBI)",
+      "headline": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+      "judged": "live",
+      "run": "2026-12-10-0600"
+    },
+    {
+      "id": "c-ae1d81da4e",
+      "date": "2026-12-10",
+      "jurisdiction": "India",
+      "signal": "central bank; R3 committee report (Aug 2025) → issues principle-based AI guidance; R4 AI lifecycle, third-party AI dependencies, security and resilience",
+      "publication": "Reserve Bank of India (RBI)",
+      "headline": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+      "judged": "live",
+      "run": "2026-12-10-0600"
+    },
+    {
       "id": "c-8a597f6e58",
       "date": "2026-12-03",
       "jurisdiction": "India",

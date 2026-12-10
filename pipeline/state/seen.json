@@ -5640,6 +5640,72 @@
       "run_id": "2026-12-09-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks": {
+      "first_seen": "2026-12-10T06:05:38-05:00",
+      "run_id": "2026-12-10-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability": {
+      "first_seen": "2026-12-10T06:05:38-05:00",
+      "run_id": "2026-12-10-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks": {
+      "first_seen": "2026-12-10T06:05:38-05:00",
+      "run_id": "2026-12-10-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities": {
+      "first_seen": "2026-12-10T06:05:38-05:00",
+      "run_id": "2026-12-10-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170": {
+      "first_seen": "2026-12-10T06:05:38-05:00",
+      "run_id": "2026-12-10-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation": {
+      "first_seen": "2026-12-10T06:05:38-05:00",
+      "run_id": "2026-12-10-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026": {
+      "first_seen": "2026-12-10T06:05:38-05:00",
+      "run_id": "2026-12-10-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm": {
+      "first_seen": "2026-12-10T06:05:38-05:00",
+      "run_id": "2026-12-10-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0": {
+      "first_seen": "2026-12-10T06:05:38-05:00",
+      "run_id": "2026-12-10-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.resbank.co.za/en/home/publications/publication-detail-pages/prudential-authority/pa-deposit-takers/banks-directives/2026/d6-2026": {
+      "first_seen": "2026-12-10T06:05:38-05:00",
+      "run_id": "2026-12-10-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm": {
+      "first_seen": "2026-12-10T06:05:38-05:00",
+      "run_id": "2026-12-10-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

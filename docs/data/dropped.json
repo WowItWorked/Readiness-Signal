@@ -125,6 +125,47 @@
   },
   "items": [
     {
+      "id": "c-450ca99656",
+      "date": "2026-12-10",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: exploited root-RCE flaw in email gateway, fixed release exists; listings 2026-10-14 and 2026-12-09 are over 30 days apart, no pre-patch or sector signal; page blocked [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+      "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-10-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-7b9e032ce2",
+      "date": "2026-12-10",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: ASP.NET RCE exploited after the patch release; patch exists, no listed exception holds (not pre-patch, no persistence or mitigation bypass) [alt EV:E2]",
+      "publication": "Cisco Talos",
+      "headline": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+      "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-10-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-e18896258d",
+      "date": "2026-12-10",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: exploited flaw in an application delivery controller with patch released; one listing in 30 days, no pre-patch, persistence or sector signal; page blocked [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+      "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+      "judged": "live",
+      "run": "2026-12-10-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-0a37422be3",
       "date": "2026-12-09",
       "section": "capability_shift",
