@@ -5886,6 +5886,48 @@
       "run_id": "2026-12-10-1800",
       "verdict": "published",
       "item_id": "RS-261210-1800-01"
+    },
+    "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days": {
+      "first_seen": "2026-12-11T06:05:40-05:00",
+      "run_id": "2026-12-11-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://arxiv.org/abs/2612.17044": {
+      "first_seen": "2026-12-11T06:05:40-05:00",
+      "run_id": "2026-12-11-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls": {
+      "first_seen": "2026-12-11T06:05:40-05:00",
+      "run_id": "2026-12-11-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519": {
+      "first_seen": "2026-12-11T06:05:40-05:00",
+      "run_id": "2026-12-11-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance": {
+      "first_seen": "2026-12-11T06:05:40-05:00",
+      "run_id": "2026-12-11-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177": {
+      "first_seen": "2026-12-11T06:05:40-05:00",
+      "run_id": "2026-12-11-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bis.org/speeches/20261211-ai-opportunity-euro-area-and-european-central-bank": {
+      "first_seen": "2026-12-11T06:05:40-05:00",
+      "run_id": "2026-12-11-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
