@@ -137,6 +137,20 @@
       "run": "2026-12-11-0600"
     },
     {
+      "id": "c-39a082dd1c",
+      "date": "2026-12-11",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: patched IIS/.NET flaw exploited; machine-key theft not shown to survive prescribed remediation (key rotation is part of it); not a bank-common edge category; no exception holds [alt EV:E2]",
+      "publication": "Dark Reading",
+      "headline": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-11-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-4601a15917",
       "date": "2026-12-11",
       "section": "capability_shift",

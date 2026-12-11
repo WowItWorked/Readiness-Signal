@@ -5946,6 +5946,18 @@
       "run_id": "2026-12-11-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys": {
+      "first_seen": "2026-12-11T14:05:51-05:00",
+      "run_id": "2026-12-11-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://insidecybersecurity.com/daily-news/cisa-issues-alert-critical-microsoft-remote-code-execution-vulnerability": {
+      "first_seen": "2026-12-11T14:05:51-05:00",
+      "run_id": "2026-12-11-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
