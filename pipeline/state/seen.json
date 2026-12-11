@@ -5958,6 +5958,24 @@
       "run_id": "2026-12-11-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers": {
+      "first_seen": "2026-12-11T18:06:05-05:00",
+      "run_id": "2026-12-11-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222": {
+      "first_seen": "2026-12-11T18:06:05-05:00",
+      "run_id": "2026-12-11-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance": {
+      "first_seen": "2026-12-11T18:06:05-05:00",
+      "run_id": "2026-12-11-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

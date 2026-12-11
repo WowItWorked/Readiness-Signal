@@ -164,6 +164,19 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-4a7d4242ce",
+      "date": "2026-12-11",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b: 500,000 individuals, below 1,000,000 floor; no loss, outage or authority action; page blocked, headline and lead only [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "judged": "live",
+      "run": "2026-12-11-1800",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-50980eb0b7",
       "date": "2026-12-11",
       "section": null,
@@ -225,6 +238,20 @@
       "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
       "judged": "live",
       "run": "2026-12-11-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-da8e09b21d",
+      "date": "2026-12-11",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: exploited web-server flaws with patches; no exception met (not a bank-common edge category, no identity control negated, no ineffective patch) [alt EV:E2]",
+      "publication": "Microsoft Threat Intelligence",
+      "headline": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft Defender guidance",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-11-1800",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
