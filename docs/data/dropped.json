@@ -175,6 +175,45 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-a20e812716",
+      "date": "2026-12-11",
+      "section": "executive_visibility",
+      "code": "EV_NO_PROMINENCE",
+      "reason": "E3 only trade press found (opened page, search: no general or business outlet on this disclosure); E2b signing-key limb stated by the provider [alt CS:C1]",
+      "publication": "SecurityWeek",
+      "headline": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+      "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+      "judged": "live",
+      "run": "2026-12-11-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-bb51d480b0",
+      "date": "2026-12-11",
+      "section": "capability_shift",
+      "code": "CS_SPECULATIVE",
+      "reason": "C2 theoretical equilibrium model of AI objective misalignment, no observed event or demonstrated bypass of a deployed control [alt EV:E1]",
+      "publication": "Bank for International Settlements",
+      "headline": "AI misalignment and the limits of market discipline",
+      "url": "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline",
+      "judged": "live",
+      "run": "2026-12-11-1000",
+      "alt": "Also tested as Executive Visibility: failed “A dated event”."
+    },
+    {
+      "id": "c-d9cbbd6920",
+      "date": "2026-12-11",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 a sanctioned exchange rotating storefronts across disposable infrastructure is an actor using established tradecraft, no new adversary capability [alt EV:E2]",
+      "publication": "Krebs on Security",
+      "headline": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "judged": "live",
+      "run": "2026-12-11-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-f445af6f38",
       "date": "2026-12-11",
       "section": "capability_shift",

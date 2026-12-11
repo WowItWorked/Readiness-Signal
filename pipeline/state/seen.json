@@ -5928,6 +5928,24 @@
       "run_id": "2026-12-11-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model": {
+      "first_seen": "2026-12-11T10:05:40-05:00",
+      "run_id": "2026-12-11-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack": {
+      "first_seen": "2026-12-11T10:05:40-05:00",
+      "run_id": "2026-12-11-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bis.org/publications/working-paper-1405-ai-misalignment-and-limits-market-discipline": {
+      "first_seen": "2026-12-11T10:05:40-05:00",
+      "run_id": "2026-12-11-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
