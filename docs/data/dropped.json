@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-45f23a0ffe",
+      "date": "2026-12-12",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 established techniques, new tooling user; page itself says techniques are familiar, speed claim has no artefacts [alt EV:E3]",
+      "publication": "Microsoft Threat Intelligence",
+      "headline": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "judged": "live",
+      "run": "2026-12-12-0600",
+      "alt": "Also tested as Executive Visibility: failed “Prominence”."
+    },
+    {
       "id": "c-12aabde522",
       "date": "2026-12-11",
       "section": "regulatory_trajectory",

@@ -5976,6 +5976,18 @@
       "run_id": "2026-12-11-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million": {
+      "first_seen": "2026-12-12T06:05:45-05:00",
+      "run_id": "2026-12-12-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex": {
+      "first_seen": "2026-12-12T06:05:45-05:00",
+      "run_id": "2026-12-12-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
