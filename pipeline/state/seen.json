@@ -5988,6 +5988,18 @@
       "run_id": "2026-12-12-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://fortune.com/2026/12/13/asia-cyberattacks-korea-japan-australia-woolworths": {
+      "first_seen": "2026-12-13T18:06:12-05:00",
+      "run_id": "2026-12-13-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.apra.gov.au/news-and-publications/annual-private-health-insurance-statistics": {
+      "first_seen": "2026-12-13T18:06:12-05:00",
+      "run_id": "2026-12-13-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
