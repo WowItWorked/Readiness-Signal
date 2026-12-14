@@ -138,6 +138,19 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-17f367c67b",
+      "date": "2026-12-14",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 no limb met: investigation attributes exploit supply to a spyware vendor; no outage, data, loss or official action [alt CS:C1]",
+      "publication": "The Register",
+      "headline": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+      "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
+      "judged": "live",
+      "run": "2026-12-14-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-37ff118d63",
       "date": "2026-12-14",
       "section": "capability_shift",
@@ -151,6 +164,18 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-58f8e33148",
+      "date": "2026-12-14",
+      "section": "regulatory_trajectory",
+      "code": "RT_SPEAKER_INELIGIBLE",
+      "reason": "R2 issuer is a payment-industry standards council, not an eligible authority or standard setter; document maps two frameworks",
+      "publication": "PCI Security Standards Council",
+      "headline": "PCI SSC Maps PCI DSS v4.0.1 to EU Digital Operational Resilience Act (DORA)",
+      "url": "https://blog.pcisecuritystandards.org/pci-ssc-maps-pci-dss-v4.0.1-to-eu-digital-operational-resilience-act-dora",
+      "judged": "live",
+      "run": "2026-12-14-1400"
+    },
+    {
       "id": "c-6bf2bec04d",
       "date": "2026-12-14",
       "section": "executive_visibility",
@@ -162,6 +187,32 @@
       "judged": "live",
       "run": "2026-12-14-0600",
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-793f71b53c",
+      "date": "2026-12-14",
+      "section": "capability_shift",
+      "code": "CS_SPECULATIVE",
+      "reason": "C2 no confirming party or artefacts in lead; page blocked, headline and lead only [alt EV:E2]",
+      "publication": "Dark Reading",
+      "headline": "Shai-Hulud Returns, This Time Targeting AI Agents",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+      "judged": "live",
+      "run": "2026-12-14-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-bf79bd18df",
+      "date": "2026-12-14",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 web-server flaw exploited against government sites; no exception shown; page blocked, headline and lead only [alt EV:E2]",
+      "publication": "TechCrunch",
+      "headline": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "judged": "live",
+      "run": "2026-12-14-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
       "id": "c-edbbfffb65",

@@ -6060,6 +6060,42 @@
       "run_id": "2026-12-14-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://blog.pcisecuritystandards.org/pci-ssc-maps-pci-dss-v4.0.1-to-eu-digital-operational-resilience-act-dora": {
+      "first_seen": "2026-12-14T14:06:01-05:00",
+      "run_id": "2026-12-14-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424": {
+      "first_seen": "2026-12-14T14:06:01-05:00",
+      "run_id": "2026-12-14-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites": {
+      "first_seen": "2026-12-14T14:06:01-05:00",
+      "run_id": "2026-12-14-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents": {
+      "first_seen": "2026-12-14T14:06:01-05:00",
+      "run_id": "2026-12-14-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report": {
+      "first_seen": "2026-12-14T14:06:01-05:00",
+      "run_id": "2026-12-14-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bankofcanada.ca/multimedia/media-availability-greater-vancouver-board-trade-2026-12-15": {
+      "first_seen": "2026-12-14T14:06:01-05:00",
+      "run_id": "2026-12-14-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
