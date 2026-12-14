@@ -125,6 +125,32 @@
   },
   "items": [
     {
+      "id": "c-0f408e0e4b",
+      "date": "2026-12-14",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: exploited flaw in a cloud email service's sender checks; no exception held (not an IdP or MFA control, no patch bypass; page unread, headline and lead only) [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "judged": "live",
+      "run": "2026-12-14-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-37ff118d63",
+      "date": "2026-12-14",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: exploited RCE in an open-source build tool; exploitation alone is routine, no exception shown in headline and lead (page unread) [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+      "judged": "live",
+      "run": "2026-12-14-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-6bf2bec04d",
       "date": "2026-12-14",
       "section": "executive_visibility",
@@ -136,6 +162,19 @@
       "judged": "live",
       "run": "2026-12-14-0600",
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-edbbfffb65",
+      "date": "2026-12-14",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: exploited web-server flaw (government servers, ransomware use); exploitation alone is routine, no exception shown in headline and lead (page unread) [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+      "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+      "judged": "live",
+      "run": "2026-12-14-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
       "id": "c-45f23a0ffe",
