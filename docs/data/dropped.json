@@ -176,6 +176,19 @@
       "run": "2026-12-14-1400"
     },
     {
+      "id": "c-673378722d",
+      "date": "2026-12-14",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 page blocked; headline and lead only: 'signs of' agent-style naming, no confirmed before-to-now change or artefacts [alt EV:E2]",
+      "publication": "Microsoft Threat Intelligence",
+      "headline": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "judged": "live",
+      "run": "2026-12-14-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-6bf2bec04d",
       "date": "2026-12-14",
       "section": "executive_visibility",
@@ -213,6 +226,19 @@
       "judged": "live",
       "run": "2026-12-14-1400",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-d4529ae172",
+      "date": "2026-12-14",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E1 dated theft reported; E2c USD 3.3m is below the USD 25m floor, no other limb met [alt CS:C1]",
+      "publication": "Fox Business",
+      "headline": "Cybercriminals stole $3.3M from a New Jersey town, and now its taxpayers may foot the bill",
+      "url": "https://www.foxbusiness.com/technology/cybercriminals-stole-3-3m-from-new-jersey-town-now-its-taxpayers-may-foot-bill",
+      "judged": "live",
+      "run": "2026-12-14-1800",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
       "id": "c-edbbfffb65",

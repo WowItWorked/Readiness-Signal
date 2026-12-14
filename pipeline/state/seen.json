@@ -6096,6 +6096,18 @@
       "run_id": "2026-12-14-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds": {
+      "first_seen": "2026-12-14T18:06:04-05:00",
+      "run_id": "2026-12-14-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.foxbusiness.com/technology/cybercriminals-stole-3-3m-from-new-jersey-town-now-its-taxpayers-may-foot-bill": {
+      "first_seen": "2026-12-14T18:06:04-05:00",
+      "run_id": "2026-12-14-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
