@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-6bf2bec04d",
+      "date": "2026-12-14",
+      "section": "executive_visibility",
+      "code": "EV_NO_PROMINENCE",
+      "reason": "E3: no independent outlet coverage found for the 11h multi-region storage outage (search: web, none found) [alt CS:C1]",
+      "publication": "Microsoft Azure",
+      "headline": "Mitigated - Azure Storage experiencing issues across multiple regions",
+      "url": "https://azure.status.microsoft/en-us/status/history/#incident-history-collapse-YG6T-SK8",
+      "judged": "live",
+      "run": "2026-12-14-0600",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-45f23a0ffe",
       "date": "2026-12-12",
       "section": "capability_shift",

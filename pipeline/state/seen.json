@@ -6000,6 +6000,48 @@
       "run_id": "2026-12-13-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.fsb.org/2026/12/nonbank-leveraged-trading-strategies-in-sovereign-bond-markets-metrics-for-financial-stability-monitoring-consultation-report": {
+      "first_seen": "2026-12-14T06:05:41-05:00",
+      "run_id": "2026-12-14-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://azure.status.microsoft/en-us/status/history#incident-history-collapse-YG6T-SK8": {
+      "first_seen": "2026-12-14T06:05:41-05:00",
+      "run_id": "2026-12-14-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fsb.org/2026/12/fsb-consults-on-metrics-for-a-common-global-approach-to-monitoring-nonbank-leverage-in-sovereign-bond-markets": {
+      "first_seen": "2026-12-14T06:05:41-05:00",
+      "run_id": "2026-12-14-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.apra.gov.au/news-and-publications/annual-general-insurance-institution-level-statistics": {
+      "first_seen": "2026-12-14T06:05:41-05:00",
+      "run_id": "2026-12-14-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fca.org.uk/news/press-releases/fca-makes-investment-costs-clearer-and-simpler": {
+      "first_seen": "2026-12-14T06:05:41-05:00",
+      "run_id": "2026-12-14-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.apra.gov.au/news-and-publications/life-insurance-institution-level-statistics": {
+      "first_seen": "2026-12-14T06:05:41-05:00",
+      "run_id": "2026-12-14-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fca.org.uk/publications/policy-statements/ps26-29-simplifying-consumer-investment-disclosures": {
+      "first_seen": "2026-12-14T06:05:41-05:00",
+      "run_id": "2026-12-14-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
