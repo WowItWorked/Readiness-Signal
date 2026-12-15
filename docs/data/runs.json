@@ -11693,6 +11693,47 @@
         "awareness_only": 0
       },
       "notes": "source: bis-cb-speeches reposts older speeches; source: techcrunch-security, securityweek-news, sophos-xops-threat-research pages blocked (403), headline and lead only"
+    },
+    {
+      "run_id": "2026-12-15-1400",
+      "slot": "2026-12-15T14:00:00-05:00",
+      "started_at": "2026-12-15T14:06:06-05:00",
+      "finished_at": "2026-12-15T14:07:15-05:00",
+      "status": "silent",
+      "items": [],
+      "threshold_level": "high",
+      "funnel": {
+        "sources_ok": 156,
+        "sources_failed": 17,
+        "fetched": 4490,
+        "in_window": 337,
+        "unseen": 325,
+        "stage1_pass": 6,
+        "stage2_pass": 0,
+        "dedup_dropped": 0,
+        "published": 0
+      },
+      "stage2_by_section": {
+        "executive_visibility": {
+          "tested": 3,
+          "passed": 0
+        },
+        "capability_shift": {
+          "tested": 2,
+          "passed": 0
+        },
+        "regulatory_trajectory": {
+          "tested": 0,
+          "passed": 0
+        }
+      },
+      "mechanism_distribution": {
+        "candidate_issue": 0,
+        "kri_kpi": 0,
+        "praf_coverage": 0,
+        "awareness_only": 0
+      },
+      "notes": "source: bis-cb-speeches reposts older speeches"
     }
   ]
 }

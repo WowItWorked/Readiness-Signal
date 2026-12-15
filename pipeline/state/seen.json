@@ -6192,6 +6192,42 @@
       "run_id": "2026-12-15-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123903": {
+      "first_seen": "2026-12-15T14:06:06-05:00",
+      "run_id": "2026-12-15-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks": {
+      "first_seen": "2026-12-15T14:06:06-05:00",
+      "run_id": "2026-12-15-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals": {
+      "first_seen": "2026-12-15T14:06:06-05:00",
+      "run_id": "2026-12-15-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://therecord.media/radnet-radiology-company-reports-cyberattacks": {
+      "first_seen": "2026-12-15T14:06:06-05:00",
+      "run_id": "2026-12-15-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://kb.cert.org/vuls/id/690630": {
+      "first_seen": "2026-12-15T14:06:06-05:00",
+      "run_id": "2026-12-15-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks": {
+      "first_seen": "2026-12-15T14:06:06-05:00",
+      "run_id": "2026-12-15-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

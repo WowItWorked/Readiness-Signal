@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-136a4dd3fb",
+      "date": "2026-12-15",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 first: known-exploited listing only, no exception (not an identity control across tenants, not a bank-common edge category, no persistence or ineffective patch shown) [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-123903: Broadcom VMware vCenter Server — Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123903",
+      "judged": "live",
+      "run": "2026-12-15-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-391fcb3eca",
       "date": "2026-12-15",
       "section": "capability_shift",
@@ -152,6 +165,33 @@
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
+      "id": "c-56c6dab42d",
+      "date": "2026-12-15",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2: insurer's filing reports benefits-portal data exposure with no count and systems offline for several hours, below the 4h and customer floors [alt CS:C1]",
+      "publication": "The Record",
+      "headline": null,
+      "headline_withheld": true,
+      "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+      "judged": "live",
+      "run": "2026-12-15-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-655bfc70b9",
+      "date": "2026-12-15",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2: lead states customer information and portal credentials taken at a security vendor, no count and no financial-institution use stated; page blocked; headline and lead only [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "Trend Micro discloses data breach after NemesIIS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "judged": "live",
+      "run": "2026-12-15-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-673968be7e",
       "date": "2026-12-15",
       "section": "capability_shift",
@@ -163,6 +203,32 @@
       "judged": "live",
       "run": "2026-12-15-1000",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-6a16c772de",
+      "date": "2026-12-15",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 first: router OS vulnerabilities, no exploitation shown and no exception holds [alt EV:E2]",
+      "publication": "CERT/CC",
+      "headline": "VU#690630: Multiple vulnerabilities identified in SmartOS versions that impact ADTRAN and SmartRG routers",
+      "url": "https://kb.cert.org/vuls/id/690630",
+      "judged": "live",
+      "run": "2026-12-15-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-d39b55033a",
+      "date": "2026-12-15",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2: healthcare company's filings report three intrusions with no count of individuals; no financial institution affected [alt CS:C1]",
+      "publication": "The Record",
+      "headline": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+      "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+      "judged": "live",
+      "run": "2026-12-15-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
       "id": "c-de37b171dd",
