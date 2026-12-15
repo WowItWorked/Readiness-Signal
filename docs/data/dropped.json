@@ -125,6 +125,46 @@
   },
   "items": [
     {
+      "id": "c-391fcb3eca",
+      "date": "2026-12-15",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 established malware family delivered via a management product; no new technique stated (page blocked; headline and lead only) [alt EV:E2]",
+      "publication": "Sophos X-Ops",
+      "headline": "Additional details on Cisco FMC attacks delivering Cyclops Blink",
+      "url": "https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink",
+      "judged": "live",
+      "run": "2026-12-15-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-4cb2a5154e",
+      "date": "2026-12-15",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 no limb met: affected count not in lead (page blocked; headline and lead only), customer base size is not a victim count; E3 unshown [alt CS:C1]",
+      "publication": "TechCrunch",
+      "headline": null,
+      "headline_withheld": true,
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "judged": "live",
+      "run": "2026-12-15-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-673968be7e",
+      "date": "2026-12-15",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 hosting compromise to tamper vendor updates is established; no before-to-now shown (page blocked; headline and lead only) [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+      "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+      "judged": "live",
+      "run": "2026-12-15-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-de37b171dd",
       "date": "2026-12-15",
       "section": "capability_shift",

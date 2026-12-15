@@ -6174,6 +6174,24 @@
       "run_id": "2026-12-15-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack": {
+      "first_seen": "2026-12-15T10:05:50-05:00",
+      "run_id": "2026-12-15-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations": {
+      "first_seen": "2026-12-15T10:05:50-05:00",
+      "run_id": "2026-12-15-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink": {
+      "first_seen": "2026-12-15T10:05:50-05:00",
+      "run_id": "2026-12-15-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
