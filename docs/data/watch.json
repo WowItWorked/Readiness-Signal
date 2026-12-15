@@ -3,9 +3,32 @@
   "note": "Derived from pipeline/logs by pipeline/scripts/watch.mjs; rebuilt whole after every publish. The logs are the record. Global watch signals are never archive items.",
   "jurisdictions": [
     "India",
-    "South Africa"
+    "South Africa",
+    "Hong Kong"
   ],
   "items": [
+    {
+      "id": "c-b67df9fe22",
+      "date": "2026-12-15",
+      "jurisdiction": "South Africa",
+      "signal": "SARB Prudential Authority; R3 on-topic: communication on heightened cyber threat activity and AI-accelerated attacks; R4 cyber and AI-enabled attack resilience expectations",
+      "publication": "South African Reserve Bank (SARB)",
+      "headline": "Prudential Authority Communication to the Financial Sector: Cyber threat developments and strengthening cyber resilience",
+      "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/prudential-authority/pa-public-awareness/Financial-Sector-Awareness/2026/cyber-threat-developments-and-strengthening-cyber-resilience",
+      "judged": "live",
+      "run": "2026-12-15-0600"
+    },
+    {
+      "id": "c-d34679bc80",
+      "date": "2026-12-15",
+      "jurisdiction": "Hong Kong",
+      "signal": "SFC; R3f new circular issued 15 Dec 2026; R4f data-breach reporting, client notification and client-data inventory, encryption and access controls",
+      "publication": "Securities and Futures Commission (Hong Kong)",
+      "headline": "Circular to licensed corporations, SFC-licensed virtual asset service providers and associated entities – Protection of client information and handling of data breaches",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC86",
+      "judged": "live",
+      "run": "2026-12-15-0600"
+    },
     {
       "id": "c-a2e86cb42b",
       "date": "2026-12-10",

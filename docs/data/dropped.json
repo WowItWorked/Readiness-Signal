@@ -125,6 +125,31 @@
   },
   "items": [
     {
+      "id": "c-de37b171dd",
+      "date": "2026-12-15",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 fails: IIS flaw exploitation now automated by self-spreading malware; page blocked, headline and lead only; no cs_routine_vuln_exceptions shown [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "judged": "live",
+      "run": "2026-12-15-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-e22c43ec08",
+      "date": "2026-12-15",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "R1 speech by ECB principal; R2 ok; R3 AI-cyber action plans and 2027 supervision already published (RS-260707-1800-01, RS-261119-0600-02); cryptography follow-up only started, no new expectation",
+      "publication": "Bank for International Settlements",
+      "headline": "Bank resilience in the age of AI and emerging risks to cryptography",
+      "url": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
+      "judged": "live",
+      "run": "2026-12-15-0600"
+    },
+    {
       "id": "c-0f408e0e4b",
       "date": "2026-12-14",
       "section": "capability_shift",
