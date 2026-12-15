@@ -138,6 +138,19 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-23223486c8",
+      "date": "2026-12-15",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2d $1.1m state attorney general settlement is below the $25m floor; no other limb met [alt CS:C1]",
+      "publication": "Banking Dive",
+      "headline": "Evolve to pay NY AG $1.1M over data breach",
+      "url": "https://www.bankingdive.com/news/evolve-pay-ny-ag-1-1m-data-breach/885956/",
+      "judged": "live",
+      "run": "2026-12-15-1800",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-391fcb3eca",
       "date": "2026-12-15",
       "section": "capability_shift",
@@ -218,6 +231,46 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-73a16a0511",
+      "date": "2026-12-15",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b about 500,000 payment cards, processor's own figure, below the 1,000,000 floor; no other limb met [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "judged": "live",
+      "run": "2026-12-15-1800",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-af3bb6386f",
+      "date": "2026-12-15",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: exploited auth bypass, patch available since November, KEV listing alone routine; no exception shown (identity-store negation borderline, D5); not pre-patch [alt EV:E2]",
+      "publication": "The Register",
+      "headline": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+      "judged": "live",
+      "run": "2026-12-15-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-bcf8c83f3d",
+      "date": "2026-12-15",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 agentic framework already used in earlier attacks (artefacts match), so rapid payload revision and update-channel abuse show no new capability; C4 niche product [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-15-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-d39b55033a",
       "date": "2026-12-15",
       "section": "executive_visibility",
@@ -254,6 +307,32 @@
       "url": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
       "judged": "live",
       "run": "2026-12-15-0600"
+    },
+    {
+      "id": "c-e2ba03be27",
+      "date": "2026-12-15",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 chaining mail features to spoof brands is an established technique; page blocked, headline and lead only, no before to now or confirming party shown [alt EV:E2]",
+      "publication": "Dark Reading",
+      "headline": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+      "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+      "judged": "live",
+      "run": "2026-12-15-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-f3a7e843d6",
+      "date": "2026-12-15",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2e sanctions text describes investment-scam platforms but dates no activity within 12 months, and no other limb met [alt CS:C1]",
+      "publication": "U.S. Department of the Treasury",
+      "headline": "Treasury Targets Enablers of Human Trafficking and Scam Compounds",
+      "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/4368172",
+      "judged": "live",
+      "run": "2026-12-15-1800",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
       "id": "c-0f408e0e4b",
