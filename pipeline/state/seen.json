@@ -6270,6 +6270,90 @@
       "run_id": "2026-12-15-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "published",
+      "item_id": "RS-261216-0600-01"
+    },
+    "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "published",
+      "item_id": "RS-261216-0600-01"
+    },
+    "https://www.eiopa.europa.eu/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation-2026-12-16_en": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "published",
+      "item_id": "RS-261216-0600-01"
+    },
+    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://therecord.media/nemesiis-autohunt": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://therecord.media/trend-micro-nemesiis-breach": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://securelist.com/python-pickle-exploitation/122317": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing": {
+      "first_seen": "2026-12-16T06:06:06-05:00",
+      "run_id": "2026-12-16-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

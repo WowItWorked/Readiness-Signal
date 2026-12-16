@@ -3300,6 +3300,56 @@
       ],
       "backfilled": false,
       "update_of": null
+    },
+    {
+      "id": "RS-261216-0600-01",
+      "timestamp": "2026-12-16T06:00:00-05:00",
+      "section": "regulatory_trajectory",
+      "claim": "Three EU supervisory authorities designate 19 ICT providers as critical under DORA, with joint oversight engagement through 2027.",
+      "domains": [
+        "third_party",
+        "resilience"
+      ],
+      "source_class": "regulator",
+      "mechanism": "awareness_only",
+      "interpretation": [
+        {
+          "domain": "third_party",
+          "text": "The designation identifies which cloud, IT services, telecommunications, data centre and financial data providers come under direct EU oversight, giving a public reference list of providers the authorities treat as critical to financial entities."
+        },
+        {
+          "domain": "resilience",
+          "text": "The oversight engagement covers the providers' risk management and governance arrangements as they bear on sector operational resilience, adding a supervisory view of provider resilience alongside each institution's own dependency mapping."
+        }
+      ],
+      "validation_question": null,
+      "candidate_issue_statement": null,
+      "awareness_rationale": "The three authorities have published a list of 19 designated providers, with joint oversight engaging them through 2027 and the EBA as lead overseer. Which providers are designated is public record, and the regime acts on the providers, so no institution-level control, metric or framework change follows (AW3, AW4). This changes if oversight findings or recommendations are published.",
+      "sources": [
+        {
+          "publication": "European Banking Authority",
+          "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+          "headline": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+          "published": "2026-12-16",
+          "source_class": "regulator"
+        },
+        {
+          "publication": "European Securities and Markets Authority",
+          "url": "https://www.esma.europa.eu/press-news/esma-news/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their",
+          "headline": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+          "published": "2026-12-16",
+          "source_class": "regulator"
+        },
+        {
+          "publication": "EIOPA",
+          "url": "https://www.eiopa.europa.eu/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation-2026-12-16_en",
+          "headline": "EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process",
+          "published": "2026-12-16",
+          "source_class": "regulator"
+        }
+      ],
+      "backfilled": false,
+      "update_of": null
     }
   ]
 }

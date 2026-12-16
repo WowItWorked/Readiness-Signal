@@ -11775,6 +11775,49 @@
         "awareness_only": 0
       },
       "notes": "source: bis-cb-speeches reposts older speeches; source: darkreading-news pages blocked, headline and lead only; ambiguity: vCenter SSO as identity provider under C6"
+    },
+    {
+      "run_id": "2026-12-16-0600",
+      "slot": "2026-12-16T06:00:00-05:00",
+      "started_at": "2026-12-16T06:06:06-05:00",
+      "finished_at": "2026-12-16T06:08:04-05:00",
+      "status": "published",
+      "items": [
+        "RS-261216-0600-01"
+      ],
+      "threshold_level": "high",
+      "funnel": {
+        "sources_ok": 157,
+        "sources_failed": 16,
+        "fetched": 4418,
+        "in_window": 264,
+        "unseen": 251,
+        "stage1_pass": 14,
+        "stage2_pass": 1,
+        "dedup_dropped": 3,
+        "published": 1
+      },
+      "stage2_by_section": {
+        "executive_visibility": {
+          "tested": 2,
+          "passed": 0
+        },
+        "capability_shift": {
+          "tested": 6,
+          "passed": 0
+        },
+        "regulatory_trajectory": {
+          "tested": 1,
+          "passed": 1
+        }
+      },
+      "mechanism_distribution": {
+        "candidate_issue": 0,
+        "kri_kpi": 0,
+        "praf_coverage": 0,
+        "awareness_only": 1
+      },
+      "notes": "source: bis-cb-speeches reposts older speeches; source: bleepingcomputer-news and securityweek-news pages blocked, headline and lead only"
     }
   ]
 }
