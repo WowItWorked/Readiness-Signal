@@ -6354,6 +6354,18 @@
       "run_id": "2026-12-16-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward": {
+      "first_seen": "2026-12-16T10:05:51-05:00",
+      "run_id": "2026-12-16-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks": {
+      "first_seen": "2026-12-16T10:05:51-05:00",
+      "run_id": "2026-12-16-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

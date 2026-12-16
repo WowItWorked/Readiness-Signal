@@ -192,6 +192,19 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-b990871493",
+      "date": "2026-12-16",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 exploited max-severity flaw in an enterprise application product; no cs_routine_vuln_exceptions limb shown in headline or lead, page blocked [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+      "judged": "live",
+      "run": "2026-12-16-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-cb1f02828c",
       "date": "2026-12-16",
       "section": "capability_shift",
@@ -229,6 +242,20 @@
       "judged": "live",
       "run": "2026-12-16-0600",
       "alt": "Also tested as Executive Visibility: failed “A dated event”."
+    },
+    {
+      "id": "c-fe58e5470b",
+      "date": "2026-12-16",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E1 disclosures dated; E2 no count, loss or duration stated in headline or lead, page blocked; E3 one trade outlet only [alt CS:C1]",
+      "publication": "SecurityWeek",
+      "headline": null,
+      "headline_withheld": true,
+      "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "judged": "live",
+      "run": "2026-12-16-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
       "id": "c-136a4dd3fb",
