@@ -125,6 +125,58 @@
   },
   "items": [
     {
+      "id": "c-180b05c263",
+      "date": "2026-12-16",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: database pre-auth RCE disclosure; lead states no exploitation, no listed exception shown [alt EV:E1]",
+      "publication": "BleepingComputer",
+      "headline": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "judged": "live",
+      "run": "2026-12-16-1400",
+      "alt": "Also tested as Executive Visibility: failed “A dated event”."
+    },
+    {
+      "id": "c-1ca4744a58",
+      "date": "2026-12-16",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: browser component out-of-bounds write on the known-exploited list; no listed exception shown [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2024-3157: Google Chromium — Google Chromium Out-of-Bounds Write Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-3157",
+      "judged": "live",
+      "run": "2026-12-16-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-2130f9d6d2",
+      "date": "2026-12-16",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: second BIG-IP-family listing in 7 days (APM 9 Dec) but flaw needs Manager role, patched since May; no pre-patch or persistence; escalation read strictly [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-41225: F5 BIG-IP — F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-41225",
+      "judged": "live",
+      "run": "2026-12-16-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-2afe958530",
+      "date": "2026-12-16",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: known-exploited listing for a path traversal in a backup-management console; vendor fix exists, no listed exception shown [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-58072: Veeam Service Provider Console — Veeam Service Provider Console Path Traversal Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-58072",
+      "judged": "live",
+      "run": "2026-12-16-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-30311b347e",
       "date": "2026-12-16",
       "section": "executive_visibility",
@@ -140,6 +192,19 @@
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
+      "id": "c-3940484c32",
+      "date": "2026-12-16",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: virtualisation-management and office-suite flaws exploited; not a bank-common category, no listed exception shown [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "judged": "live",
+      "run": "2026-12-16-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-3c72fbbc6e",
       "date": "2026-12-16",
       "section": "capability_shift",
@@ -151,6 +216,33 @@
       "judged": "live",
       "run": "2026-12-16-0600",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-42fce3076a",
+      "date": "2026-12-16",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: web application firewall path traversal exploited 6 days after disclosure; no second FortiWeb listing in 30 days, no pre-patch, persistence or sector statement [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-142383: Fortinet FortiWeb — Fortinet FortiWeb Path Traversal Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142383",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-16-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-5641d0722e",
+      "date": "2026-12-16",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2: breaches at federal agencies rest on security-firm and anonymous claims; authority declined comment; no E2a-g limb, no financial-sector impact shown [alt CS:C6]",
+      "publication": "Cybersecurity Dive",
+      "headline": "‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies",
+      "url": "https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031/",
+      "judged": "live",
+      "run": "2026-12-16-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “More than a routine vulnerability”."
     },
     {
       "id": "c-609105b068",
@@ -177,6 +269,59 @@
       "judged": "live",
       "run": "2026-12-16-0600",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-7b3f59e334",
+      "date": "2026-12-16",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: known-exploited listing for an ERP platform signature-check flaw; not a bank-common category, no listed exception shown [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform — SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120017",
+      "judged": "live",
+      "run": "2026-12-16-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-7be88012bc",
+      "date": "2026-12-16",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: edge firewall flaw exploited, fix released Sep before exploitation known (Nov); no second ASA/FTD listing in 30 days, no root control or sector statement; not pre-patch [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software — Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131524",
+      "more_sources": 2,
+      "judged": "live",
+      "run": "2026-12-16-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-9b98dd3bec",
+      "date": "2026-12-16",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: known-exploited listing for a backup-management console flaw; no listed exception shown (no pre-patch, persistence, identity-control negation or mitigation bypass) [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-58073: Veeam Service Provider Console — Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-58073",
+      "judged": "live",
+      "run": "2026-12-16-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-a7a253bc91",
+      "date": "2026-12-16",
+      "section": "executive_visibility",
+      "code": "EV_NOT_AN_EVENT",
+      "reason": "E1: annual crypto-theft total is a statistic, not a specific dated event [alt CS:C1]",
+      "publication": "TechCrunch",
+      "headline": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "judged": "live",
+      "run": "2026-12-16-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
       "id": "c-ae296b3534",

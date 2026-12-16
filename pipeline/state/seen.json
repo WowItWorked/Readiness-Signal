@@ -6366,6 +6366,96 @@
       "run_id": "2026-12-16-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-58073": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120017": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142383": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-58072": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131524": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-3157": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-41225": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://content.govdelivery.com/accounts/USTREAS/bulletins/4369c79": {
+      "first_seen": "2026-12-16T14:06:03-05:00",
+      "run_id": "2026-12-16-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
