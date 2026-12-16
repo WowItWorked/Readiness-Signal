@@ -6456,6 +6456,36 @@
       "run_id": "2026-12-16-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks": {
+      "first_seen": "2026-12-16T18:06:10-05:00",
+      "run_id": "2026-12-16-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned": {
+      "first_seen": "2026-12-16T18:06:10-05:00",
+      "run_id": "2026-12-16-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145705": {
+      "first_seen": "2026-12-16T18:06:10-05:00",
+      "run_id": "2026-12-16-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.tps.ca/media-centre/stories/72-million-vehicle-financing-fraud-uncovered": {
+      "first_seen": "2026-12-16T18:06:10-05:00",
+      "run_id": "2026-12-16-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://unit42.paloaltonetworks.com/the-future-of-oauth-threats": {
+      "first_seen": "2026-12-16T18:06:10-05:00",
+      "run_id": "2026-12-16-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

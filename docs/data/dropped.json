@@ -177,6 +177,31 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-2c22e57bae",
+      "date": "2026-12-16",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 lead states a wiper aimed at non-financial infrastructure with overlaps to earlier campaigns; no before-to-now change in capability shown [alt EV:E2]",
+      "publication": "CyberScoop",
+      "headline": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+      "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
+      "judged": "live",
+      "run": "2026-12-16-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-2e943a2bd8",
+      "date": "2026-12-16",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 alleged loss of 7.2m CAD is below the 25m USD floor; arrests by police, no campaign against financial infrastructure or technology-enabled scheme stated",
+      "publication": "Financial Transactions and Reports Analysis Centre of Canada (FINTRAC)",
+      "headline": "News release: $7.2 Million Vehicle Financing Fraud Uncovered",
+      "url": "https://www.tps.ca/media-centre/stories/72-million-vehicle-financing-fraud-uncovered/",
+      "judged": "live",
+      "run": "2026-12-16-1800"
+    },
+    {
       "id": "c-30311b347e",
       "date": "2026-12-16",
       "section": "executive_visibility",
@@ -229,6 +254,19 @@
       "more_sources": 1,
       "judged": "live",
       "run": "2026-12-16-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-490a27848d",
+      "date": "2026-12-16",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 known-exploited listing of an information-disclosure flaw, no exception held [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-145705: Microsoft Windows — Microsoft Windows Out-of-bounds Read Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145705",
+      "judged": "live",
+      "run": "2026-12-16-1800",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
