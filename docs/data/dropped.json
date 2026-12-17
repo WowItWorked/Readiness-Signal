@@ -152,6 +152,19 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-082d43d951",
+      "date": "2026-12-17",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: database flaw with patch available, exploitation only warned as likely, no exception met [alt EV:E2]",
+      "publication": "The Register",
+      "headline": "Oracle squashes critical database bug that's been lurking since 2002",
+      "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+      "judged": "live",
+      "run": "2026-12-17-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-6715e0214e",
       "date": "2026-12-17",
       "section": "capability_shift",
@@ -190,6 +203,18 @@
       "judged": "live",
       "run": "2026-12-17-0600",
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-8c271621b4",
+      "date": "2026-12-17",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "R1 conference interview remarks, R2 principal; R3 restatement: the speaker calls cyber resilience a long-standing focus, no new concern or action stated",
+      "publication": "Banking Dive",
+      "headline": "AI-enabled attacks top of mind for the Fed: Bowman",
+      "url": "https://www.bankingdive.com/news/ai-enabled-attacks-top-of-mind-for-the-fed-bowman/886189/",
+      "judged": "live",
+      "run": "2026-12-17-1400"
     },
     {
       "id": "c-bb6bf82f4e",
