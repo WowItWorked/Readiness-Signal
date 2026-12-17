@@ -6486,6 +6486,78 @@
       "run_id": "2026-12-16-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure": {
+      "first_seen": "2026-12-17T06:05:45-05:00",
+      "run_id": "2026-12-17-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts": {
+      "first_seen": "2026-12-17T06:05:45-05:00",
+      "run_id": "2026-12-17-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks": {
+      "first_seen": "2026-12-17T06:05:45-05:00",
+      "run_id": "2026-12-17-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave": {
+      "first_seen": "2026-12-17T06:05:45-05:00",
+      "run_id": "2026-12-17-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261216-Cisco-Appliance-Software-Alert": {
+      "first_seen": "2026-12-17T06:05:45-05:00",
+      "run_id": "2026-12-17-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bis.org/speeches/20261217-financial-stability-age-ai": {
+      "first_seen": "2026-12-17T06:05:45-05:00",
+      "run_id": "2026-12-17-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://cert.europa.eu/publications/security-advisories/2026-029": {
+      "first_seen": "2026-12-17T06:05:45-05:00",
+      "run_id": "2026-12-17-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://cert.europa.eu/publications/security-advisories/2026-028": {
+      "first_seen": "2026-12-17T06:05:45-05:00",
+      "run_id": "2026-12-17-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261216-SAP-NetWeaver-ABAP-Alert": {
+      "first_seen": "2026-12-17T06:05:45-05:00",
+      "run_id": "2026-12-17-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64211": {
+      "first_seen": "2026-12-17T06:05:45-05:00",
+      "run_id": "2026-12-17-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261216-FortiWeb-Vulnerability-Alert": {
+      "first_seen": "2026-12-17T06:05:45-05:00",
+      "run_id": "2026-12-17-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://unit42.paloaltonetworks.com/future-of-oauth-threats": {
+      "first_seen": "2026-12-17T06:05:45-05:00",
+      "run_id": "2026-12-17-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
