@@ -6600,6 +6600,24 @@
       "run_id": "2026-12-17-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://thehill.com/regulation/court-battles/6289030-att-data-breach-settlement": {
+      "first_seen": "2026-12-17T18:05:37-05:00",
+      "run_id": "2026-12-17-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data": {
+      "first_seen": "2026-12-17T18:05:37-05:00",
+      "run_id": "2026-12-17-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.tps.ca/media-centre/news-releases/man-arrested-in-child-sexual-abuse-and-exploitatio-5": {
+      "first_seen": "2026-12-17T18:05:37-05:00",
+      "run_id": "2026-12-17-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

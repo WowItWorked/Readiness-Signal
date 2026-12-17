@@ -179,6 +179,30 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-6da4a30147",
+      "date": "2026-12-17",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 no limb met: state attorneys general settlement of $59m; page blocked, headline and lead only; failure mechanism undisclosed (E2d), no data count (E2b)",
+      "publication": "The Hill",
+      "headline": "AT&T to dish out $59 million to states in data breach lawsuits",
+      "url": "https://thehill.com/regulation/court-battles/6289030-att-data-breach-settlement/",
+      "judged": "live",
+      "run": "2026-12-17-1800"
+    },
+    {
+      "id": "c-6e210f6f67",
+      "date": "2026-12-17",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 no limb met: third-party identity-verification breach; page blocked, headline and lead only; no affected count, no provider shown to serve many financial institutions",
+      "publication": "BleepingComputer",
+      "headline": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "judged": "live",
+      "run": "2026-12-17-1800"
+    },
+    {
       "id": "c-6ebcee1a0f",
       "date": "2026-12-17",
       "section": "executive_visibility",
