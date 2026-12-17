@@ -6558,6 +6558,30 @@
       "run_id": "2026-12-17-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks": {
+      "first_seen": "2026-12-17T10:05:56-05:00",
+      "run_id": "2026-12-17-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability": {
+      "first_seen": "2026-12-17T10:05:56-05:00",
+      "run_id": "2026-12-17-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited": {
+      "first_seen": "2026-12-17T10:05:56-05:00",
+      "run_id": "2026-12-17-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212": {
+      "first_seen": "2026-12-17T10:05:56-05:00",
+      "run_id": "2026-12-17-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

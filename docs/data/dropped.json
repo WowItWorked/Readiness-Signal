@@ -152,6 +152,20 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-6715e0214e",
+      "date": "2026-12-17",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: exploited Windows kernel HTTP driver flaw, patch available; no listed exception shown; page blocked; headline and lead only [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-17-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-6ebcee1a0f",
       "date": "2026-12-17",
       "section": "executive_visibility",
@@ -215,6 +229,19 @@
       "more_sources": 1,
       "judged": "live",
       "run": "2026-12-17-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-e07af92c89",
+      "date": "2026-12-17",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: exploited auth-bypass flaw in an enterprise application server; no listed exception shown; page blocked; headline and lead only [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "judged": "live",
+      "run": "2026-12-17-1000",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
