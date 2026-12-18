@@ -6618,6 +6618,60 @@
       "run_id": "2026-12-17-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://therecord.media/crypto-thefts-hit-record-ten-billion": {
+      "first_seen": "2026-12-18T06:06:02-05:00",
+      "run_id": "2026-12-18-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks": {
+      "first_seen": "2026-12-18T06:06:02-05:00",
+      "run_id": "2026-12-18-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930": {
+      "first_seen": "2026-12-18T06:06:02-05:00",
+      "run_id": "2026-12-18-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266": {
+      "first_seen": "2026-12-18T06:06:02-05:00",
+      "run_id": "2026-12-18-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november": {
+      "first_seen": "2026-12-18T06:06:02-05:00",
+      "run_id": "2026-12-18-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://thehill.com/policy/technology/6289554-state-department-systems-offline-potential-breach": {
+      "first_seen": "2026-12-18T06:06:02-05:00",
+      "run_id": "2026-12-18-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fca.org.uk/publications/policy-statements/ps26-31-fscs-compensation-limit-building-guarantee-insurance": {
+      "first_seen": "2026-12-18T06:06:02-05:00",
+      "run_id": "2026-12-18-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fca.org.uk/news/statements/fca-acts-support-consumers-affected-invalid-latent-defects-insurance": {
+      "first_seen": "2026-12-18T06:06:02-05:00",
+      "run_id": "2026-12-18-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374": {
+      "first_seen": "2026-12-18T06:06:02-05:00",
+      "run_id": "2026-12-18-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
