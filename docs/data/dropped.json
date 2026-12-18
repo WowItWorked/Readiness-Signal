@@ -125,6 +125,18 @@
   },
   "items": [
     {
+      "id": "c-03d0e14ab7",
+      "date": "2026-12-18",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "R3 statutory periodic trend analysis of reporting data, tested as a periodic report: identity-fraud growth is a measurement, no new concern or intended action",
+      "publication": "U.S. Department of the Treasury",
+      "headline": "FinCEN Analysis Reveals $319 Billion Linked to Identity-Related Suspicious Activity",
+      "url": "https://content.govdelivery.com/accounts/USTREAS/bulletins/436f070",
+      "judged": "live",
+      "run": "2026-12-18-1400"
+    },
+    {
       "id": "c-1496a28f9c",
       "date": "2026-12-18",
       "section": "executive_visibility",
@@ -135,6 +147,31 @@
       "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
       "judged": "live",
       "run": "2026-12-18-0600",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-217c81be9c",
+      "date": "2026-12-18",
+      "section": "regulatory_trajectory",
+      "code": "RT_INSTRUMENT_INELIGIBLE",
+      "reason": "R1 on-stage media interview outside official proceedings; the focus area is stated as not new, so no direction change either",
+      "publication": "Cybersecurity Dive",
+      "headline": "AI-enabled attacks top of mind for the Fed: Bowman",
+      "url": "https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/",
+      "judged": "live",
+      "run": "2026-12-18-1400"
+    },
+    {
+      "id": "c-3445e4b24e",
+      "date": "2026-12-18",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 energy-sector disruption and data breach, no financial institution, FMI or shared financial provider affected, so no E2 limb holds [alt CS:C1]",
+      "publication": "The Record",
+      "headline": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+      "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+      "judged": "live",
+      "run": "2026-12-18-1400",
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
@@ -238,6 +275,32 @@
       "judged": "live",
       "run": "2026-12-18-1000",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-d7cddb018c",
+      "date": "2026-12-18",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 exploited edge-device flaws with fixes available; no escalation signal or other exception established from headline and lead; page blocked [alt EV:E2]",
+      "publication": "Dark Reading",
+      "headline": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "judged": "live",
+      "run": "2026-12-18-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-dac1308081",
+      "date": "2026-12-18",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 data compromise of 8.5m people is below the 10m personal-data floor; a reprimand is no penalty, no financial-account data stated [alt CS:C1]",
+      "publication": "The Record",
+      "headline": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "judged": "live",
+      "run": "2026-12-18-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
       "id": "c-fa70bdf55e",

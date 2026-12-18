@@ -6696,6 +6696,42 @@
       "run_id": "2026-12-18-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294": {
+      "first_seen": "2026-12-18T14:05:59-05:00",
+      "run_id": "2026-12-18-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://therecord.media/british-tax-agency-hacked-and-never-told-victims": {
+      "first_seen": "2026-12-18T14:05:59-05:00",
+      "run_id": "2026-12-18-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack": {
+      "first_seen": "2026-12-18T14:05:59-05:00",
+      "run_id": "2026-12-18-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions": {
+      "first_seen": "2026-12-18T14:05:59-05:00",
+      "run_id": "2026-12-18-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://content.govdelivery.com/accounts/USTREAS/bulletins/436f070": {
+      "first_seen": "2026-12-18T14:05:59-05:00",
+      "run_id": "2026-12-18-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fca.org.uk/news/news-stories/fca-secures-court-order-shut-down-beauforce-corporation-limited": {
+      "first_seen": "2026-12-18T14:05:59-05:00",
+      "run_id": "2026-12-18-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
