@@ -6672,6 +6672,30 @@
       "run_id": "2026-12-18-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://content.govdelivery.com/accounts/USFDIC/bulletins/436cba2": {
+      "first_seen": "2026-12-18T10:06:04-05:00",
+      "run_id": "2026-12-18-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://insidecybersecurity.com/daily-news/sen-king-introduces-ai-critical-infrastructure-bill-establish-liability-frontier-firms": {
+      "first_seen": "2026-12-18T10:06:04-05:00",
+      "run_id": "2026-12-18-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack": {
+      "first_seen": "2026-12-18T10:06:04-05:00",
+      "run_id": "2026-12-18-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks": {
+      "first_seen": "2026-12-18T10:06:04-05:00",
+      "run_id": "2026-12-18-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
