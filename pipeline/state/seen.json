@@ -6744,6 +6744,12 @@
       "run_id": "2026-12-19-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption": {
+      "first_seen": "2026-12-19T18:05:41-05:00",
+      "run_id": "2026-12-19-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

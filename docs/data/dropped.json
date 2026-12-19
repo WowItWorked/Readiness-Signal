@@ -125,6 +125,18 @@
   },
   "items": [
     {
+      "id": "c-66467a8944",
+      "date": "2026-12-19",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "R1 speech remarks via business press; R2 central bank; R3 restates established advice to hold some cash for outages, no direction change",
+      "publication": "Fortune",
+      "headline": "Even central bankers are urging people to have enough cash handy as the financial sector faces mounting risks from AI-fueled cyberattacks",
+      "url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
+      "judged": "live",
+      "run": "2026-12-19-1800"
+    },
+    {
       "id": "c-bd6002d734",
       "date": "2026-12-19",
       "section": "capability_shift",
