@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-bd6002d734",
+      "date": "2026-12-19",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 local privilege escalation in a hosting-panel backup plugin, limited targeted exploitation; no cs_routine_vuln_exceptions exception shown [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "judged": "live",
+      "run": "2026-12-19-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-03d0e14ab7",
       "date": "2026-12-18",
       "section": "regulatory_trajectory",
