@@ -6750,6 +6750,42 @@
       "run_id": "2026-12-19-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records": {
+      "first_seen": "2026-12-21T06:05:47-05:00",
+      "run_id": "2026-12-21-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people": {
+      "first_seen": "2026-12-21T06:05:47-05:00",
+      "run_id": "2026-12-21-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://fortune.com/2026/12/21/australia-cyberattacks-home-affairs-woolworths-aldi-ai-agents": {
+      "first_seen": "2026-12-21T06:05:47-05:00",
+      "run_id": "2026-12-21-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR217": {
+      "first_seen": "2026-12-21T06:05:47-05:00",
+      "run_id": "2026-12-21-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC87": {
+      "first_seen": "2026-12-21T06:05:47-05:00",
+      "run_id": "2026-12-21-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC88": {
+      "first_seen": "2026-12-21T06:05:47-05:00",
+      "run_id": "2026-12-21-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

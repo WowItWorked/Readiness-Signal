@@ -12515,6 +12515,47 @@
         "awareness_only": 0
       },
       "notes": "source: fed-testimony 3 entries with implausible dates skipped; source: fincen-news-releases listing pattern matched no entries"
+    },
+    {
+      "run_id": "2026-12-21-0600",
+      "slot": "2026-12-21T06:00:00-05:00",
+      "started_at": "2026-12-21T06:05:47-05:00",
+      "finished_at": "2026-12-21T06:09:41-05:00",
+      "status": "silent",
+      "items": [],
+      "threshold_level": "high",
+      "funnel": {
+        "sources_ok": 157,
+        "sources_failed": 16,
+        "fetched": 4433,
+        "in_window": 197,
+        "unseen": 197,
+        "stage1_pass": 6,
+        "stage2_pass": 0,
+        "dedup_dropped": 0,
+        "published": 0
+      },
+      "stage2_by_section": {
+        "executive_visibility": {
+          "tested": 3,
+          "passed": 0
+        },
+        "capability_shift": {
+          "tested": 0,
+          "passed": 0
+        },
+        "regulatory_trajectory": {
+          "tested": 3,
+          "passed": 0
+        }
+      },
+      "mechanism_distribution": {
+        "candidate_issue": 0,
+        "kri_kpi": 0,
+        "praf_coverage": 0,
+        "awareness_only": 0
+      },
+      "notes": "source: fed-testimony 3 entries with implausible dates skipped; source: fincen-news-releases failed; source: senate-banking-press failed; ambiguity: incident-reporting circular read as reminder, not new"
     }
   ]
 }

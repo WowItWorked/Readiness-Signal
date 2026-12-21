@@ -8,6 +8,17 @@
   ],
   "items": [
     {
+      "id": "c-13ec0b4028",
+      "date": "2026-12-21",
+      "jurisdiction": "Hong Kong",
+      "signal": "SFC; R3 no expected standards for virtual asset withdrawals → circular sets them; R4 withdrawal signing, credentials, privileged access, third-party oversight",
+      "publication": "Securities and Futures Commission (Hong Kong)",
+      "headline": "Circular to licensed virtual asset service providers, associated entities and licensed corporations providing virtual asset dealing services Safeguarding client assets from unauthorised virtual asset withdrawals",
+      "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/circular/intermediaries/supervision/doc?refNo=26EC88",
+      "judged": "live",
+      "run": "2026-12-21-0600"
+    },
+    {
       "id": "c-b67df9fe22",
       "date": "2026-12-15",
       "jurisdiction": "South Africa",
