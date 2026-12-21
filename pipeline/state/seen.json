@@ -6810,6 +6810,60 @@
       "run_id": "2026-12-21-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million": {
+      "first_seen": "2026-12-21T14:05:48-05:00",
+      "run_id": "2026-12-21-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information": {
+      "first_seen": "2026-12-21T14:05:48-05:00",
+      "run_id": "2026-12-21-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords": {
+      "first_seen": "2026-12-21T14:05:48-05:00",
+      "run_id": "2026-12-21-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429": {
+      "first_seen": "2026-12-21T14:05:48-05:00",
+      "run_id": "2026-12-21-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-no-action-letter-transitional-treatment-sovereign-exposures-issued-non-domestic": {
+      "first_seen": "2026-12-21T14:05:48-05:00",
+      "run_id": "2026-12-21-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://content.govdelivery.com/accounts/USTREAS/bulletins/4372d4c": {
+      "first_seen": "2026-12-21T14:05:48-05:00",
+      "run_id": "2026-12-21-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://research.checkpoint.com/2026/21st-december-threat-intelligence-report": {
+      "first_seen": "2026-12-21T14:05:48-05:00",
+      "run_id": "2026-12-21-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day": {
+      "first_seen": "2026-12-21T14:05:48-05:00",
+      "run_id": "2026-12-21-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks": {
+      "first_seen": "2026-12-21T14:05:48-05:00",
+      "run_id": "2026-12-21-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

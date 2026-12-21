@@ -125,6 +125,20 @@
   },
   "items": [
     {
+      "id": "c-2c1d5b6d8a",
+      "date": "2026-12-21",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 no confirmed count of affected individuals or loss in headline and lead; page blocked, headline and lead only [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": null,
+      "headline_withheld": true,
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "judged": "live",
+      "run": "2026-12-21-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-3d86aedc72",
       "date": "2026-12-21",
       "section": "executive_visibility",
@@ -151,6 +165,19 @@
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
+      "id": "c-4bba017464",
+      "date": "2026-12-21",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 familiar techniques run at agentic speed (agentic framework use in RS-261106-1800-01); page blocked, lead only [alt EV:E2]",
+      "publication": "Microsoft Threat Intelligence",
+      "headline": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+      "judged": "live",
+      "run": "2026-12-21-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-58f866b154",
       "date": "2026-12-21",
       "section": "regulatory_trajectory",
@@ -174,6 +201,19 @@
       "judged": "live",
       "run": "2026-12-21-1000",
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-85dc807b15",
+      "date": "2026-12-21",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 credential and MFA-code phishing is an established technique; no before to now change stated [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "LastPass warns of new phishing attacks targeting master passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "judged": "live",
+      "run": "2026-12-21-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
       "id": "c-b5b194f740",
@@ -225,6 +265,19 @@
       "judged": "live",
       "run": "2026-12-21-0600",
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-fe57d44e39",
+      "date": "2026-12-21",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 attempted exploitation only, none confirmed in customer environments; no routine-vulnerability exception held [alt EV:E2]",
+      "publication": "Cybersecurity Dive",
+      "headline": "SonicWall flags attempted exploitation of critical SMA 1000 flaw",
+      "url": "https://www.cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429/",
+      "judged": "live",
+      "run": "2026-12-21-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
       "id": "c-66467a8944",
