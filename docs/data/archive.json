@@ -3350,6 +3350,42 @@
       ],
       "backfilled": false,
       "update_of": null
+    },
+    {
+      "id": "RS-261221-1800-01",
+      "timestamp": "2026-12-21T18:00:00-05:00",
+      "section": "regulatory_trajectory",
+      "claim": "New York's financial regulator says insecure APIs are increasingly targeted, including through AI-enabled attacks.",
+      "domains": [
+        "cyber",
+        "ai"
+      ],
+      "source_class": "regulator",
+      "mechanism": "awareness_only",
+      "interpretation": [
+        {
+          "domain": "cyber",
+          "text": "The advisory describes weak authorisation as letting an authenticated user reach another customer's records, and says infrastructure-focused scanning and penetration testing often miss such flaws, so API business-logic weaknesses and undocumented or legacy endpoints sit outside what those established tests cover."
+        },
+        {
+          "domain": "ai",
+          "text": "The advisory says agentic AI speeds up discovery of exposed or undocumented APIs and automates exploitation and data theft, so API exposure moves from an occasional manual finding to a continuous, machine-paced one, amplifying risks that already existed."
+        }
+      ],
+      "validation_question": null,
+      "candidate_issue_statement": null,
+      "awareness_rationale": "The letter lists measures on API inventory, authorisation, testing, monitoring, rate limiting, supplier due diligence and incident response, and sets no deadline, test or reporting duty (AW1). The measures match controls that common security frameworks expect, so the change is emphasis and AI-enabled tempo, not the control set (AW2). What the authority said is public fact about the letter (AW4).",
+      "sources": [
+        {
+          "publication": "New York State Department of Financial Services",
+          "url": "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261221-Cyber-Alert-APIs",
+          "headline": "Cybersecurity Advisory: Cybersecurity Risks Associated with Application Programming Interfaces (APIs)",
+          "published": "2026-12-21",
+          "source_class": "regulator"
+        }
+      ],
+      "backfilled": false,
+      "update_of": null
     }
   ]
 }

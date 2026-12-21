@@ -6864,6 +6864,36 @@
       "run_id": "2026-12-21-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info": {
+      "first_seen": "2026-12-21T18:06:00-05:00",
+      "run_id": "2026-12-21-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users": {
+      "first_seen": "2026-12-21T18:06:00-05:00",
+      "run_id": "2026-12-21-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains": {
+      "first_seen": "2026-12-21T18:06:00-05:00",
+      "run_id": "2026-12-21-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks": {
+      "first_seen": "2026-12-21T18:06:00-05:00",
+      "run_id": "2026-12-21-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261221-Cyber-Alert-APIs": {
+      "first_seen": "2026-12-21T18:06:00-05:00",
+      "run_id": "2026-12-21-1800",
+      "verdict": "published",
+      "item_id": "RS-261221-1800-01"
     }
   }
 }

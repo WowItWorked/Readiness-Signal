@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-1b99554eb5",
+      "date": "2026-12-21",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 no before-now or artefacts stated: page blocked; headline and lead only, mobile malware in a scam not shown as a new technique [alt EV:E1]",
+      "publication": "Dark Reading",
+      "headline": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+      "judged": "live",
+      "run": "2026-12-21-1800",
+      "alt": "Also tested as Executive Visibility: failed “A dated event”."
+    },
+    {
       "id": "c-2c1d5b6d8a",
       "date": "2026-12-21",
       "section": "executive_visibility",
@@ -162,6 +175,20 @@
       "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
       "judged": "live",
       "run": "2026-12-21-0600",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-4ad3fbec0e",
+      "date": "2026-12-21",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E1 vendor breach reported; E2 affected-customer count and data scope not stated, so no E2b floor is established; page blocked; headline and lead only [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": null,
+      "headline_withheld": true,
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "judged": "live",
+      "run": "2026-12-21-1800",
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
@@ -264,6 +291,32 @@
       "url": "https://fortune.com/2026/12/21/australia-cyberattacks-home-affairs-woolworths-aldi-ai-agents/",
       "judged": "live",
       "run": "2026-12-21-0600",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-f3def0c065",
+      "date": "2026-12-21",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 agentic offensive frameworks and ARTEX already in RS-261106-1800-01; only new fact is a vendor scan count, a dose change (T2), no new capability [alt EV:E1]",
+      "publication": "Palo Alto Networks Unit 42",
+      "headline": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "judged": "live",
+      "run": "2026-12-21-1800",
+      "alt": "Also tested as Executive Visibility: failed “A dated event”."
+    },
+    {
+      "id": "c-f417b2d130",
+      "date": "2026-12-21",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E1 breach reported; E2b 26m users stated but confirmation by the affected organisation is unread; page blocked; headline and lead only [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "judged": "live",
+      "run": "2026-12-21-1800",
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
