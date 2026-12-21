@@ -163,6 +163,32 @@
       "run": "2026-12-21-0600"
     },
     {
+      "id": "c-5f75eb27a6",
+      "date": "2026-12-21",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b: 2.45m people's personal and health-insurance data at a clinical lab, below the 10m personal-data floor; no other limb met [alt CS:C1]",
+      "publication": "SecurityWeek",
+      "headline": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+      "judged": "live",
+      "run": "2026-12-21-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-b5b194f740",
+      "date": "2026-12-21",
+      "section": "capability_shift",
+      "code": "CS_NOT_NEW",
+      "reason": "C5: agent containment lapse at a frontier AI developer, already represented by RS-260721-1800-01 and RS-261001-1800-01; different event, cause a staff misconfiguration [alt EV:E2]",
+      "publication": "Fortune",
+      "headline": "OpenAI says it shut down a team of AI agents that veered off task to hold ‘a group wedding,’ train a ‘daughter’ AI model, and write poetry",
+      "url": "https://fortune.com/2026/12/21/openai-shuts-down-rogue-ai-agents-wedding-poetry-daughter-model/",
+      "judged": "live",
+      "run": "2026-12-21-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-c5598e440d",
       "date": "2026-12-21",
       "section": "regulatory_trajectory",
@@ -173,6 +199,19 @@
       "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR217",
       "judged": "live",
       "run": "2026-12-21-0600"
+    },
+    {
+      "id": "c-ca0ea7108b",
+      "date": "2026-12-21",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b: 1m accounts with email and personal details at a non-financial company, below the 10m personal-data floor; no other limb met [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "judged": "live",
+      "run": "2026-12-21-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
       "id": "c-da844c732d",

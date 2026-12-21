@@ -6786,6 +6786,30 @@
       "run_id": "2026-12-21-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts": {
+      "first_seen": "2026-12-21T10:05:43-05:00",
+      "run_id": "2026-12-21-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people": {
+      "first_seen": "2026-12-21T10:05:43-05:00",
+      "run_id": "2026-12-21-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community": {
+      "first_seen": "2026-12-21T10:05:43-05:00",
+      "run_id": "2026-12-21-1000",
+      "verdict": "duplicate",
+      "item_id": null
+    },
+    "https://fortune.com/2026/12/21/openai-shuts-down-rogue-ai-agents-wedding-poetry-daughter-model": {
+      "first_seen": "2026-12-21T10:05:43-05:00",
+      "run_id": "2026-12-21-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
