@@ -125,6 +125,32 @@
   },
   "items": [
     {
+      "id": "c-4e7ef7802d",
+      "date": "2026-12-22",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2d not met: paywalled lead states a $15m amount, below the $25m penalty floor, and the spend commitment is not a penalty; subject is a telecom operator [alt CS:C1]",
+      "publication": "Inside Cybersecurity",
+      "headline": "FCC settles case with AT&T on 2024 data breach, directing $75 million to be spent on beefing up cybersecurity",
+      "url": "https://insidecybersecurity.com/daily-news/fcc-settles-case-att-2024-data-breach-directing-75-million-be-spent-beefing-cybersecurity",
+      "judged": "live",
+      "run": "2026-12-22-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-8c055eb548",
+      "date": "2026-12-22",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 AI agents running intrusions autonomously is established in RS-261106-1800-01 and RS-260225-1800-01; a new actor and target set changes no capability [alt EV:E2]",
+      "publication": "The Record",
+      "headline": "AI agents used in hacking campaign targeting US, European defense industries",
+      "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+      "judged": "live",
+      "run": "2026-12-22-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-aed39d6377",
       "date": "2026-12-22",
       "section": "capability_shift",
@@ -136,6 +162,19 @@
       "judged": "live",
       "run": "2026-12-22-0600",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-af86918254",
+      "date": "2026-12-22",
+      "section": "regulatory_trajectory",
+      "code": "RT_INSTRUMENT_INELIGIBLE",
+      "reason": "R1 decision on one provider's appeal against its own designation is addressed to one firm, not a rule, guidance or consultation",
+      "publication": "European Securities and Markets Authority",
+      "headline": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-22-1000"
     },
     {
       "id": "c-1b99554eb5",

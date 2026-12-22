@@ -3386,6 +3386,54 @@
       ],
       "backfilled": false,
       "update_of": null
+    },
+    {
+      "id": "RS-261222-1000-01",
+      "timestamp": "2026-12-22T10:00:00-05:00",
+      "section": "capability_shift",
+      "claim": "Ivanti says AI-driven attackers took stored customer credentials and it suspended its cloud service-management platform.",
+      "domains": [
+        "third_party",
+        "cyber",
+        "ai"
+      ],
+      "source_class": "news",
+      "mechanism": "awareness_only",
+      "interpretation": [
+        {
+          "domain": "third_party",
+          "text": "A multi-tenant service-desk supplier held customers' application credentials, so one supplier compromise became a route into separate customer environments; per-supplier assessments do not capture credentials stored on the supplier's side."
+        },
+        {
+          "domain": "cyber",
+          "text": "Microsoft reports sign-ins by integration service principals that need no interactive user, so user-centred controls such as multi-factor authentication are not part of that access path; detection depends on watching service principal activity."
+        },
+        {
+          "domain": "ai",
+          "text": "Ivanti and Microsoft attribute the activity to automated, AI-enabled tooling, with ARTEX named by Ivanti, used to accelerate reconnaissance across mailboxes and directory data; the sources describe tempo rather than a new technique."
+        }
+      ],
+      "validation_question": null,
+      "candidate_issue_statement": null,
+      "awareness_rationale": "Delegated supplier credentials used against customers' tenants is a failure mode already seen in earlier supplier compromises, so it falls under third-party access and credential-management controls that frameworks and supervisors expect. The vendor reports a handful of affected customers and no zero-day. This changes if exploitation is confirmed beyond that handful or shown to defeat credential rotation.",
+      "sources": [
+        {
+          "publication": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+          "headline": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+          "published": "2026-12-22",
+          "source_class": "news"
+        },
+        {
+          "publication": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+          "headline": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+          "published": "2026-12-22",
+          "source_class": "news"
+        }
+      ],
+      "backfilled": false,
+      "update_of": null
     }
   ]
 }
