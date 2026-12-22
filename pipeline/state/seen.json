@@ -6948,6 +6948,24 @@
       "run_id": "2026-12-22-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442": {
+      "first_seen": "2026-12-22T14:05:42-05:00",
+      "run_id": "2026-12-22-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials": {
+      "first_seen": "2026-12-22T14:05:42-05:00",
+      "run_id": "2026-12-22-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429": {
+      "first_seen": "2026-12-22T14:05:42-05:00",
+      "run_id": "2026-12-22-1400",
+      "verdict": "duplicate",
+      "item_id": null
     }
   }
 }

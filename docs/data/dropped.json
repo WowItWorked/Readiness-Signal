@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-2257e82fb5",
+      "date": "2026-12-22",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 known-exploited listing of a workflow-platform flaw; no cs_routine_vuln_exceptions limb shown (no pre-patch, identity-control, persistence or edge-appliance evidence) [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-138442: ServiceNow ServiceNow AI Platform — ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442",
+      "judged": "live",
+      "run": "2026-12-22-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-4e7ef7802d",
       "date": "2026-12-22",
       "section": "executive_visibility",
@@ -175,6 +188,19 @@
       "more_sources": 1,
       "judged": "live",
       "run": "2026-12-22-1000"
+    },
+    {
+      "id": "c-fd0eed2b0d",
+      "date": "2026-12-22",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 malware-laden packages ranked high in a public agent-skills registry is an established supply-chain technique; no financial-sector shift stated [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "judged": "live",
+      "run": "2026-12-22-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
       "id": "c-1b99554eb5",
