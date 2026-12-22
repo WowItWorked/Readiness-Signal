@@ -190,6 +190,18 @@
       "run": "2026-12-22-1000"
     },
     {
+      "id": "c-bc70a45554",
+      "date": "2026-12-22",
+      "section": "regulatory_trajectory",
+      "code": "RT_INSTRUMENT_INELIGIBLE",
+      "reason": "R1f appeal-board decision on one provider's designation challenge; addressed to a single firm, no general obligation or direction",
+      "publication": "EIOPA",
+      "headline": "Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation",
+      "url": "https://www.eiopa.europa.eu/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation-2026-12-22_en",
+      "judged": "live",
+      "run": "2026-12-22-1800"
+    },
+    {
       "id": "c-fd0eed2b0d",
       "date": "2026-12-22",
       "section": "capability_shift",

@@ -6966,6 +6966,12 @@
       "run_id": "2026-12-22-1400",
       "verdict": "duplicate",
       "item_id": null
+    },
+    "https://www.eiopa.europa.eu/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation-2026-12-22_en": {
+      "first_seen": "2026-12-22T18:05:40-05:00",
+      "run_id": "2026-12-22-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
