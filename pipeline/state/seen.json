@@ -7014,6 +7014,18 @@
       "run_id": "2026-12-23-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://therecord.media/moneygram-new-york-state-5-million-settlement": {
+      "first_seen": "2026-12-23T18:05:58-05:00",
+      "run_id": "2026-12-23-1800",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal": {
+      "first_seen": "2026-12-23T18:05:58-05:00",
+      "run_id": "2026-12-23-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

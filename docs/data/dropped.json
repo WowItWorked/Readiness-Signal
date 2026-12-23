@@ -150,6 +150,19 @@
       "run": "2026-12-23-1400"
     },
     {
+      "id": "c-31a63791d2",
+      "date": "2026-12-23",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2d $5m state penalty under $25m floor; E3 one security trade outlet read, authority page not opened; not a near-miss [alt CS:C1]",
+      "publication": "The Record",
+      "headline": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "judged": "live",
+      "run": "2026-12-23-1800",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-4270f7b195",
       "date": "2026-12-23",
       "section": "executive_visibility",
@@ -199,6 +212,19 @@
       "judged": "live",
       "run": "2026-12-23-0600",
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-d8bcaab977",
+      "date": "2026-12-23",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 agent-run intrusions against financial firms already in RS-261106-1800-01 and RS-261002-1800-01; cost and misalignment details are dose, not capability; vendor-only counts [alt EV:E1]",
+      "publication": "Microsoft Threat Intelligence",
+      "headline": "Behind the prompts: What agentic attackers’ own conversations reveal",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "judged": "live",
+      "run": "2026-12-23-1800",
+      "alt": "Also tested as Executive Visibility: failed “A dated event”."
     },
     {
       "id": "c-2257e82fb5",
