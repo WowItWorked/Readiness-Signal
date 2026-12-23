@@ -151,6 +151,18 @@
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
+      "id": "c-793ae55734",
+      "date": "2026-12-23",
+      "section": null,
+      "code": "GL_INSUFFICIENT_SUBSTANCE",
+      "reason": "G11 page blocked; headline and lead only: vendor monthly report names product families and AI-assisted exploitation, no specific flaw, count, technique or artefact to test",
+      "publication": "BleepingComputer",
+      "headline": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "judged": "live",
+      "run": "2026-12-23-1000"
+    },
+    {
       "id": "c-ba9bff6411",
       "date": "2026-12-23",
       "section": "capability_shift",

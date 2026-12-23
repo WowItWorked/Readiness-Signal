@@ -7002,6 +7002,12 @@
       "run_id": "2026-12-23-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks": {
+      "first_seen": "2026-12-23T10:05:41-05:00",
+      "run_id": "2026-12-23-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
