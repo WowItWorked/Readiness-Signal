@@ -125,6 +125,58 @@
   },
   "items": [
     {
+      "id": "c-146517d8f7",
+      "date": "2026-12-23",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 exploited zero-day is routine; no cs_routine_vuln_exceptions limb shown; page blocked; headline and lead only [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "judged": "live",
+      "run": "2026-12-23-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-4270f7b195",
+      "date": "2026-12-23",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b personal data of thousands of advisors, below both data floors; no outage, loss or official action [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "judged": "live",
+      "run": "2026-12-23-0600",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-ba9bff6411",
+      "date": "2026-12-23",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 known-exploited zero-day with urgent patch call is routine; no exception limb shown; page blocked; headline and lead only [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "judged": "live",
+      "run": "2026-12-23-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-cdadae4a36",
+      "date": "2026-12-23",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b lead says 'may' have exposed up to 27.57m records, not a confirmed count of people; page blocked; headline and lead only [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "judged": "live",
+      "run": "2026-12-23-0600",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-2257e82fb5",
       "date": "2026-12-22",
       "section": "capability_shift",

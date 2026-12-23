@@ -6972,6 +6972,36 @@
       "run_id": "2026-12-22-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks": {
+      "first_seen": "2026-12-23T06:05:46-05:00",
+      "run_id": "2026-12-23-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records": {
+      "first_seen": "2026-12-23T06:05:46-05:00",
+      "run_id": "2026-12-23-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day": {
+      "first_seen": "2026-12-23T06:05:46-05:00",
+      "run_id": "2026-12-23-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info": {
+      "first_seen": "2026-12-23T06:05:46-05:00",
+      "run_id": "2026-12-23-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist": {
+      "first_seen": "2026-12-23T06:05:46-05:00",
+      "run_id": "2026-12-23-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
