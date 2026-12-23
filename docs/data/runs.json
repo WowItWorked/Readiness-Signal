@@ -12929,6 +12929,47 @@
         "awareness_only": 0
       },
       "notes": "source: fed-testimony feed carries implausible 1899 dates, 3 entries skipped"
+    },
+    {
+      "run_id": "2026-12-23-1400",
+      "slot": "2026-12-23T14:00:00-05:00",
+      "started_at": "2026-12-23T14:05:56-05:00",
+      "finished_at": "2026-12-23T14:06:32-05:00",
+      "status": "silent",
+      "items": [],
+      "threshold_level": "high",
+      "funnel": {
+        "sources_ok": 156,
+        "sources_failed": 17,
+        "fetched": 4443,
+        "in_window": 190,
+        "unseen": 186,
+        "stage1_pass": 1,
+        "stage2_pass": 0,
+        "dedup_dropped": 0,
+        "published": 0
+      },
+      "stage2_by_section": {
+        "executive_visibility": {
+          "tested": 0,
+          "passed": 0
+        },
+        "capability_shift": {
+          "tested": 0,
+          "passed": 0
+        },
+        "regulatory_trajectory": {
+          "tested": 0,
+          "passed": 0
+        }
+      },
+      "mechanism_distribution": {
+        "candidate_issue": 0,
+        "kri_kpi": 0,
+        "praf_coverage": 0,
+        "awareness_only": 0
+      },
+      "notes": "source: techcrunch-security page blocked, headline and lead only"
     }
   ]
 }

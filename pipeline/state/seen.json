@@ -7008,6 +7008,12 @@
       "run_id": "2026-12-23-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": {
+      "first_seen": "2026-12-23T14:05:56-05:00",
+      "run_id": "2026-12-23-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
