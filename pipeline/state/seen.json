@@ -7056,6 +7056,12 @@
       "run_id": "2026-12-24-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people": {
+      "first_seen": "2026-12-24T18:05:55-05:00",
+      "run_id": "2026-12-24-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

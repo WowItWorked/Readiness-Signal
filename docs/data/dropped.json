@@ -163,6 +163,19 @@
       "run": "2026-12-24-1000"
     },
     {
+      "id": "c-a6fe285158",
+      "date": "2026-12-24",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b personal data of 1.1m people, below both data floors; no outage, loss or official action; E4 non-financial, mechanism undisclosed [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "judged": "live",
+      "run": "2026-12-24-1800",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-eb23ca9653",
       "date": "2026-12-24",
       "section": "executive_visibility",
