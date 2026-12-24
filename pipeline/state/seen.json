@@ -7026,6 +7026,36 @@
       "run_id": "2026-12-23-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks": {
+      "first_seen": "2026-12-24T10:05:53-05:00",
+      "run_id": "2026-12-24-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers": {
+      "first_seen": "2026-12-24T10:05:53-05:00",
+      "run_id": "2026-12-24-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk": {
+      "first_seen": "2026-12-24T10:05:53-05:00",
+      "run_id": "2026-12-24-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://insidecybersecurity.com/daily-news/microsoft-identifies-rising-threat-malicious-use-cyberstrikeai-agentic-offensive": {
+      "first_seen": "2026-12-24T10:05:53-05:00",
+      "run_id": "2026-12-24-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261224-3": {
+      "first_seen": "2026-12-24T10:05:53-05:00",
+      "run_id": "2026-12-24-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

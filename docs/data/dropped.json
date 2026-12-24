@@ -125,6 +125,57 @@
   },
   "items": [
     {
+      "id": "c-2429bf1d68",
+      "date": "2026-12-24",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 actors using an open-source agentic framework to automate attack stages; established tool, no financial-sector campaign or new capability stated (paywalled; lead only) [alt EV:E2]",
+      "publication": "Inside Cybersecurity",
+      "headline": "Microsoft identifies rising threat from malicious use of ‘CyberStrikeAI’ agentic offensive framework",
+      "url": "https://insidecybersecurity.com/daily-news/microsoft-identifies-rising-threat-malicious-use-cyberstrikeai-agentic-offensive",
+      "judged": "live",
+      "run": "2026-12-24-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-6abdb8cfb1",
+      "date": "2026-12-24",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 zero-day exploitation of print-management servers; no listed exception shown in headline and lead (page blocked; headline and lead only) [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "judged": "live",
+      "run": "2026-12-24-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-722e1f9a40",
+      "date": "2026-12-24",
+      "section": "regulatory_trajectory",
+      "code": "RT_INSTRUMENT_INELIGIBLE",
+      "reason": "R1 public-education scam-awareness campaign by a Hong Kong authority; no guidance, consultation or expectation for firms, not an in-scope instrument",
+      "publication": "Hong Kong Monetary Authority (HKMA)",
+      "headline": "HKMA launches new Christmas anti-scam campaign to alert public against “socially engineered scams”",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261224-3/",
+      "judged": "live",
+      "run": "2026-12-24-1000"
+    },
+    {
+      "id": "c-eb23ca9653",
+      "date": "2026-12-24",
+      "section": "executive_visibility",
+      "code": "EV_NO_PROMINENCE",
+      "reason": "E3 one security trade-press page, blocked, no general or business outlet opened; E4 also unmet: third-party analytics breach at a restaurant chain, mechanism undisclosed [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "judged": "live",
+      "run": "2026-12-24-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-146517d8f7",
       "date": "2026-12-23",
       "section": "capability_shift",
