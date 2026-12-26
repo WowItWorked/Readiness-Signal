@@ -7074,6 +7074,12 @@
       "run_id": "2026-12-26-1400",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": {
+      "first_seen": "2026-12-26T18:05:53-05:00",
+      "run_id": "2026-12-26-1800",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
