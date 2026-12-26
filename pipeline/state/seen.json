@@ -7062,6 +7062,12 @@
       "run_id": "2026-12-24-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b": {
+      "first_seen": "2026-12-26T06:05:44-05:00",
+      "run_id": "2026-12-26-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

@@ -125,6 +125,18 @@
   },
   "items": [
     {
+      "id": "c-f520e138a2",
+      "date": "2026-12-26",
+      "section": null,
+      "code": "GL_PAYWALL_INSUFFICIENT",
+      "reason": "G11 paywalled report; headline and lead state too few facts to test any section, and the FBI loss figure it cites dates from an earlier disruption announcement",
+      "publication": "The Wall Street Journal",
+      "headline": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?mod=rss_Technology",
+      "judged": "live",
+      "run": "2026-12-26-0600"
+    },
+    {
       "id": "c-2429bf1d68",
       "date": "2026-12-24",
       "section": "capability_shift",
