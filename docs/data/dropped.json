@@ -125,6 +125,20 @@
   },
   "items": [
     {
+      "id": "c-7139de57a9",
+      "date": "2026-12-26",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 loss not confirmed at headline and lead (withdrawals reported, no confirmed loss figure); E3 and E4 unestablished (page blocked, mechanism undisclosed) [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": null,
+      "headline_withheld": true,
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "judged": "live",
+      "run": "2026-12-26-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-f520e138a2",
       "date": "2026-12-26",
       "section": null,
