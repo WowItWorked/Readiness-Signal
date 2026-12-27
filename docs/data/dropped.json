@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-2d4b25cc82",
+      "date": "2026-12-27",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b: fewer than 25,000 people, below both data floors (1m); E2 and E3 not met, so not a near-miss [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "judged": "live",
+      "run": "2026-12-27-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-61370bd397",
       "date": "2026-12-26",
       "section": null,

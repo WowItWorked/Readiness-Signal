@@ -7080,6 +7080,18 @@
       "run_id": "2026-12-26-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers": {
+      "first_seen": "2026-12-27T14:05:43-05:00",
+      "run_id": "2026-12-27-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert": {
+      "first_seen": "2026-12-27T14:05:43-05:00",
+      "run_id": "2026-12-27-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
