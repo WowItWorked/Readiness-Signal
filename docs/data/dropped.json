@@ -177,6 +177,18 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-a202cce9e8",
+      "date": "2026-12-28",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 critical flaw in a self-hosted service-management tool exploited after public exploit code; no cs_routine_vuln_exceptions limb shown; single trade-press report, no authority or general outlet",
+      "publication": "BleepingComputer",
+      "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "judged": "live",
+      "run": "2026-12-28-1800"
+    },
+    {
       "id": "c-a2ebae92ba",
       "date": "2026-12-28",
       "section": null,
