@@ -7128,6 +7128,30 @@
       "run_id": "2026-12-28-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654": {
+      "first_seen": "2026-12-28T14:05:48-05:00",
+      "run_id": "2026-12-28-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://therecord.media/coinbase-crypto-theft-cyberattack": {
+      "first_seen": "2026-12-28T14:05:48-05:00",
+      "run_id": "2026-12-28-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach": {
+      "first_seen": "2026-12-28T14:05:48-05:00",
+      "run_id": "2026-12-28-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": {
+      "first_seen": "2026-12-28T14:05:48-05:00",
+      "run_id": "2026-12-28-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

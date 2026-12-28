@@ -125,6 +125,45 @@
   },
   "items": [
     {
+      "id": "c-1601dee3a8",
+      "date": "2026-12-28",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2c: $84m is blockchain analysts' tally; the affected party calls it a small amount of corporate cash, so no confirmed loss; cause a bespoke deposit bug [alt CS:C1]",
+      "publication": "The Record",
+      "headline": null,
+      "headline_withheld": true,
+      "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "judged": "live",
+      "run": "2026-12-28-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-26bdf62190",
+      "date": "2026-12-28",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2b: affected count and provider-wide secrets exposure not stated; page blocked; headline and lead only [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "judged": "live",
+      "run": "2026-12-28-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-61af0db562",
+      "date": "2026-12-28",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: known-exploited listing alone; no second exploited flaw in the product line within 30 days, no pre-patch exploitation, no sector statement by an authority",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-152654: SonicWall SMA1000 Appliances — SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654",
+      "judged": "live",
+      "run": "2026-12-28-1400"
+    },
+    {
       "id": "c-73350049cd",
       "date": "2026-12-28",
       "section": "capability_shift",
