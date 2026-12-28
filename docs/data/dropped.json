@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-73350049cd",
+      "date": "2026-12-28",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: exploited zero-days in print-management software, patches due 28 Dec; no exception shown (pre-patch length and mass exploitation not stated; page blocked, headline and lead only) [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "judged": "live",
+      "run": "2026-12-28-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-2d4b25cc82",
       "date": "2026-12-27",
       "section": "executive_visibility",
