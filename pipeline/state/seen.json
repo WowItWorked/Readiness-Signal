@@ -7104,6 +7104,30 @@
       "run_id": "2026-12-28-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://research.checkpoint.com/2026/28th-december-threat-intelligence-report-2": {
+      "first_seen": "2026-12-28T10:05:50-05:00",
+      "run_id": "2026-12-28-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268": {
+      "first_seen": "2026-12-28T10:05:50-05:00",
+      "run_id": "2026-12-28-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267": {
+      "first_seen": "2026-12-28T10:05:50-05:00",
+      "run_id": "2026-12-28-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting": {
+      "first_seen": "2026-12-28T10:05:50-05:00",
+      "run_id": "2026-12-28-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

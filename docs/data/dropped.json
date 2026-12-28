@@ -138,6 +138,30 @@
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
+      "id": "c-a2ebae92ba",
+      "date": "2026-12-28",
+      "section": null,
+      "code": "GL_INSTITUTION_POSITION",
+      "reason": "G10 monetary penalty on one cooperative bank for KYC non-compliance, deficiencies stated only in general terms",
+      "publication": "Reserve Bank of India (RBI)",
+      "headline": "Reserve Bank of India imposes monetary penalty on Wardha District Central Co-operative Bank Ltd., Maharashtra",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64267",
+      "judged": "live",
+      "run": "2026-12-28-1000"
+    },
+    {
+      "id": "c-cb817a09c3",
+      "date": "2026-12-28",
+      "section": null,
+      "code": "GL_INSTITUTION_POSITION",
+      "reason": "G10 monetary penalty on one cooperative bank for KYC non-compliance, deficiencies stated only in general terms",
+      "publication": "Reserve Bank of India (RBI)",
+      "headline": "Reserve Bank of India imposes monetary penalty on Udhamsinghnagar District Cooperative Bank Ltd., Rudrapur, Uttarakhand",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64268",
+      "judged": "live",
+      "run": "2026-12-28-1000"
+    },
+    {
       "id": "c-2d4b25cc82",
       "date": "2026-12-27",
       "section": "executive_visibility",
