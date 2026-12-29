@@ -151,6 +151,19 @@
       "alt": "Also tested as Capability & Control Shift: failed “More than a routine vulnerability”."
     },
     {
+      "id": "c-3e3d268b51",
+      "date": "2026-12-29",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 fails: AI model code taken via an employee credential; no personal-data count, loss, disruption or keys at a sector provider stated; page blocked, headline and lead only [alt CS:C1]",
+      "publication": "CNBC",
+      "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "judged": "live",
+      "run": "2026-12-29-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-6728a53f02",
       "date": "2026-12-29",
       "section": "executive_visibility",
