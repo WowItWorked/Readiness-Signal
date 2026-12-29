@@ -164,6 +164,19 @@
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
+      "id": "c-50ff8fd411",
+      "date": "2026-12-29",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: exploited RCE flaw in an open-source AI agent project; exploitation alone is routine, no listed exception holds; C1-C5 not assessed [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "judged": "live",
+      "run": "2026-12-29-1800",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-6728a53f02",
       "date": "2026-12-29",
       "section": "executive_visibility",
