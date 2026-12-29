@@ -125,6 +125,45 @@
   },
   "items": [
     {
+      "id": "c-0390634e10",
+      "date": "2026-12-29",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "R3 unmet: consumer warning and survey repeat the AI-agent signal already archived as RS-261130-0600-01; sets no expectation on firms; D5 borderline",
+      "publication": "Financial Conduct Authority",
+      "headline": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+      "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+      "judged": "live",
+      "run": "2026-12-29-0600"
+    },
+    {
+      "id": "c-04e6f5c442",
+      "date": "2026-12-29",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 unmet: no public statement that the provider is used by many institutions; page blocked, headline and lead only; E3 would also fail, trade press only [alt CS:C6]",
+      "publication": "BleepingComputer",
+      "headline": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "more_sources": 1,
+      "judged": "live",
+      "run": "2026-12-29-0600",
+      "alt": "Also tested as Capability & Control Shift: failed “More than a routine vulnerability”."
+    },
+    {
+      "id": "c-ff2e8fa86f",
+      "date": "2026-12-29",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 routine: exploited flaw with a patch and a known-exploited listing; no exception evidenced in headline and lead; page blocked, headline and lead only [alt EV:E2]",
+      "publication": "BleepingComputer",
+      "headline": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "judged": "live",
+      "run": "2026-12-29-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-1601dee3a8",
       "date": "2026-12-28",
       "section": "executive_visibility",

@@ -7158,6 +7158,30 @@
       "run_id": "2026-12-28-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks": {
+      "first_seen": "2026-12-29T06:05:51-05:00",
+      "run_id": "2026-12-29-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability": {
+      "first_seen": "2026-12-29T06:05:51-05:00",
+      "run_id": "2026-12-29-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach": {
+      "first_seen": "2026-12-29T06:05:51-05:00",
+      "run_id": "2026-12-29-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf": {
+      "first_seen": "2026-12-29T06:05:51-05:00",
+      "run_id": "2026-12-29-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }
