@@ -7182,6 +7182,24 @@
       "run_id": "2026-12-29-0600",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach": {
+      "first_seen": "2026-12-29T10:05:54-05:00",
+      "run_id": "2026-12-29-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach": {
+      "first_seen": "2026-12-29T10:05:54-05:00",
+      "run_id": "2026-12-29-1000",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://therecord.media/citrix-cyberattack-breach-cloud": {
+      "first_seen": "2026-12-29T10:05:54-05:00",
+      "run_id": "2026-12-29-1000",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

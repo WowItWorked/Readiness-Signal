@@ -151,6 +151,45 @@
       "alt": "Also tested as Capability & Control Shift: failed “More than a routine vulnerability”."
     },
     {
+      "id": "c-6728a53f02",
+      "date": "2026-12-29",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 fails: $7m state settlement for a 2025 healthcare breach is below the $25m E2d floor; the breach itself is not dated in the window (G7) and no financial institution is involved [alt CS:C5]",
+      "publication": "The Record",
+      "headline": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+      "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+      "judged": "live",
+      "run": "2026-12-29-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “Novelty”."
+    },
+    {
+      "id": "c-a867c9b175",
+      "date": "2026-12-29",
+      "section": "executive_visibility",
+      "code": "EV_NO_PROMINENCE",
+      "reason": "E3 fails: cloud device-management breach covered only by security trade press (4 outlets), no general or business outlet found (search: Reuters, Bloomberg, WSJ, BBC) [alt CS:C1]",
+      "publication": "The Record",
+      "headline": "Citrix says breach exposed customers’ device management credentials",
+      "url": "https://therecord.media/citrix-cyberattack-breach-cloud",
+      "judged": "live",
+      "run": "2026-12-29-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-b90e212675",
+      "date": "2026-12-29",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 fails: stolen AI model code from a cloud test environment; no personal data, secrets, loss or disruption stated; page blocked; headline and lead only [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "judged": "live",
+      "run": "2026-12-29-1000",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-ff2e8fa86f",
       "date": "2026-12-29",
       "section": "capability_shift",
