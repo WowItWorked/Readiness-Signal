@@ -163,6 +163,19 @@
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
+      "id": "c-8a4f9e7448",
+      "date": "2026-12-30",
+      "section": "capability_shift",
+      "code": "CS_NO_SPECIFIC_CHANGE",
+      "reason": "C1 AI agents ran known flaws, default and leaked credentials: established techniques, tool adoption only; AI-agent campaigns reported earlier in Dec [alt EV:E2]",
+      "publication": "The Record",
+      "headline": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+      "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+      "judged": "live",
+      "run": "2026-12-30-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-fabb4d2b69",
       "date": "2026-12-30",
       "section": "executive_visibility",
