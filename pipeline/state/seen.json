@@ -7254,6 +7254,24 @@
       "run_id": "2026-12-30-1000",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities": {
+      "first_seen": "2026-12-30T14:05:48-05:00",
+      "run_id": "2026-12-30-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack": {
+      "first_seen": "2026-12-30T14:05:48-05:00",
+      "run_id": "2026-12-30-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149566": {
+      "first_seen": "2026-12-30T14:05:48-05:00",
+      "run_id": "2026-12-30-1400",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

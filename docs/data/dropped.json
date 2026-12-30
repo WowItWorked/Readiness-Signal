@@ -163,6 +163,32 @@
       "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
     },
     {
+      "id": "c-6948964bf4",
+      "date": "2026-12-30",
+      "section": "capability_shift",
+      "code": "CS_MECHANISM_UNKNOWN",
+      "reason": "C1: breach of an AI developer's test environment; technique undisclosed beyond a credential flaw, weights not confirmed taken [alt EV:E4]",
+      "publication": "Fortune",
+      "headline": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack",
+      "url": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/",
+      "judged": "live",
+      "run": "2026-12-30-1400",
+      "alt": "Also tested as Executive Visibility: failed “Relevance to financial services”."
+    },
+    {
+      "id": "c-6eec068917",
+      "date": "2026-12-30",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: known-exploited listings only; no escalation signal established from readable public evidence [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "judged": "live",
+      "run": "2026-12-30-1400",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-8a4f9e7448",
       "date": "2026-12-30",
       "section": "capability_shift",
@@ -173,6 +199,19 @@
       "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
       "judged": "live",
       "run": "2026-12-30-1000",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-ace93a352c",
+      "date": "2026-12-30",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6: KEV listing of an authenticated admin-only command injection; no exception holds [alt EV:E2]",
+      "publication": "CISA",
+      "headline": "CISA KEV adds CVE-2026-149566: Broadcom VMware vCenter — Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149566",
+      "judged": "live",
+      "run": "2026-12-30-1400",
       "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
     },
     {
