@@ -7218,6 +7218,36 @@
       "run_id": "2026-12-29-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks": {
+      "first_seen": "2026-12-30T06:05:48-05:00",
+      "run_id": "2026-12-30-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html": {
+      "first_seen": "2026-12-30T06:05:48-05:00",
+      "run_id": "2026-12-30-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people": {
+      "first_seen": "2026-12-30T06:05:48-05:00",
+      "run_id": "2026-12-30-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288": {
+      "first_seen": "2026-12-30T06:05:48-05:00",
+      "run_id": "2026-12-30-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3": {
+      "first_seen": "2026-12-30T06:05:48-05:00",
+      "run_id": "2026-12-30-0600",
+      "verdict": "dropped",
+      "item_id": null
     }
   }
 }

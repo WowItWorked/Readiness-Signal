@@ -125,6 +125,57 @@
   },
   "items": [
     {
+      "id": "c-0a02926d14",
+      "date": "2026-12-30",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 first: exploited flaw in an AI agent package, fix in source but not in the package release; no exception shown (page blocked; headline and lead only). not a near-miss [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "judged": "live",
+      "run": "2026-12-30-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
+      "id": "c-0b54eae69e",
+      "date": "2026-12-30",
+      "section": "regulatory_trajectory",
+      "code": "RT_NO_DIRECTION",
+      "reason": "R3: periodic financial stability report keeps the direction test; cyber and AI risk restated as known concerns with no new area, intention or expectation",
+      "publication": "Reserve Bank of India (RBI)",
+      "headline": "RBI releases the Financial Stability Report, December 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
+      "judged": "live",
+      "run": "2026-12-30-0600"
+    },
+    {
+      "id": "c-5e6124fca3",
+      "date": "2026-12-30",
+      "section": "executive_visibility",
+      "code": "EV_NO_PROMINENCE",
+      "reason": "E3: only a security trade outlet collected, no general or business outlet established; E4 also unmet (access route undisclosed; page blocked; headline and lead only) [alt CS:C1]",
+      "publication": "SecurityWeek",
+      "headline": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "judged": "live",
+      "run": "2026-12-30-0600",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
+      "id": "c-fabb4d2b69",
+      "date": "2026-12-30",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2c: about $20m across four attacks on banks, below the $25m single-event and $100m campaign floors; no authority confirmation (page blocked; headline and lead only) [alt CS:C1]",
+      "publication": "CNBC",
+      "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "judged": "live",
+      "run": "2026-12-30-0600",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-0390634e10",
       "date": "2026-12-29",
       "section": "regulatory_trajectory",

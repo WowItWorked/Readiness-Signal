@@ -8,6 +8,17 @@
   ],
   "items": [
     {
+      "id": "c-bacc0ab6b5",
+      "date": "2026-12-30",
+      "jurisdiction": "Hong Kong",
+      "signal": "HKMA; R3 on-topic: practice guide on AI-driven cyber risk from an authority-convened task force; R4 AI-driven cyber risk practices and AI cyber-defence use cases",
+      "publication": "Hong Kong Monetary Authority (HKMA)",
+      "headline": "Joint Task Force on A.I.-driven Cyber Risks releases public resources to enhance cyber resilience",
+      "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/",
+      "judged": "live",
+      "run": "2026-12-30-0600"
+    },
+    {
       "id": "c-13ec0b4028",
       "date": "2026-12-21",
       "jurisdiction": "Hong Kong",
