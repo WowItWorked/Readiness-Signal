@@ -150,6 +150,19 @@
       "run": "2026-12-30-0600"
     },
     {
+      "id": "c-34a7d924ec",
+      "date": "2026-12-30",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E1 dated disclosure; E2 no limb met: stolen AI model code via a staff credential, no personal data, loss, disruption or order [alt CS:C1]",
+      "publication": "The Hill",
+      "headline": "Schumer calls for AI guardrails after Google data breach",
+      "url": "https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/",
+      "judged": "live",
+      "run": "2026-12-30-1800",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-5e6124fca3",
       "date": "2026-12-30",
       "section": "executive_visibility",
