@@ -7338,6 +7338,18 @@
       "run_id": "2026-12-31-0600",
       "verdict": "published",
       "item_id": "RS-261231-0600-01"
+    },
+    "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach": {
+      "first_seen": "2026-12-31T14:05:41-05:00",
+      "run_id": "2026-12-31-1400",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261231-Accelerated-Migration-of-Specific-Cryptographic-Algorithms-to-Post-Quantum-Cryptography": {
+      "first_seen": "2026-12-31T14:05:41-05:00",
+      "run_id": "2026-12-31-1400",
+      "verdict": "published",
+      "item_id": "RS-261231-1400-01"
     }
   }
 }

@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-543b938e5a",
+      "date": "2026-12-31",
+      "section": "executive_visibility",
+      "code": "EV_BELOW_FLOOR",
+      "reason": "E2 no limb met: stolen AI model code, with no personal data, loss, outage or authority action in headline or lead; page unread (bot wall) [alt CS:C1]",
+      "publication": "BleepingComputer",
+      "headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "judged": "live",
+      "run": "2026-12-31-1400",
+      "alt": "Also tested as Capability & Control Shift: failed “A specific change”."
+    },
+    {
       "id": "c-f0a0960fb4",
       "date": "2026-12-31",
       "section": "capability_shift",

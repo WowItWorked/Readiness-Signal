@@ -3482,6 +3482,42 @@
       ],
       "backfilled": false,
       "update_of": null
+    },
+    {
+      "id": "RS-261231-1400-01",
+      "timestamp": "2026-12-31T14:00:00-05:00",
+      "section": "regulatory_trajectory",
+      "claim": "New York's financial regulator tells firms to prioritise migrating cryptographic algorithms that a federal statement says may be AI-vulnerable.",
+      "domains": [
+        "cyber",
+        "third_party"
+      ],
+      "source_class": "regulator",
+      "mechanism": "awareness_only",
+      "interpretation": [
+        {
+          "domain": "cyber",
+          "text": "The letter names four groups of algorithms: DSA, deprecated Diffie-Hellman groups, pairing-based elliptic-curve cryptography and prime-field curves other than P-384 and P-521, including P-256 and Ed25519. A wide range of common signature and key-exchange schemes therefore enters scope for accelerated migration, with the letter pointing to revised NIST timelines."
+        },
+        {
+          "domain": "third_party",
+          "text": "The letter extends the search for the listed algorithms to systems managed by third-party service providers and asks that migration plans account for those providers' readiness, so supplier cryptography is read alongside an organisation's own systems."
+        }
+      ],
+      "validation_question": null,
+      "candidate_issue_statement": null,
+      "awareness_rationale": "The letter lists four algorithm groups and four steps: reassess exposure, prioritise mitigation, revisit migration plans and escalate material risks. It sets no deadline, test or reporting duty (AW1). It builds on a federal joint statement and revised NIST timelines, and the answer to what it says is the letter's own public text (AW4). This changes if the authority sets a dated migration requirement.",
+      "sources": [
+        {
+          "publication": "New York State Department of Financial Services",
+          "url": "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261231-Accelerated-Migration-of-Specific-Cryptographic-Algorithms-to-Post-Quantum-Cryptography",
+          "headline": "Cybersecurity Alert: Accelerated Migration of Specific Cryptographic Algorithms to Post-Quantum Cryptography",
+          "published": "2026-12-31",
+          "source_class": "regulator"
+        }
+      ],
+      "backfilled": false,
+      "update_of": null
     }
   ]
 }
