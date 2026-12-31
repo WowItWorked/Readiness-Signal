@@ -3434,6 +3434,54 @@
       ],
       "backfilled": false,
       "update_of": null
+    },
+    {
+      "id": "RS-261231-0600-01",
+      "timestamp": "2026-12-31T06:00:00-05:00",
+      "section": "executive_visibility",
+      "claim": "A shared banking IT provider suspended client banks' online banking for days after a cyberattack, its chief executive says.",
+      "domains": [
+        "resilience",
+        "third_party"
+      ],
+      "source_class": "news",
+      "mechanism": "kri_kpi",
+      "interpretation": [
+        {
+          "domain": "resilience",
+          "text": "Digital channels at several banks went offline together for days because they ran through one provider, and the provider chose to close foreign access and apps as a precaution. The duration tests any stated impact tolerance for online banking."
+        },
+        {
+          "domain": "third_party",
+          "text": "Concentration in one IT provider turned a single provider-side shutdown into simultaneous outages across institutions. The Record reports 18 or more banks across six European countries limited online services within a fortnight, some after breaches and some as a precaution."
+        }
+      ],
+      "validation_question": "Is the share of the organisation's digital-channel users served through a single external IT provider measured, set against impact tolerances, and reported to the head of operational resilience?",
+      "candidate_issue_statement": "If no indicator tracks the share of digital-channel users served through a single external IT provider, a provider-side shutdown can take customer channels offline for days and breach impact tolerances before the concentration is visible to the risk owner.",
+      "awareness_rationale": null,
+      "sources": [
+        {
+          "publication": "The Record",
+          "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+          "headline": "European banks shut off online services as cyberattacks surge",
+          "published": "2026-12-31",
+          "source_class": "news"
+        },
+        {
+          "publication": "Quotidiano Nazionale",
+          "url": "https://quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g",
+          "published": "2026-12-29",
+          "source_class": "news"
+        },
+        {
+          "publication": "Cyber Security 360",
+          "url": "https://www.cybersecurity360.it/nuove-minacce/attacco-a-cse-che-cosa-si-sa-del-blocco-su-milioni-di-conti-correnti/",
+          "published": "2026-12-29",
+          "source_class": "news"
+        }
+      ],
+      "backfilled": false,
+      "update_of": null
     }
   ]
 }

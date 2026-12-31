@@ -125,6 +125,19 @@
   },
   "items": [
     {
+      "id": "c-f0a0960fb4",
+      "date": "2026-12-31",
+      "section": "capability_shift",
+      "code": "CS_ROUTINE_VULN",
+      "reason": "C6 exploited flaw in a virtualisation management product; not a bank-common edge category, no listed exception shown [alt EV:E2]",
+      "publication": "SecurityWeek",
+      "headline": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "judged": "live",
+      "run": "2026-12-31-0600",
+      "alt": "Also tested as Executive Visibility: failed “Consequence floor”."
+    },
+    {
       "id": "c-0a02926d14",
       "date": "2026-12-30",
       "section": "capability_shift",

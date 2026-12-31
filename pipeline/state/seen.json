@@ -7278,6 +7278,66 @@
       "run_id": "2026-12-30-1800",
       "verdict": "dropped",
       "item_id": null
+    },
+    "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html": {
+      "first_seen": "2026-12-31T06:06:03-05:00",
+      "run_id": "2026-12-31-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://therecord.media/european-banks-shut-online-services-amid-ai-fears": {
+      "first_seen": "2026-12-31T06:06:03-05:00",
+      "run_id": "2026-12-31-0600",
+      "verdict": "published",
+      "item_id": "RS-261231-0600-01"
+    },
+    "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months": {
+      "first_seen": "2026-12-31T06:06:03-05:00",
+      "run_id": "2026-12-31-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://fortune.com/2026/12/31/ai-cyberattacks-asia-banks-hospitals-airports-christmas": {
+      "first_seen": "2026-12-31T06:06:03-05:00",
+      "run_id": "2026-12-31-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.bis.org/speeches/20261231-regulatory-perspectives-agentic-banking-commerce-and-new-payments-stack": {
+      "first_seen": "2026-12-31T06:06:03-05:00",
+      "run_id": "2026-12-31-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html": {
+      "first_seen": "2026-12-31T06:06:03-05:00",
+      "run_id": "2026-12-31-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64295": {
+      "first_seen": "2026-12-31T06:06:03-05:00",
+      "run_id": "2026-12-31-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html": {
+      "first_seen": "2026-12-31T06:06:03-05:00",
+      "run_id": "2026-12-31-0600",
+      "verdict": "dropped",
+      "item_id": null
+    },
+    "https://quotidiano.net/economia/attacco-hacker-al-consorzio-cse-bloccati-5-milioni-di-clienti-online-nibim10g": {
+      "first_seen": "2026-12-31T06:06:03-05:00",
+      "run_id": "2026-12-31-0600",
+      "verdict": "published",
+      "item_id": "RS-261231-0600-01"
+    },
+    "https://www.cybersecurity360.it/nuove-minacce/attacco-a-cse-che-cosa-si-sa-del-blocco-su-milioni-di-conti-correnti": {
+      "first_seen": "2026-12-31T06:06:03-05:00",
+      "run_id": "2026-12-31-0600",
+      "verdict": "published",
+      "item_id": "RS-261231-0600-01"
     }
   }
 }
